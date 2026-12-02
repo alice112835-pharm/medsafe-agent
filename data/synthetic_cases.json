@@ -1,0 +1,48 @@
+
+[
+  {
+    "patient_id": "P001",
+    "medications": ["Lisinopril", "Spironolactone"],
+    "lab_results": [
+      {"hour": 0, "creatinine": 0.8, "potassium": 4.2},
+      {"hour": 24, "creatinine": 1.2, "potassium": 4.9},
+      {"hour": 48, "creatinine": 1.8, "potassium": 5.8}
+    ]
+  },
+  {
+    "patient_id": "P002",
+    "medications": ["Amlodipine"],
+    "lab_results": [
+      {"hour": 0, "creatinine": 0.9, "potassium": 4.1},
+      {"hour": 24, "creatinine": 0.9, "potassium": 4.2},
+      {"hour": 48, "creatinine": 1.0, "potassium": 4.1}
+    ]
+  },
+  {
+    "patient_id": "P003",
+    "medications": ["Metformin"],
+    "lab_results": [
+      {"hour": 0, "creatinine": 0.8, "potassium": 4.0},
+      {"hour": 24, "creatinine": 1.1, "potassium": 4.1},
+      {"hour": 48, "creatinine": 1.6, "potassium": 4.3}
+    ]
+  },
+  {
+    "patient_id": "P004",
+    "medications": ["Spironolactone"],
+    "lab_results": [
+      {"hour": 0, "creatinine": 0.9, "potassium": 4.2},
+      {"hour": 24, "creatinine": 0.9, "potassium": 5.1},
+      {"hour": 48, "creatinine": 1.0, "potassium": 5.9}
+    ]
+  },
+  {
+    "patient_id": "P005",
+    "medications": ["Lisinopril", "Spironolactone"],
+    "lab_results": [
+      {"hour": 0, "creatinine": 0.8, "potassium": 4.1},
+      {"hour": 24, "creatinine": 0.8, "potassium": 4.2},
+      {"hour": 48, "creatinine": 0.9, "potassium": 4.3}
+    ]
+  }
+]
