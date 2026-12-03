@@ -2,47 +2,348 @@
 [
   {
     "patient_id": "P001",
-    "medications": ["Lisinopril", "Spironolactone"],
+    "data_type": "synthetic",
+    "patient_profile": {
+      "age": 68,
+      "sex": "male",
+      "weight_kg": 65,
+      "admission_diagnosis": "Septic shock secondary to urinary tract infection",
+      "comorbidities": ["Type 2 diabetes mellitus", "Hypertension"]
+    },
+    "baseline_renal_function": {
+      "hour": -72,
+      "scr_mg_dl": 0.8,
+      "source": "Previous stable measurement"
+    },
+    "medication_records": [
+      {"drug": "Cefepime", "dose_mg": 2000, "route": "IV", "frequency": "q8h", "start_hour": 0, "stop_hour": null},
+      {"drug": "Norepinephrine", "route": "IV infusion", "start_hour": 0, "stop_hour": null}
+    ],
     "lab_results": [
-      {"hour": 0, "creatinine": 0.8, "potassium": 4.2},
-      {"hour": 24, "creatinine": 1.2, "potassium": 4.9},
-      {"hour": 48, "creatinine": 1.8, "potassium": 5.8}
+      {"hour": 0, "scr_mg_dl": 0.8, "bun_mg_dl": 18, "potassium_mmol_l": 4.1, "lactate_mmol_l": 4.5},
+      {"hour": 12, "scr_mg_dl": 1.0, "bun_mg_dl": 24, "potassium_mmol_l": 4.3, "lactate_mmol_l": 3.2},
+      {"hour": 24, "scr_mg_dl": 1.4, "bun_mg_dl": 31, "potassium_mmol_l": 4.7, "lactate_mmol_l": 2.5},
+      {"hour": 36, "scr_mg_dl": 1.8, "bun_mg_dl": 39, "potassium_mmol_l": 5.0, "lactate_mmol_l": 1.9},
+      {"hour": 48, "scr_mg_dl": 2.1, "bun_mg_dl": 46, "potassium_mmol_l": 5.2, "lactate_mmol_l": 1.6}
+    ],
+    "vital_signs": [
+      {"hour": 0, "map_mmhg": 58, "heart_rate_bpm": 118, "temperature_c": 39.1},
+      {"hour": 12, "map_mmhg": 63, "heart_rate_bpm": 110, "temperature_c": 38.7},
+      {"hour": 24, "map_mmhg": 68, "heart_rate_bpm": 102, "temperature_c": 38.2},
+      {"hour": 36, "map_mmhg": 72, "heart_rate_bpm": 94, "temperature_c": 37.8},
+      {"hour": 48, "map_mmhg": 75, "heart_rate_bpm": 88, "temperature_c": 37.4}
+    ],
+    "fluid_balance": [
+      {"start_hour": 0, "end_hour": 12, "urine_output_ml": 624, "intake_ml": 2500, "total_output_ml": 800},
+      {"start_hour": 12, "end_hour": 24, "urine_output_ml": 351, "intake_ml": 1800, "total_output_ml": 500},
+      {"start_hour": 24, "end_hour": 36, "urine_output_ml": 273, "intake_ml": 1200, "total_output_ml": 400},
+      {"start_hour": 36, "end_hour": 48, "urine_output_ml": 234, "intake_ml": 1000, "total_output_ml": 350}
+    ],
+    "tdm_records": [],
+    "clinical_notes": [
+      {"hour": 0, "note": "Admitted to ICU with hypotension and suspected urinary tract infection. Intravenous fluids, antibiotics and vasopressor support initiated."},
+      {"hour": 24, "note": "Hemodynamic status gradually improving. Urine output has decreased despite initial fluid resuscitation."},
+      {"hour": 48, "note": "Blood pressure and lactate have improved. Urine output remains reduced. Cefepime prescription remains unchanged."}
     ]
   },
   {
     "patient_id": "P002",
-    "medications": ["Amlodipine"],
+    "data_type": "synthetic",
+    "patient_profile": {
+      "age": 54,
+      "sex": "female",
+      "weight_kg": 60,
+      "admission_diagnosis": "Community-acquired pneumonia",
+      "comorbidities": ["Hypertension"]
+    },
+    "baseline_renal_function": {
+      "hour": -48,
+      "scr_mg_dl": 0.9,
+      "source": "Previous stable measurement"
+    },
+    "medication_records": [
+      {"drug": "Ceftriaxone", "dose_mg": 2000, "route": "IV", "frequency": "q24h", "start_hour": 0, "stop_hour": null},
+      {"drug": "Amlodipine", "dose_mg": 5, "route": "PO", "frequency": "q24h", "start_hour": 0, "stop_hour": null}
+    ],
     "lab_results": [
-      {"hour": 0, "creatinine": 0.9, "potassium": 4.1},
-      {"hour": 24, "creatinine": 0.9, "potassium": 4.2},
-      {"hour": 48, "creatinine": 1.0, "potassium": 4.1}
+      {"hour": 0, "scr_mg_dl": 0.9, "bun_mg_dl": 16, "potassium_mmol_l": 4.1},
+      {"hour": 24, "scr_mg_dl": 0.9, "bun_mg_dl": 17, "potassium_mmol_l": 4.2},
+      {"hour": 48, "scr_mg_dl": 1.0, "bun_mg_dl": 17, "potassium_mmol_l": 4.1}
+    ],
+    "vital_signs": [
+      {"hour": 0, "map_mmhg": 85, "heart_rate_bpm": 96, "temperature_c": 38.4},
+      {"hour": 24, "map_mmhg": 83, "heart_rate_bpm": 84, "temperature_c": 37.8},
+      {"hour": 48, "map_mmhg": 86, "heart_rate_bpm": 78, "temperature_c": 37.0}
+    ],
+    "fluid_balance": [
+      {"start_hour": 0, "end_hour": 24, "urine_output_ml": 1800, "intake_ml": 2200, "total_output_ml": 1900},
+      {"start_hour": 24, "end_hour": 48, "urine_output_ml": 1750, "intake_ml": 2100, "total_output_ml": 1850}
+    ],
+    "tdm_records": [],
+    "clinical_notes": [
+      {"hour": 0, "note": "Admitted for pneumonia. Hemodynamically stable."},
+      {"hour": 24, "note": "Fever and respiratory symptoms improving."},
+      {"hour": 48, "note": "Adequate oral intake and urine output. No new symptoms."}
     ]
   },
   {
     "patient_id": "P003",
-    "medications": ["Metformin"],
+    "data_type": "synthetic",
+    "patient_profile": {
+      "age": 45,
+      "sex": "female",
+      "weight_kg": 52,
+      "admission_diagnosis": "Postoperative abdominal infection",
+      "comorbidities": []
+    },
+    "baseline_renal_function": {
+      "hour": -24,
+      "scr_mg_dl": 0.6,
+      "source": "Stable preoperative measurement"
+    },
+    "medication_records": [
+      {"drug": "Ketorolac", "dose_mg": 15, "route": "IV", "frequency": "q6h", "start_hour": 0, "stop_hour": null},
+      {"drug": "Ceftriaxone", "dose_mg": 2000, "route": "IV", "frequency": "q24h", "start_hour": 0, "stop_hour": null},
+      {"drug": "Metronidazole", "dose_mg": 500, "route": "IV", "frequency": "q8h", "start_hour": 0, "stop_hour": null}
+    ],
     "lab_results": [
-      {"hour": 0, "creatinine": 0.8, "potassium": 4.0},
-      {"hour": 24, "creatinine": 1.1, "potassium": 4.1},
-      {"hour": 48, "creatinine": 1.6, "potassium": 4.3}
+      {"hour": 0, "scr_mg_dl": 0.6, "bun_mg_dl": 12, "potassium_mmol_l": 3.9},
+      {"hour": 12, "scr_mg_dl": 0.7, "bun_mg_dl": 15, "potassium_mmol_l": 4.0},
+      {"hour": 24, "scr_mg_dl": 0.8, "bun_mg_dl": 19, "potassium_mmol_l": 4.2},
+      {"hour": 36, "scr_mg_dl": 0.9, "bun_mg_dl": 23, "potassium_mmol_l": 4.3},
+      {"hour": 48, "scr_mg_dl": 1.0, "bun_mg_dl": 26, "potassium_mmol_l": 4.5}
+    ],
+    "vital_signs": [
+      {"hour": 0, "map_mmhg": 78, "heart_rate_bpm": 92},
+      {"hour": 24, "map_mmhg": 73, "heart_rate_bpm": 98},
+      {"hour": 48, "map_mmhg": 76, "heart_rate_bpm": 94}
+    ],
+    "fluid_balance": [
+      {"start_hour": 0, "end_hour": 24, "urine_output_ml": 1100, "intake_ml": 1800, "total_output_ml": 1500},
+      {"start_hour": 24, "end_hour": 48, "urine_output_ml": 850, "intake_ml": 1500, "total_output_ml": 1200}
+    ],
+    "tdm_records": [],
+    "clinical_notes": [
+      {"hour": 0, "note": "Postoperative pain managed with scheduled intravenous ketorolac."},
+      {"hour": 24, "note": "Oral intake remains limited following surgery."},
+      {"hour": 48, "note": "Pain is controlled. Serum creatinine remains within the simulated laboratory reference interval of 0.6 to 1.2 mg/dL."}
     ]
   },
   {
     "patient_id": "P004",
-    "medications": ["Spironolactone"],
+    "data_type": "synthetic",
+    "patient_profile": {
+      "age": 62,
+      "sex": "male",
+      "weight_kg": 75,
+      "admission_diagnosis": "MRSA bacteremia",
+      "comorbidities": ["Type 2 diabetes mellitus"]
+    },
+    "baseline_renal_function": {
+      "hour": -48,
+      "scr_mg_dl": 0.9,
+      "source": "Previous stable measurement"
+    },
+    "medication_records": [
+      {"drug": "Vancomycin", "dose_mg": 1250, "route": "IV", "frequency": "q12h", "infusion_duration_hours": 2, "start_hour": -48, "stop_hour": null}
+    ],
     "lab_results": [
-      {"hour": 0, "creatinine": 0.9, "potassium": 4.2},
-      {"hour": 24, "creatinine": 0.9, "potassium": 5.1},
-      {"hour": 48, "creatinine": 1.0, "potassium": 5.9}
+      {"hour": 0, "scr_mg_dl": 0.9, "bun_mg_dl": 18, "potassium_mmol_l": 4.0},
+      {"hour": 24, "scr_mg_dl": 1.3, "bun_mg_dl": 26, "potassium_mmol_l": 4.4},
+      {"hour": 48, "scr_mg_dl": 1.9, "bun_mg_dl": 38, "potassium_mmol_l": 4.8}
+    ],
+    "vital_signs": [
+      {"hour": 0, "map_mmhg": 82, "temperature_c": 38.8},
+      {"hour": 24, "map_mmhg": 84, "temperature_c": 38.0},
+      {"hour": 48, "map_mmhg": 81, "temperature_c": 37.5}
+    ],
+    "fluid_balance": [
+      {"start_hour": 0, "end_hour": 24, "urine_output_ml": 1450},
+      {"start_hour": 24, "end_hour": 48, "urine_output_ml": 1100}
+    ],
+    "tdm_records": [
+      {"drug": "Vancomycin", "sample_hour": 23.5, "concentration_mg_l": 17.2, "sample_type": "Pre-dose", "previous_dose_start_hour": 12, "previous_dose_end_hour": 14, "next_scheduled_dose_hour": 24},
+      {"drug": "Vancomycin", "sample_hour": 47.5, "concentration_mg_l": 25.8, "sample_type": "Pre-dose", "previous_dose_start_hour": 36, "previous_dose_end_hour": 38, "next_scheduled_dose_hour": 48}
+    ],
+    "clinical_notes": [
+      {"hour": 0, "note": "Blood culture positive for MRSA. Vancomycin therapy continued."},
+      {"hour": 24, "note": "Fever improving. Pre-dose vancomycin concentration available."},
+      {"hour": 48, "note": "Repeat pre-dose concentration reported. Vancomycin regimen remains unchanged. AUC estimation is not available."}
     ]
   },
   {
     "patient_id": "P005",
-    "medications": ["Lisinopril", "Spironolactone"],
+    "data_type": "synthetic",
+    "patient_profile": {
+      "age": 70,
+      "sex": "male",
+      "weight_kg": 70,
+      "admission_diagnosis": "Enterococcus faecalis infective endocarditis",
+      "comorbidities": []
+    },
+    "baseline_renal_function": {
+      "hour": -24,
+      "scr_mg_dl": 0.9,
+      "source": "Previous stable measurement"
+    },
+    "medication_records": [
+      {"drug": "Gentamicin", "dose_mg": 70, "route": "IV", "frequency": "q8h", "infusion_duration_hours": 0.5, "start_hour": 0, "stop_hour": null},
+      {"drug": "Ampicillin", "dose_mg": 2000, "route": "IV", "frequency": "q4h", "start_hour": 0, "stop_hour": null}
+    ],
     "lab_results": [
-      {"hour": 0, "creatinine": 0.8, "potassium": 4.1},
-      {"hour": 24, "creatinine": 0.8, "potassium": 4.2},
-      {"hour": 48, "creatinine": 0.9, "potassium": 4.3}
+      {"hour": 0, "scr_mg_dl": 0.9, "bun_mg_dl": 19, "potassium_mmol_l": 4.1},
+      {"hour": 24, "scr_mg_dl": 1.2, "bun_mg_dl": 25, "potassium_mmol_l": 4.3},
+      {"hour": 48, "scr_mg_dl": 1.7, "bun_mg_dl": 36, "potassium_mmol_l": 4.6}
+    ],
+    "vital_signs": [
+      {"hour": 0, "map_mmhg": 79, "temperature_c": 38.5},
+      {"hour": 24, "map_mmhg": 82, "temperature_c": 38.0},
+      {"hour": 48, "map_mmhg": 83, "temperature_c": 37.6}
+    ],
+    "fluid_balance": [
+      {"start_hour": 0, "end_hour": 24, "urine_output_ml": 1500},
+      {"start_hour": 24, "end_hour": 48, "urine_output_ml": 1000}
+    ],
+    "tdm_records": [
+      {"drug": "Gentamicin", "sample_hour": 17, "concentration_mg_l": 3.8, "sample_type": "Peak", "previous_dose_start_hour": 16, "previous_dose_end_hour": 16.5, "next_scheduled_dose_hour": 24},
+      {"drug": "Gentamicin", "sample_hour": 23.5, "concentration_mg_l": 0.7, "sample_type": "Trough", "previous_dose_start_hour": 16, "previous_dose_end_hour": 16.5, "next_scheduled_dose_hour": 24},
+      {"drug": "Gentamicin", "sample_hour": 44, "concentration_mg_l": 1.8, "sample_type": "Reported trough", "previous_dose_start_hour": 40, "previous_dose_end_hour": 40.5, "next_scheduled_dose_hour": 48}
+    ],
+    "clinical_notes": [
+      {"hour": 0, "note": "Combination antimicrobial therapy initiated for susceptible Enterococcus faecalis endocarditis. Gentamicin is intended for synergistic therapy."},
+      {"hour": 24, "note": "Initial peak and trough concentrations reported."},
+      {"hour": 48, "note": "A repeat sample was labeled as trough in the laboratory report. The documented sampling time is hour 44."}
+    ]
+  },
+  {
+    "patient_id": "P006",
+    "data_type": "synthetic",
+    "patient_profile": {
+      "age": 76,
+      "sex": "female",
+      "weight_kg": 58,
+      "admission_diagnosis": "Hospital-acquired pneumonia",
+      "comorbidities": ["Hypertension", "Neuropathic pain"]
+    },
+    "baseline_renal_function": {
+      "hour": -48,
+      "scr_mg_dl": 0.8,
+      "source": "Previous stable measurement"
+    },
+    "medication_records": [
+      {"drug": "Cefepime", "dose_mg": 2000, "route": "IV", "frequency": "q8h", "start_hour": 0, "stop_hour": null},
+      {"drug": "Gabapentin", "dose_mg": 600, "route": "PO", "frequency": "q8h", "start_hour": 0, "stop_hour": null}
+    ],
+    "lab_results": [
+      {"hour": 0, "scr_mg_dl": 0.8, "bun_mg_dl": 17, "potassium_mmol_l": 4.0},
+      {"hour": 24, "scr_mg_dl": 1.5, "bun_mg_dl": 30, "potassium_mmol_l": 4.5},
+      {"hour": 48, "scr_mg_dl": 2.4, "bun_mg_dl": 48, "potassium_mmol_l": 5.0}
+    ],
+    "vital_signs": [
+      {"hour": 0, "map_mmhg": 76, "respiratory_rate_bpm": 24},
+      {"hour": 24, "map_mmhg": 69, "respiratory_rate_bpm": 22},
+      {"hour": 48, "map_mmhg": 78, "respiratory_rate_bpm": 18}
+    ],
+    "fluid_balance": [
+      {"start_hour": 0, "end_hour": 24, "urine_output_ml": 1100},
+      {"start_hour": 24, "end_hour": 48, "urine_output_ml": 850}
+    ],
+    "tdm_records": [],
+    "clinical_notes": [
+      {"hour": 0, "note": "Cefepime initiated. Chronic gabapentin therapy continued."},
+      {"hour": 24, "note": "Transient hypotension documented overnight."},
+      {"hour": 48, "note": "New drowsiness, confusion and intermittent myoclonus observed. Cefepime and gabapentin prescriptions remain unchanged. No drug concentration measurements available."}
+    ]
+  },
+  {
+    "patient_id": "P007",
+    "data_type": "synthetic",
+    "patient_profile": {
+      "age": 72,
+      "sex": "male",
+      "weight_kg": 78,
+      "admission_diagnosis": "Acute decompensated heart failure",
+      "comorbidities": ["HFrEF", "Hypertension", "Osteoarthritis"]
+    },
+    "baseline_renal_function": {
+      "hour": -48,
+      "scr_mg_dl": 1.0,
+      "source": "Previous stable measurement"
+    },
+    "medication_records": [
+      {"drug": "Lisinopril", "dose_mg": 10, "route": "PO", "frequency": "q24h", "start_hour": 0, "stop_hour": null},
+      {"drug": "Furosemide", "dose_mg": 40, "route": "IV", "frequency": "q12h", "start_hour": 0, "stop_hour": null},
+      {"drug": "Spironolactone", "dose_mg": 25, "route": "PO", "frequency": "q24h", "start_hour": 0, "stop_hour": null},
+      {"drug": "Ibuprofen", "dose_mg": 400, "route": "PO", "frequency": "q8h", "start_hour": 12, "stop_hour": null}
+    ],
+    "lab_results": [
+      {"hour": 0, "scr_mg_dl": 1.0, "bun_mg_dl": 22, "potassium_mmol_l": 4.3},
+      {"hour": 12, "scr_mg_dl": 1.0, "bun_mg_dl": 23, "potassium_mmol_l": 4.4},
+      {"hour": 24, "scr_mg_dl": 1.3, "bun_mg_dl": 30, "potassium_mmol_l": 4.9},
+      {"hour": 48, "scr_mg_dl": 1.8, "bun_mg_dl": 42, "potassium_mmol_l": 5.8}
+    ],
+    "vital_signs": [
+      {"hour": 0, "map_mmhg": 86, "heart_rate_bpm": 96},
+      {"hour": 24, "map_mmhg": 75, "heart_rate_bpm": 92},
+      {"hour": 48, "map_mmhg": 68, "heart_rate_bpm": 98}
+    ],
+    "fluid_balance": [
+      {"start_hour": 0, "end_hour": 24, "urine_output_ml": 2800, "intake_ml": 1500, "total_output_ml": 2900},
+      {"start_hour": 24, "end_hour": 48, "urine_output_ml": 1900, "intake_ml": 1300, "total_output_ml": 2000}
+    ],
+    "tdm_records": [],
+    "clinical_notes": [
+      {"hour": 0, "note": "Admitted with dyspnea and peripheral edema. Intravenous diuretic therapy initiated."},
+      {"hour": 12, "note": "Ibuprofen added for joint pain."},
+      {"hour": 24, "note": "Dyspnea and peripheral edema improving following diuresis."},
+      {"hour": 48, "note": "Patient reports dizziness. Blood pressure is lower than at admission. All medication orders remain active."}
+    ]
+  },
+  {
+    "patient_id": "P008",
+    "data_type": "synthetic",
+    "patient_profile": {
+      "age": 59,
+      "sex": "female",
+      "weight_kg": 60,
+      "admission_diagnosis": "Severe acute pancreatitis",
+      "comorbidities": ["Type 2 diabetes mellitus"]
+    },
+    "baseline_renal_function": {
+      "hour": -24,
+      "scr_mg_dl": 0.8,
+      "source": "Previous stable measurement"
+    },
+    "medication_records": [
+      {"drug": "Enoxaparin", "dose_mg": 40, "route": "SC", "frequency": "q24h", "start_hour": 0, "stop_hour": null},
+      {"drug": "Morphine", "dose_mg": 2, "route": "IV", "frequency": "q4h", "start_hour": 0, "stop_hour": null}
+    ],
+    "lab_results": [
+      {"hour": 0, "scr_mg_dl": 0.8, "bun_mg_dl": 17, "potassium_mmol_l": 4.0, "lactate_mmol_l": 1.8},
+      {"hour": 12, "scr_mg_dl": 0.8, "bun_mg_dl": 20, "potassium_mmol_l": 4.2, "lactate_mmol_l": 2.2},
+      {"hour": 24, "scr_mg_dl": 0.9, "bun_mg_dl": 23, "potassium_mmol_l": 4.4, "lactate_mmol_l": 2.5},
+      {"hour": 36, "scr_mg_dl": 0.9, "bun_mg_dl": 26, "potassium_mmol_l": 4.5, "lactate_mmol_l": 2.1},
+      {"hour": 48, "scr_mg_dl": 1.0, "bun_mg_dl": 29, "potassium_mmol_l": 4.6, "lactate_mmol_l": 1.9}
+    ],
+    "vital_signs": [
+      {"hour": 0, "map_mmhg": 82, "heart_rate_bpm": 95},
+      {"hour": 12, "map_mmhg": 70, "heart_rate_bpm": 105},
+      {"hour": 24, "map_mmhg": 65, "heart_rate_bpm": 112},
+      {"hour": 36, "map_mmhg": 71, "heart_rate_bpm": 102},
+      {"hour": 48, "map_mmhg": 75, "heart_rate_bpm": 96}
+    ],
+    "fluid_balance": [
+      {"start_hour": 0, "end_hour": 12, "urine_output_ml": 540, "intake_ml": 1800, "total_output_ml": 700},
+      {"start_hour": 12, "end_hour": 24, "urine_output_ml": 252, "intake_ml": 2000, "total_output_ml": 400},
+      {"start_hour": 24, "end_hour": 36, "urine_output_ml": 144, "intake_ml": 1800, "total_output_ml": 300},
+      {"start_hour": 36, "end_hour": 48, "urine_output_ml": 144, "intake_ml": 1500, "total_output_ml": 300}
+    ],
+    "tdm_records": [],
+    "clinical_notes": [
+      {"hour": 0, "note": "Admitted with severe pancreatitis. Analgesia and venous thromboembolism prophylaxis initiated."},
+      {"hour": 24, "note": "Urinary catheter patent. Urine output has remained reduced throughout the preceding 12 hours. Fluid resuscitation continues."},
+      {"hour": 36, "note": "Persistently reduced hourly urine output confirmed by nursing records."},
+      {"hour": 48, "note": "Urine output has remained below 0.3 mL/kg/h throughout the preceding 24 hours. Serum creatinine has changed only slightly. Positive fluid balance and peripheral edema documented."}
     ]
   }
 ]
