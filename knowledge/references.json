@@ -1,0 +1,525 @@
+
+{
+  "project": "MedSafe Agent",
+  "registry_name": "Clinical Evidence Registry",
+  "registry_version": "1.0.0",
+  "last_verified_date": "2026-12-06",
+  "language": "en",
+  "research_use_only": true,
+  "clinical_validation_completed": false,
+  "description": "Evidence registry for an experimental AI-powered acute kidney injury medication safety and clinical decision support system using longitudinal synthetic patient data and retrieval-augmented generation.",
+  "evidence_policy": {
+    "preferred_sources": [
+      "Published clinical practice guidelines",
+      "Official prescribing information",
+      "Government drug safety communications",
+      "Professional society consensus guidelines",
+      "Peer-reviewed clinical research"
+    ],
+    "source_selection_principles": [
+      "Prefer authoritative and traceable clinical evidence.",
+      "Distinguish final guidelines from public review drafts.",
+      "Record publication versions and verification dates.",
+      "Match evidence to the clinical population and indication.",
+      "Distinguish acute kidney injury from chronic kidney disease.",
+      "Distinguish clinical recommendations from pharmacological mechanisms.",
+      "Use product-specific prescribing information when available.",
+      "Do not treat public accessibility as permission for unrestricted reuse."
+    ],
+    "copyright_policy": {
+      "public_repository": true,
+      "allow_bibliographic_metadata": true,
+      "allow_source_links": true,
+      "allow_independently_written_factual_notes": true,
+      "allow_unlicensed_full_text_upload": false,
+      "allow_unlicensed_table_reproduction": false,
+      "allow_unlicensed_figure_reproduction": false,
+      "allow_unlicensed_translation": false,
+      "allow_restricted_database_ingestion": false,
+      "require_source_attribution": true,
+      "require_license_review_before_indexing": true,
+      "require_clinical_review_before_indexing": true
+    },
+    "clinical_safety_policy": {
+      "allow_real_patient_data": false,
+      "allow_autonomous_prescribing": false,
+      "allow_autonomous_medication_discontinuation": false,
+      "allow_unverified_dosing_recommendations": false,
+      "require_professional_review": true,
+      "require_uncertainty_reporting": true,
+      "require_evidence_traceability": true,
+      "require_indication_specific_interpretation": true
+    }
+  },
+  "sources": [
+    {
+      "source_id": "KDIGO-AKI-2012",
+      "title": "KDIGO Clinical Practice Guideline for Acute Kidney Injury",
+      "organization": "Kidney Disease: Improving Global Outcomes (KDIGO)",
+      "source_type": "CLINICAL_PRACTICE_GUIDELINE",
+      "version": "2012",
+      "publication_status": "FINAL",
+      "publication_date": "2012-03",
+      "journal": "Kidney International Supplements",
+      "volume": "2",
+      "issue": "1",
+      "url": "https://kdigo.org/guidelines/acute-kidney-injury/",
+      "document_url": "https://kdigo.org/wp-content/uploads/2019/01/KDIGO-2012-AKI-Guideline-English.pdf",
+      "clinical_scope": [
+        "AKI definition",
+        "AKI diagnosis",
+        "AKI staging",
+        "Serum creatinine criteria",
+        "Urine output criteria",
+        "AKI prevention",
+        "Hemodynamic management",
+        "Nephrotoxic medication exposure",
+        "Renal replacement therapy"
+      ],
+      "relevant_sections": [
+        "Chapter 2.1: Definition and classification of AKI",
+        "Chapter 2.2: Risk assessment",
+        "Chapter 2.3: Evaluation and general management",
+        "Chapter 3.1: Hemodynamic monitoring and support",
+        "Chapter 3.8: Prevention of aminoglycoside-related AKI"
+      ],
+      "evidence_role": "PRIMARY_AKI_GUIDELINE",
+      "license_status": "COPYRIGHT_RETAINED_BY_KDIGO",
+      "license_url": "https://kdigo.org/ufaq/",
+      "rag_usage_policy": "Use bibliographic metadata and independently written factual notes after review. Do not ingest or redistribute the full guideline or protected tables without appropriate permission.",
+      "verification_status": "OFFICIAL_SOURCE_VERIFIED",
+      "content_review_status": "PENDING",
+      "permission_review_status": "PENDING",
+      "verified_date": "2026-12-06",
+      "retrieval_enabled": false
+    },
+    {
+      "source_id": "KDIGO-CKD-2024",
+      "title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease",
+      "organization": "Kidney Disease: Improving Global Outcomes (KDIGO)",
+      "source_type": "CLINICAL_PRACTICE_GUIDELINE",
+      "version": "2024",
+      "publication_status": "FINAL",
+      "publication_date": "2024-04",
+      "journal": "Kidney International",
+      "volume": "105",
+      "issue": "4S",
+      "pages": "S117-S314",
+      "doi": "10.1016/j.kint.2023.10.018",
+      "pmid": "38490803",
+      "url": "https://doi.org/10.1016/j.kint.2023.10.018",
+      "document_url": "https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf",
+      "clinical_scope": [
+        "Chronic kidney disease",
+        "Kidney function assessment",
+        "Medication stewardship",
+        "Renal drug clearance",
+        "Medication safety",
+        "Medication review",
+        "Drug dosing considerations"
+      ],
+      "relevant_sections": [
+        "Chapter 1: Evaluation of CKD",
+        "Chapter 4: Medication management and drug stewardship in CKD"
+      ],
+      "evidence_role": "SUPPLEMENTARY_KIDNEY_MEDICATION_GUIDELINE",
+      "clinical_limitations": [
+        "This is a CKD guideline, not an AKI staging guideline.",
+        "Do not substitute CKD staging for AKI staging.",
+        "Do not automatically apply stable kidney function dosing assumptions to rapidly changing renal function."
+      ],
+      "license_status": "CC_BY_NC_ND_4_0_WITH_PUBLISHER_RIGHTS_NOTICE",
+      "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "permissions_url": "https://kdigo.org/ufaq/",
+      "rag_usage_policy": "Record bibliographic metadata and independently written factual notes. Do not ingest the full publication or distribute adapted guideline content without appropriate authorization.",
+      "verification_status": "OFFICIAL_SOURCE_AND_LICENSE_NOTICE_VERIFIED",
+      "content_review_status": "PENDING",
+      "permission_review_status": "PENDING",
+      "verified_date": "2026-12-06",
+      "retrieval_enabled": false
+    },
+    {
+      "source_id": "KDIGO-AKI-AKD-UPDATE-DRAFT",
+      "title": "KDIGO Clinical Practice Guideline Update for Acute Kidney Injury and Acute Kidney Disease",
+      "organization": "Kidney Disease: Improving Global Outcomes (KDIGO)",
+      "source_type": "PUBLIC_REVIEW_DRAFT",
+      "version": "Public review draft",
+      "publication_status": "DRAFT",
+      "publication_date": null,
+      "url": "https://kdigo.org/guidelines/acute-kidney-injury/",
+      "clinical_scope": [
+        "Updated AKI definitions",
+        "Acute kidney disease",
+        "Risk prediction",
+        "Nephrotoxin stewardship",
+        "Clinical decision support"
+      ],
+      "evidence_role": "FUTURE_GUIDELINE_MONITORING",
+      "clinical_limitations": [
+        "Not a finalized clinical practice guideline.",
+        "Do not use draft recommendations as established clinical standards.",
+        "Do not replace the published 2012 AKI guideline with this draft."
+      ],
+      "license_status": "COPYRIGHT_RETAINED_BY_KDIGO",
+      "license_url": "https://kdigo.org/ufaq/",
+      "rag_usage_policy": "Metadata and official link only. Excluded from clinical retrieval and recommendation generation.",
+      "verification_status": "OFFICIAL_UPDATE_STATUS_VERIFIED",
+      "verified_date": "2026-12-06",
+      "retrieval_enabled": false
+    },
+    {
+      "source_id": "VANCOMYCIN-TDM-2020",
+      "title": "Therapeutic Monitoring of Vancomycin for Serious Methicillin-Resistant Staphylococcus aureus Infections: A Revised Consensus Guideline and Review",
+      "organization": "ASHP, IDSA, PIDS and SIDP",
+      "source_type": "CONSENSUS_GUIDELINE",
+      "version": "2020",
+      "publication_status": "FINAL",
+      "publication_date": "2020-03-19",
+      "journal": "American Journal of Health-System Pharmacy",
+      "volume": "77",
+      "issue": "11",
+      "pages": "835-864",
+      "doi": "10.1093/ajhp/zxaa036",
+      "url": "https://www.idsociety.org/practice-guideline/vancomycin",
+      "document_url": "https://doi.org/10.1093/ajhp/zxaa036",
+      "clinical_scope": [
+        "Vancomycin therapeutic drug monitoring",
+        "AUC-guided monitoring",
+        "AUC/MIC interpretation",
+        "Vancomycin nephrotoxicity",
+        "Renal function monitoring",
+        "Serious MRSA infections"
+      ],
+      "clinical_limitations": [
+        "Primary recommendations concern serious MRSA infections.",
+        "Do not automatically extrapolate exposure targets to every indication.",
+        "Do not calculate AUC from insufficient concentration and dosing data.",
+        "Interpret drug concentrations in relation to sampling and administration times."
+      ],
+      "evidence_role": "PRIMARY_VANCOMYCIN_TDM_GUIDELINE",
+      "license_status": "PUBLICLY_ACCESSIBLE_REUSE_PERMISSION_NOT_CONFIRMED",
+      "license_url": null,
+      "rag_usage_policy": "Use independently written factual notes after clinical and rights review. Do not reproduce the complete guideline, tables or figures without authorization.",
+      "verification_status": "OFFICIAL_SOURCE_VERIFIED",
+      "content_review_status": "PENDING",
+      "permission_review_status": "PENDING",
+      "verified_date": "2026-12-06",
+      "retrieval_enabled": false
+    },
+    {
+      "source_id": "DRUG-KETOROLAC-001",
+      "title": "Ketorolac Tromethamine Injection, Solution",
+      "organization": "Hospira, Inc.",
+      "database": "DailyMed, U.S. National Library of Medicine",
+      "source_type": "OFFICIAL_DRUG_LABEL",
+      "drug_name": "Ketorolac",
+      "drug_class": "Nonsteroidal anti-inflammatory drug",
+      "jurisdiction": "United States",
+      "route": [
+        "Intravenous",
+        "Intramuscular"
+      ],
+      "version": "SPL version 36",
+      "label_effective_date": "2026-07-20",
+      "set_id": "8accbb78-fc64-45d5-69b0-35c23a1d2a2e",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8accbb78-fc64-45d5-69b0-35c23a1d2a2e",
+      "clinical_scope": [
+        "NSAID-associated renal risk",
+        "Renal impairment",
+        "Volume depletion",
+        "Renal contraindications",
+        "Postoperative analgesia",
+        "Treatment duration",
+        "Bleeding risk"
+      ],
+      "relevant_sections": [
+        "Boxed Warning",
+        "Contraindications",
+        "Warnings",
+        "Precautions",
+        "Dosage and Administration"
+      ],
+      "evidence_role": "DRUG_SPECIFIC_RENAL_SAFETY",
+      "license_status": "THIRD_PARTY_LABEL_REUSE_RIGHTS_NOT_CONFIRMED",
+      "license_url": "https://www.nlm.nih.gov/databases/download.html",
+      "rag_usage_policy": "Use product-specific factual notes after clinical and rights review. Do not redistribute the full label or manufacturer artwork without confirming reuse rights.",
+      "verification_status": "OFFICIAL_LABEL_AND_VERSION_VERIFIED",
+      "content_review_status": "PENDING",
+      "permission_review_status": "PENDING",
+      "verified_date": "2026-12-06",
+      "retrieval_enabled": false
+    },
+    {
+      "source_id": "DRUG-VANCOMYCIN-001",
+      "title": "Vancomycin Hydrochloride Injection, Solution",
+      "organization": "Baxter Healthcare Corporation",
+      "database": "DailyMed, U.S. National Library of Medicine",
+      "source_type": "OFFICIAL_DRUG_LABEL",
+      "drug_name": "Vancomycin",
+      "drug_class": "Glycopeptide antibacterial",
+      "jurisdiction": "United States",
+      "route": [
+        "Intravenous"
+      ],
+      "version": "Label revised May 2025",
+      "database_update_date": "2026-06-09",
+      "set_id": "99e523d8-9bde-43cb-8434-497015e5dcbd",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=99e523d8-9bde-43cb-8434-497015e5dcbd",
+      "clinical_scope": [
+        "Vancomycin-associated nephrotoxicity",
+        "Renal impairment",
+        "Renal dose review",
+        "Drug concentration monitoring",
+        "Concomitant nephrotoxic medications",
+        "Piperacillin-tazobactam interaction"
+      ],
+      "relevant_sections": [
+        "Section 2.4: Dosage in renal impairment",
+        "Section 5.2: Nephrotoxicity",
+        "Section 7.2: Piperacillin/Tazobactam",
+        "Section 8.6: Renal impairment"
+      ],
+      "evidence_role": "DRUG_SPECIFIC_RENAL_SAFETY",
+      "clinical_limitations": [
+        "Product-specific administration requirements may differ between formulations.",
+        "Interpret monitoring recommendations alongside the indication-specific TDM guideline.",
+        "Do not assume stable drug clearance during evolving AKI."
+      ],
+      "license_status": "THIRD_PARTY_LABEL_REUSE_RIGHTS_NOT_CONFIRMED",
+      "license_url": "https://www.nlm.nih.gov/databases/download.html",
+      "rag_usage_policy": "Use independently written factual notes after clinical and rights review. Preserve product identity and source version.",
+      "verification_status": "OFFICIAL_LABEL_AND_REVISION_DATE_VERIFIED",
+      "content_review_status": "PENDING",
+      "permission_review_status": "PENDING",
+      "verified_date": "2026-12-06",
+      "retrieval_enabled": false
+    },
+    {
+      "source_id": "DRUG-GENTAMICIN-001",
+      "title": "Gentamicin Sulfate Injection, Solution",
+      "organization": "Hospira, Inc.",
+      "database": "DailyMed, U.S. National Library of Medicine",
+      "source_type": "OFFICIAL_DRUG_LABEL",
+      "drug_name": "Gentamicin",
+      "drug_class": "Aminoglycoside antibacterial",
+      "jurisdiction": "United States",
+      "route": [
+        "Intravenous",
+        "Intramuscular"
+      ],
+      "version": "SPL version 22",
+      "database_update_date": "2026-05-20",
+      "set_id": "977180b3-a222-4282-d485-4a3217674305",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=977180b3-a222-4282-d485-4a3217674305",
+      "clinical_scope": [
+        "Aminoglycoside nephrotoxicity",
+        "Ototoxicity",
+        "Renal drug accumulation",
+        "Serum drug concentration monitoring",
+        "Renal dose adjustment",
+        "Dosing interval assessment"
+      ],
+      "relevant_sections": [
+        "Warnings",
+        "Precautions",
+        "Dosage and Administration"
+      ],
+      "evidence_role": "DRUG_SPECIFIC_RENAL_SAFETY_AND_TDM",
+      "clinical_limitations": [
+        "Interpret concentrations using actual administration and sampling times.",
+        "Distinguish conventional dosing from extended-interval dosing.",
+        "Do not apply a universal peak or trough target across all indications.",
+        "Do not assume steady-state pharmacokinetics during AKI."
+      ],
+      "license_status": "THIRD_PARTY_LABEL_REUSE_RIGHTS_NOT_CONFIRMED",
+      "license_url": "https://www.nlm.nih.gov/databases/download.html",
+      "rag_usage_policy": "Use independently written factual notes after clinical and rights review. Do not reproduce protected label content without authorization.",
+      "verification_status": "OFFICIAL_LABEL_AND_VERSION_VERIFIED",
+      "content_review_status": "PENDING",
+      "permission_review_status": "PENDING",
+      "verified_date": "2026-12-06",
+      "retrieval_enabled": false
+    }
+  ],
+  "source_platforms": [
+    {
+      "platform_id": "DAILYMED",
+      "name": "DailyMed",
+      "organization": "U.S. National Library of Medicine",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/",
+      "terms_url": "https://www.nlm.nih.gov/databases/download.html",
+      "intended_use": "Product-specific prescribing information",
+      "license_status": "SOURCE_SPECIFIC_REVIEW_REQUIRED",
+      "verification_status": "OFFICIAL_PLATFORM_VERIFIED",
+      "bulk_ingestion_allowed": false
+    },
+    {
+      "platform_id": "FDA",
+      "name": "U.S. Food and Drug Administration",
+      "url": "https://www.fda.gov/",
+      "intended_use": "Drug safety communications and regulatory information",
+      "license_status": "SOURCE_SPECIFIC_REVIEW_REQUIRED",
+      "verification_status": "PLATFORM_IDENTIFIED",
+      "bulk_ingestion_allowed": false
+    },
+    {
+      "platform_id": "TFDA",
+      "name": "Taiwan Food and Drug Administration",
+      "url": "https://www.fda.gov.tw/",
+      "intended_use": "Taiwan-specific approved drug information",
+      "license_status": "SOURCE_SPECIFIC_REVIEW_REQUIRED",
+      "verification_status": "PLATFORM_IDENTIFIED",
+      "bulk_ingestion_allowed": false
+    },
+    {
+      "platform_id": "PMC",
+      "name": "PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/",
+      "intended_use": "Peer-reviewed clinical research and pharmacology literature",
+      "license_status": "ARTICLE_SPECIFIC_LICENSE_REQUIRED",
+      "verification_status": "PLATFORM_IDENTIFIED",
+      "bulk_ingestion_allowed": false
+    },
+    {
+      "platform_id": "UPTODATE",
+      "name": "UpToDate",
+      "url": "https://www.uptodate.com/",
+      "intended_use": "Independent clinical education outside the RAG corpus",
+      "license_status": "PROJECT_REUSE_PERMISSION_NOT_OBTAINED",
+      "verification_status": "EXCLUDED_BY_PROJECT_POLICY",
+      "bulk_ingestion_allowed": false,
+      "retrieval_enabled": false
+    }
+  ],
+  "planned_knowledge_modules": [
+    {
+      "module_id": "KB-01",
+      "filename": "01_aki_definition_staging.md",
+      "source_ids": [
+        "KDIGO-AKI-2012"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "module_id": "KB-02",
+      "filename": "02_aki_management.md",
+      "source_ids": [
+        "KDIGO-AKI-2012"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "module_id": "KB-03",
+      "filename": "03_ckd_medication_stewardship.md",
+      "source_ids": [
+        "KDIGO-CKD-2024"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "module_id": "KB-04",
+      "filename": "04_nephrotoxic_medications.md",
+      "source_ids": [
+        "KDIGO-AKI-2012",
+        "DRUG-KETOROLAC-001",
+        "DRUG-VANCOMYCIN-001",
+        "DRUG-GENTAMICIN-001"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "module_id": "KB-05",
+      "filename": "05_renal_dose_adjustment.md",
+      "source_ids": [
+        "KDIGO-CKD-2024",
+        "DRUG-VANCOMYCIN-001",
+        "DRUG-GENTAMICIN-001"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "module_id": "KB-06",
+      "filename": "06_therapeutic_drug_monitoring.md",
+      "source_ids": [
+        "VANCOMYCIN-TDM-2020",
+        "DRUG-VANCOMYCIN-001",
+        "DRUG-GENTAMICIN-001"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "module_id": "KB-07",
+      "filename": "07_hemodynamics_fluid_balance.md",
+      "source_ids": [
+        "KDIGO-AKI-2012"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "module_id": "KB-08",
+      "filename": "08_drug_interactions.md",
+      "source_ids": [
+        "DRUG-KETOROLAC-001",
+        "DRUG-VANCOMYCIN-001",
+        "DRUG-GENTAMICIN-001"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "module_id": "KB-09",
+      "filename": "09_medication_alternatives.md",
+      "source_ids": [],
+      "status": "ADDITIONAL_EVIDENCE_REQUIRED"
+    },
+    {
+      "module_id": "KB-10",
+      "filename": "10_monitoring_reassessment.md",
+      "source_ids": [
+        "KDIGO-AKI-2012",
+        "VANCOMYCIN-TDM-2020",
+        "DRUG-KETOROLAC-001",
+        "DRUG-VANCOMYCIN-001",
+        "DRUG-GENTAMICIN-001"
+      ],
+      "status": "PLANNED"
+    }
+  ],
+  "retrieval_configuration": {
+    "provider": "Azure AI Search",
+    "pricing_tier": "Free",
+    "planned_index_name": "medsafe-index",
+    "retrieval_method": "KEYWORD_SEARCH",
+    "embedding_required": false,
+    "semantic_ranking_required": false,
+    "index_created": false,
+    "agent_connection_verified": false,
+    "retrieval_test_completed": false,
+    "exclude_draft_guidelines": true,
+    "exclude_restricted_sources": true,
+    "exclude_unreviewed_content": true,
+    "require_source_id": true,
+    "require_source_version": true,
+    "require_source_url": true,
+    "require_section_reference": true
+  },
+  "evidence_status_definitions": {
+    "RETRIEVED_VERIFIED": "Evidence was retrieved from an approved knowledge record and supports the specific clinical claim.",
+    "RETRIEVED_PARTIAL": "Retrieved evidence supports only part of the clinical claim.",
+    "GENERAL_KNOWLEDGE_UNVERIFIED": "The claim is based on model knowledge without verified retrieved evidence.",
+    "INSUFFICIENT_EVIDENCE": "Available evidence does not adequately support the proposed clinical action.",
+    "CONFLICTING_EVIDENCE": "Relevant sources contain materially different recommendations.",
+    "NOT_APPLICABLE": "The source does not apply to the patient population, indication or clinical context."
+  },
+  "known_limitations": [
+    "This registry contains source metadata rather than a completed clinical knowledge corpus.",
+    "Bibliographic verification does not establish clinical validity or permission for full-text ingestion.",
+    "Individual clinical statements require section-level verification.",
+    "Drug labels are product-specific and may change over time.",
+    "U.S. prescribing information may differ from Taiwan-approved labeling.",
+    "Additional drug-specific sources must be identified after reviewing all synthetic medication records.",
+    "Creatinine-based kidney function estimates may be unreliable during rapidly changing renal function.",
+    "RAG does not guarantee accurate calculations or clinical reasoning.",
+    "The system has not been validated for real-world clinical use."
+  ],
+  "disclaimer": "MedSafe Agent is an experimental educational and research prototype using synthetic patient data. It is not a medical device or an autonomous prescribing system. All clinical assessments and medication recommendations require qualified healthcare professional review."
+}
