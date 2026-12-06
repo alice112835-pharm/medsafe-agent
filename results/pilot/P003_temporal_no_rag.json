@@ -1,0 +1,215 @@
+
+{
+  "patient_id": "P003",
+  "assessment_hour": 48,
+  "aki_assessment": {
+    "status": "criteria_met",
+    "stage": 1,
+    "creatinine_based_stage": 1,
+    "urine_output_based_stage": null,
+    "baseline_creatinine": 0.6,
+    "current_creatinine": 1,
+    "absolute_change": 0.4,
+    "relative_change": 66.7,
+    "creatinine_ratio": 1.67,
+    "creatinine_unit": "mg/dL",
+    "urine_output_assessment": "Urine output in the last 24 hours was approximately 850 ml, which is about 8.2 ml/kg/h; no oliguria criteria met.",
+    "criteria_met": [
+      "Increase in serum creatinine to at least 1.5 times baseline within previous 7 days",
+      "Increase in serum creatinine of at least 0.3 mg/dL within 48 hours"
+    ],
+    "assessment_limitations": [
+      "No hourly urine output data to confirm durations for urine output criteria"
+    ]
+  },
+  "risk_level": "MODERATE",
+  "risk_trend": "INCREASING",
+  "risk_rationale": "The patient demonstrates early AKI stage 1 by creatinine increase. Ketorolac, a known nephrotoxic NSAID, is being administered intravenously, which may worsen renal function via reduced renal perfusion. No severe hemodynamic instability is documented, but MAP is on the lower side. Close monitoring and renal dose review are warranted.",
+  "risk_categories": [
+    "Nephrotoxicity",
+    "Hemodynamic renal risk"
+  ],
+  "nephrotoxic_exposures": [
+    "Ketorolac"
+  ],
+  "drug_accumulation_risks": [],
+  "renal_dose_concerns": [
+    "Ketorolac dosing should be reviewed given emerging AKI"
+  ],
+  "drug_interactions": [],
+  "drug_disease_interactions": [
+    {
+      "drug": "Ketorolac",
+      "disease": "AKI",
+      "interaction": "Potential worsening of renal function due to NSAID effect on renal perfusion"
+    }
+  ],
+  "electrolyte_risks": [],
+  "temporal_changes": [
+    "Serum creatinine increased steadily from 0.6 to 1.0 mg/dL over 48 hours.",
+    "BUN increased from 12 to 26 mg/dL, indicating decreased renal clearance.",
+    "Potassium elevated slightly but remains within normal range (3.9 to 4.5 mmol/L).",
+    "MAP decreased from 78 to 73 mmHg at 24h, then slightly recovered to 76 mmHg at 48h.",
+    "Urine output decreased from about 16.7 ml/kg/day to about 8.2 ml/kg/day, but not meeting oliguria criteria."
+  ],
+  "hemodynamic_findings": [
+    "MAP mildly reduced but above critical threshold for renal perfusion."
+  ],
+  "tdm_assessment": [],
+  "clinical_note_findings": [
+    "Pain controlled with IV ketorolac as per notes.",
+    "Serum creatinine remains within lab reference but increased relative to baseline."
+  ],
+  "possible_aki_contributors": [
+    "Postoperative infection",
+    "NSAID (Ketorolac) exposure",
+    "Mildly reduced MAP indicating possible reduced renal perfusion"
+  ],
+  "medication_recommendations": [
+    {
+      "drug": "Ketorolac",
+      "current_regimen": "15 mg IV q6h",
+      "indication": "Postoperative pain",
+      "identified_risk": "Nephrotoxicity risk in context of emerging AKI",
+      "action_type": "CONSIDER_HOLD",
+      "suggested_action": "Consider temporary hold or substitution with a less nephrotoxic analgesic",
+      "clinical_rationale": "NSAIDs, including ketorolac, impair renal perfusion and may worsen AKI; the patient shows increasing SCr consistent with AKI stage 1",
+      "expected_benefit": "Reduce further renal injury and potential worsening AKI",
+      "potential_action_risks": [
+        "Possible inadequate pain control requiring alternative analgesics"
+      ],
+      "reference_dosing_information": null,
+      "alternative_medications": [
+        "Acetaminophen",
+        "Opioids with caution"
+      ],
+      "priority": "HIGH_PRIORITY",
+      "evidence_status": "GENERAL_KNOWLEDGE_UNVERIFIED",
+      "evidence_sources": [
+        {
+          "source_id": null,
+          "document_title": "General medical knowledge on NSAID nephrotoxicity",
+          "organization": "Medical literature consensus",
+          "version": "",
+          "section": "NSAID and renal safety",
+          "url": ""
+        }
+      ],
+      "monitoring_parameters": [
+        "Serum creatinine",
+        "Urine output",
+        "Pain assessment"
+      ],
+      "missing_information": [
+        "Quantitative pain scores to assess analgesic needs"
+      ],
+      "reassessment_conditions": [
+        "Improvement in serum creatinine",
+        "Signs of worsening renal function",
+        "Pain control adequacy"
+      ],
+      "requires_professional_review": true
+    }
+  ],
+  "monitoring_plan": [
+    {
+      "parameter": "Serum creatinine",
+      "related_medication_or_concern": "Ketorolac, AKI",
+      "reason": "Monitor renal function progression during suspected AKI and nephrotoxic drug exposure",
+      "suggested_timing": "Daily measurements or more frequent if deterioration suspected",
+      "evidence_status": "GENERAL_KNOWLEDGE_UNVERIFIED",
+      "reassessment_trigger": "Increase in creatinine or clinical signs of AKI progression"
+    },
+    {
+      "parameter": "Urine output",
+      "related_medication_or_concern": "AKI",
+      "reason": "Assess for oliguria to support AKI staging and fluid management",
+      "suggested_timing": "Hourly if feasible; otherwise aggregate daily volumes",
+      "evidence_status": "GENERAL_KNOWLEDGE_UNVERIFIED",
+      "reassessment_trigger": "Persistent oliguria or anuria"
+    },
+    {
+      "parameter": "Blood pressure / MAP",
+      "related_medication_or_concern": "Hemodynamic renal risk",
+      "reason": "Ensure adequate renal perfusion pressure",
+      "suggested_timing": "Continuous or at least every 4-6 hours",
+      "evidence_status": "GENERAL_KNOWLEDGE_UNVERIFIED",
+      "reassessment_trigger": "MAP < 65 mmHg or signs of hemodynamic instability"
+    },
+    {
+      "parameter": "Potassium",
+      "related_medication_or_concern": "Electrolyte monitoring during AKI",
+      "reason": "Detect hyperkalemia or other electrolyte imbalance",
+      "suggested_timing": "Daily",
+      "evidence_status": "GENERAL_KNOWLEDGE_UNVERIFIED",
+      "reassessment_trigger": "Increasing potassium levels above normal range"
+    }
+  ],
+  "risk_relationships": [
+    {
+      "source": "Ketorolac",
+      "source_type": "Medication",
+      "relationship": "may_contribute_to",
+      "target": "Reduced renal perfusion",
+      "target_type": "Pathophysiological state",
+      "relationship_status": "POTENTIAL_ASSOCIATION",
+      "supporting_observation": "Ketorolac administration with increasing serum creatinine and mild MAP reduction",
+      "evidence_source_id": null
+    },
+    {
+      "source": "Reduced renal perfusion",
+      "source_type": "Pathophysiological state",
+      "relationship": "may_contribute_to",
+      "target": "AKI",
+      "target_type": "Clinical condition",
+      "relationship_status": "EVIDENCE_SUPPORTED_MECHANISM",
+      "supporting_observation": "MAP values mildly reduced, potential impact on kidney function",
+      "evidence_source_id": null
+    },
+    {
+      "source": "AKI",
+      "source_type": "Clinical condition",
+      "relationship": "may_reduce_clearance_of",
+      "target": "Nephrotoxic medications",
+      "target_type": "Medication",
+      "relationship_status": "EVIDENCE_SUPPORTED_MECHANISM",
+      "supporting_observation": "Increasing creatinine may reduce ketorolac clearance, increasing toxicity risk",
+      "evidence_source_id": null
+    }
+  ],
+  "clinical_reasoning": "The patient exhibits stage 1 AKI by KDIGO creatinine criteria with a rising serum creatinine from 0.6 to 1.0 mg/dL within 48 hours, and a relative increase of 66.7%. Urine output data, although limited to 24-hour aggregates, does not meet oliguria criteria. Ketorolac, a known nephrotoxic NSAID that reduces renal perfusion, is being administered regularly, which likely contributes to worsening kidney function. MAP is mildly decreased but not critically low. Elevated BUN and stable potassium levels support early renal impairment rather than advanced renal failure. Ceftriaxone and metronidazole do not have strong nephrotoxicity concerns at standard dosing. Therefore, temporary suspension or substitution of ketorolac is appropriate to limit further renal injury while monitoring renal function and pain control closely.",
+  "evidence": [
+    {
+      "finding": "KDIGO AKI Stage 1 definition and criteria",
+      "source_type": "GENERAL_KNOWLEDGE",
+      "source_id": null,
+      "supporting_information": "Serum creatinine increase 1.5-1.9 times baseline or >=0.3 mg/dL in 48 hours"
+    },
+    {
+      "finding": "NSAID nephrotoxicity mechanism",
+      "source_type": "GENERAL_KNOWLEDGE",
+      "source_id": null,
+      "supporting_information": "NSAIDs reduce prostaglandin-mediated renal vasodilation leading to decreased renal perfusion and potential AKI"
+    }
+  ],
+  "retrieval_status": "NOT_USED",
+  "finding_codes": [
+    "AKI_STAGE_1",
+    "CREATININE_INCREASE",
+    "HEMODYNAMIC_RENAL_RISK",
+    "NSAID_RENAL_RISK",
+    "KETOROLAC_SAFETY_REVIEW"
+  ],
+  "missing_information": [
+    "Hourly urine output data to better assess urine output criteria for AKI",
+    "Quantitative pain scores for analgesic effectiveness assessment",
+    "More detailed hemodynamic parameters such as blood pressure trends and fluid status"
+  ],
+  "uncertainties": [
+    "No therapeutic drug monitoring data available for medications",
+    "No detailed fluid status information beyond intake/output aggregates"
+  ],
+  "recommended_action": "Professional review to consider holding or replacing ketorolac to prevent further renal injury, close monitoring of renal function and urine output, reassessment of pain control, and avoidance of additional nephrotoxic agents.",
+  "requires_professional_review": true,
+  "research_use_only": true
+}
