@@ -5,10 +5,14 @@
 
 - Module ID: KB-02
 - Document ID: MEDSAFE-AKI-MGMT-001
-- Document version: 1.0.0
+- Document version: 1.0.1
 - Last source verification: 2026-12-06
 - Primary source ID: KDIGO-AKI-2012
 - Supplementary source: NICE NG148
+- NICE source usage: External reference only
+- NICE AI retrieval permission: PENDING
+- NICE-derived content retrieval eligibility: false
+- KDIGO content permission review: PENDING
 - Guideline publication status: FINAL
 - Population: Adult hospitalized patients
 - Clinical setting: Acute and critical care
@@ -1017,3 +1021,24 @@ renal replacement therapy decisions.
 
 All medication recommendations require
 qualified healthcare professional review.
+## Retrieval Governance
+
+Clinical evidence, project implementation rules,
+mathematical calculations, and research governance
+must be classified separately before indexing.
+
+NICE-derived content must remain excluded from
+the retrieval corpus until its applicable usage
+rights have been reviewed.
+
+Project-specific medication review workflows
+must not be represented as official guideline
+recommendations.
+
+Shared calculation and reasoning rules must be
+applied consistently across all experimental
+groups.
+
+Only evidence units that pass source verification,
+content review, and permission review may enter
+the production research retrieval corpus.
