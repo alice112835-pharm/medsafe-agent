@@ -5,8 +5,8 @@
 
 - Module ID: KB-03
 - Document ID: MEDSAFE-NSAID-KETOROLAC-001
-- Document version: 1.0.0
-- Last source verification: 2026-12-06
+- Document version: 1.0.1
+- Last source verification: 2026-12-07
 - Drug: Ketorolac tromethamine
 - Drug class: Nonsteroidal anti-inflammatory drug
 - Abbreviation: NSAID
@@ -48,7 +48,23 @@ DailyMed, U.S. National Library of Medicine
 
 DailyMed update date:
 2026-07-20
+Prescribing information revision:
+2024-11
 
+Label reference number:
+LAB-0894-10.0
+
+Primary registered source ID:
+DRUG-KETOROLAC-001
+
+Supplementary label distributor:
+Civica, Inc.
+
+Supplementary DailyMed update date:
+2024-11-04
+
+The supplementary label requires a separate
+source ID before retrieval activation.
 Set ID:
 8accbb78-fc64-45d5-69b0-35c23a1d2a2e
 
@@ -268,7 +284,39 @@ have been excluded.
 
 This module is not an exhaustive list
 of ketorolac contraindications.
+### Label-based contraindication clarification
 
+Source ID: DRUG-KETOROLAC-001
+Source section: Contraindications
+
+Contraindicated combinations include:
+
+- Aspirin or other NSAIDs.
+- Probenecid.
+- Pentoxifylline.
+
+Other contraindicated settings include:
+
+- CABG surgery.
+- Preoperative prophylactic analgesia for major surgery.
+- Active or previous peptic ulcer or GI bleeding.
+- Incomplete hemostasis or high bleeding risk.
+- Labor and delivery.
+- Epidural or intrathecal administration.
+
+Project implementation rules:
+
+Distinguish formal contraindications from
+precautions and potential interactions.
+
+Do not downgrade an established
+contraindication to a routine monitoring issue.
+
+If a contraindication is suspected but not
+confirmed, identify the missing information.
+
+Request prompt professional review without
+autonomously changing the prescription.
 ---
 
 ## 7. Reference Dosing Information
@@ -313,7 +361,36 @@ recommendations for patients with AKI.
 
 Contraindications take precedence over
 reference dose limits.
+### Formulation and administration safeguards
 
+Source ID: DRUG-KETOROLAC-001
+Source section: Dosage and Administration
+
+Hospira formulation restrictions:
+
+- 15 mg/mL and 30 mg/mL: IV or IM.
+- 60 mg/2 mL presentation: IM only.
+- Minimum IV bolus duration: 15 seconds.
+
+Oral ketorolac:
+
+- Continuation therapy only.
+- Not for initial treatment.
+- Maximum oral daily dose: 40 mg.
+
+Project implementation rules:
+
+Do not apply single-dose reference regimens
+to repeated administration.
+
+Do not interpret a reduced dose as permission
+to use ketorolac despite a contraindication.
+
+Do not increase the dose or shorten the
+interval automatically for breakthrough pain.
+
+Verify the actual product, route and
+applicable prescribing information.
 ---
 
 ## 8. Prescribed Daily Dose Calculation
@@ -1186,7 +1263,24 @@ and reuse eligibility have been reviewed.
 External reference URLs do not constitute
 permission to retrieve or redistribute
 the referenced content.
+### Retrieval governance
 
+Primary label identity: VERIFIED
+Supplementary label identity: VERIFIED
+Full content review: PENDING
+Public repository permission review: PENDING
+AI retrieval permission review: PENDING
+Retrieval eligible: false
+
+NICE NG180 remains an external reference.
+
+Do not index source metadata, project
+implementation rules, calculation examples,
+graph schemas or benchmark governance rules
+as clinical evidence.
+
+Shared reasoning and calculation rules must
+remain consistent across experimental groups.
 ---
 
 ## 33. Scope and Disclaimer
