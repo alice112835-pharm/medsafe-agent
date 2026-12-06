@@ -5,7 +5,7 @@
 
 - Module ID: KB-01
 - Document ID: MEDSAFE-AKI-CORE-001
-- Document version: 1.0.0
+- Document version: 1.0.1
 - Last source verification: 2026-12-06
 - Primary source ID: KDIGO-AKI-2012
 - Guideline version: 2012
@@ -173,7 +173,18 @@ If no reliable baseline is available:
 
 This prototype does not automatically estimate
 baseline creatinine from an assumed normal GFR.
+A reliable stable baseline is not required
+to evaluate the absolute creatinine-change
+criterion when valid serial measurements
+within 48 hours are available.
 
+Do not label an earlier inpatient
+measurement as a stable baseline solely
+because it is used for comparison.
+
+Assess the absolute-change criterion
+independently from the baseline-ratio
+criterion.
 ---
 
 ## 6. Creatinine Calculation Rules
@@ -545,7 +556,7 @@ criteria_not_met:
 No AKI criterion is identified in the
 available and adequately assessable data.
 
-insufficient_data:
+insufficient_information:
 
 Available measurements are insufficient
 to establish or reasonably exclude AKI.
