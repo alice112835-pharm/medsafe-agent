@@ -1,0 +1,673 @@
+module_id,knowledge_id,declared_type,source_id_mentions,candidate_priority,mapping_status,retrieval_eligible,notes
+KB-01,AKI-DEF-001,Clinical criteria,KDIGO-AKI-2012,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-01,AKI-STAGE-SCR-001,Clinical thresholds,KDIGO-AKI-2012,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-01,AKI-STAGE-UO-001,Clinical thresholds,KDIGO-AKI-2012,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-01,AKI-STAGE-COMB-001,Project implementation rule,KDIGO-AKI-2012,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-01,AKI-BASELINE-001,Project implementation rule,KDIGO-AKI-2012,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-01,AKI-CALC-SCR-001,Project calculation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-01,AKI-TIME-001,Project implementation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-01,AKI-CALC-UO-001,Project calculation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-01,AKI-UO-RESOLUTION-001,Project implementation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-01,AKI-REF-RANGE-001,Project interpretation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-01,AKI-DYNAMIC-RENAL-001,Project medication safety rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-01,AKI-CONTEXT-001,Project interpretation rule,KDIGO-AKI-2012,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-01,AKI-MONITOR-001,Clinical factual notes,KDIGO-AKI-2012,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-01,AKI-MED-REVIEW-001,Project implementation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-01,AKI-MISSING-001,Project implementation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-01,AKI-OUTPUT-001,Project implementation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-01,AKI-CALC-TEST-001,Original synthetic calculation examples,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-01,AKI-EVIDENCE-001,Project evidence governance rule,KDIGO-AKI-2012,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-01,AKI-VERSION-001,Project governance rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-01,AKI-DATA-LEAKAGE-001,Project research governance rule,KDIGO-AKI-2012,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-02,AKI-MGMT-EVIDENCE-001,Clinical factual notes,KDIGO-AKI-2012,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-02,AKI-MGMT-WORKFLOW-001,Project implementation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-02,AKI-MGMT-STAGE-001,Project implementation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-02,AKI-MGMT-MECHANISM-001,Project classification rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-02,AKI-MGMT-RECON-001,Project implementation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-02,AKI-MGMT-HEMO-001,Project implementation rule,KDIGO-AKI-2012,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-02,AKI-MGMT-FLUID-CALC-001,Project calculation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-02,AKI-MGMT-NECESSITY-001,Project implementation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-02,AKI-MGMT-ACTION-001,Project implementation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-02,AKI-MGMT-NEPHROTOX-001,Project implementation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-02,AKI-MGMT-NSAID-001,Project implementation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-02,AKI-MGMT-RAAS-001,Project implementation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-02,AKI-MGMT-DIURETIC-001,Project implementation rule,KDIGO-AKI-2012,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-02,AKI-MGMT-RENAL-DOSE-001,Project implementation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-02,AKI-MGMT-TDM-001,Project implementation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-02,AKI-MGMT-ANTIMICROBIAL-001,Project implementation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-02,AKI-MGMT-ELECTROLYTE-001,Project implementation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-02,AKI-MGMT-COMBINED-001,Project implementation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-02,AKI-MGMT-MONITOR-001,Project implementation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-02,AKI-MGMT-ESCALATION-001,Project implementation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-02,AKI-MGMT-OUTPUT-001,Project implementation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-02,AKI-MGMT-PRIORITY-001,Project implementation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-02,AKI-MGMT-EXPLANATION-001,Project communication rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-02,AKI-MGMT-EVIDENCE-CHECK-001,Project evidence governance rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-02,AKI-MGMT-REGISTRY-001,Project governance rule,KDIGO-AKI-2012,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-02,AKI-MGMT-RIGHTS-001,Project governance rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-03,KETO-SOURCE-001,Source metadata,DRUG-KETOROLAC-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-03,KETO-IDENTITY-001,Project identification rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-03,KETO-MECH-001,Clinical factual notes,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-03,KETO-PK-001,Clinical factual notes,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-03,KETO-CONTRA-RENAL-001,Clinical factual notes,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-03,KETO-CONTRA-OTHER-001,Project screening rule,DRUG-KETOROLAC-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-03,KETO-DOSE-001,Clinical factual notes,DRUG-KETOROLAC-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-03,KETO-DOSE-CALC-001,Project calculation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-03,KETO-DURATION-001,Project implementation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-03,KETO-RISK-001,Project implementation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-03,KETO-INTAKE-001,Project clinical reasoning rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-03,KETO-TEMPORAL-001,Project implementation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-03,KETO-UO-CALC-001,Project calculation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-03,KETO-ACCUMULATION-001,Project implementation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-03,KETO-DDI-DISEASE-001,Project implementation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-03,KETO-DDI-001,Project implementation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-03,KETO-HEMO-001,Project mechanism rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-03,KETO-NECESSITY-001,Project implementation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-03,KETO-ACTION-001,Project implementation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-03,KETO-ALTERNATIVE-001,Project implementation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-03,KETO-MONITOR-RENAL-001,Project monitoring rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-03,KETO-MONITOR-BLEED-001,Project monitoring rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-03,KETO-MONITOR-PAIN-001,Project monitoring rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-03,KETO-REASSESS-001,Project implementation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-03,KETO-CAUSALITY-001,Project reasoning rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-03,KETO-GRAPH-001,Project graph schema rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-03,KETO-PRIORITY-001,Project implementation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-03,KETO-OUTPUT-001,Project output rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-03,KETO-EVIDENCE-001,Project evidence governance rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-03,KETO-EXPLANATION-001,Project communication rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-03,KETO-LEAKAGE-001,Research governance rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-03,KETO-RIGHTS-001,Research governance rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-04,VAN-SOURCE-001,Source metadata,DRUG-VANCOMYCIN-001;DRUG-VANCOMYCIN-002;DRUG-VANCOMYCIN-003;VANCOMYCIN-TDM-2020,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-04,VAN-IDENTITY-001,Project identification rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-04,VAN-INDICATION-001,Project implementation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-04,VAN-PK-001,Project pharmacokinetic rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-04,VAN-NEPHROTOX-001,Clinical factual notes,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-04,VAN-BIDIRECTIONAL-001,Project reasoning rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-04,VAN-RISK-001,Project implementation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-04,VAN-AKI-001,Project implementation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-04,VAN-RENAL-UNSTABLE-001,Project pharmacokinetic rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-04,VAN-AUC-001,Project calculation concept,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-04,VAN-MIC-001,Project interpretation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-04,VAN-AUC-TARGET-001,Clinical factual notes,VANCOMYCIN-TDM-2020,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-04,VAN-AUC-INTERPRET-001,Project interpretation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-04,VAN-AUC-MIC-CALC-001,Project calculation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-04,VAN-TDM-INPUT-001,Project validation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-04,VAN-TDM-UNIT-001,Project calculation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-04,VAN-TDM-TROUGH-001,Project sampling rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-04,VAN-TDM-PEAK-001,Clinical factual notes,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-04,VAN-TDM-TIME-CALC-001,Project calculation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-04,VAN-PK-FIRSTORDER-001,Clinical factual notes,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-04,VAN-PK-BAYESIAN-001,Clinical factual notes,VANCOMYCIN-TDM-2020,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-04,VAN-TDM-TROUGH-LIMIT-001,Clinical factual notes,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-04,VAN-TDM-RANDOM-001,Project interpretation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-04,VAN-TDM-QUALITY-001,Project validation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-04,VAN-AUC-VALIDATE-001,Project implementation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-04,VAN-LOADING-001,Project pharmacokinetic rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-04,VAN-MAINTENANCE-001,Project pharmacokinetic rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-04,VAN-DOSE-CALC-001,Project calculation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-04,VAN-AKI-ACTION-001,Project implementation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-04,VAN-NECESSITY-001,Project implementation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-04,VAN-PTZ-001,Clinical factual notes,DRUG-VANCOMYCIN-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-04,VAN-COMBINED-RISK-001,Project implementation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-04,VAN-ALTERNATIVE-001,Project implementation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-04,VAN-MONITOR-RENAL-001,Project monitoring rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-04,VAN-MONITOR-TDM-001,Project monitoring rule,VANCOMYCIN-TDM-2020,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-04,VAN-MONITOR-INFECTION-001,Project monitoring rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-04,VAN-INFUSION-001,Clinical factual notes,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-04,VAN-RRT-001,Project scope rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-04,VAN-RECOVERY-001,Project implementation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-04,VAN-CAUSALITY-001,Project reasoning rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-04,VAN-GRAPH-001,Project graph schema rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-04,VAN-PRIORITY-001,Project implementation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-04,VAN-OUTPUT-001,Project output rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-04,VAN-EVIDENCE-001,Project governance rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-04,VAN-EXPLANATION-001,Project communication rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-04,VAN-LEAKAGE-001,Research governance rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-04,VAN-RIGHTS-001,Research governance rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-05,AG-SOURCE-001,Source metadata,DRUG-GENTAMICIN-001;ICU-ANTIMICROBIAL-TDM-2020;KDIGO-AKI-2012,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-05,AG-IDENTITY-001,Project identification rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-05,AG-INDICATION-001,Project implementation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-05,AG-MECH-001,General pharmacology,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-05,AG-PD-001,Clinical factual notes,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-05,AG-CMAX-MIC-001,Project interpretation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-05,AG-CMAX-MIC-CALC-001,Project calculation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-05,AG-PD-TARGET-001,Clinical factual notes,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-05,AG-PK-001,Clinical factual notes,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-05,AG-VD-001,General pharmacokinetic rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-05,AG-NEPHROTOX-001,Clinical factual notes,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-05,AG-BIDIRECTIONAL-001,Project reasoning rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-05,AG-OTOTOX-001,Clinical factual notes,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-05,AG-OTHER-TOX-001,Project screening rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-05,AG-RISK-001,Project implementation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-05,AG-AKI-001,Project implementation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-05,AG-CONVENTIONAL-001,Project dosing concept,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-05,AG-EXTENDED-001,Project dosing concept,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-05,AG-EXTENDED-ELIGIBILITY-001,Project validation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-05,AG-HARTFORD-001,Institutional reference metadata,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-05,AG-SYNERGY-001,Project scope rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-05,AG-LABEL-CONC-001,Clinical factual notes,DRUG-GENTAMICIN-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-05,AG-TARGET-SELECT-001,Project implementation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-05,AG-TDM-INPUT-001,Project validation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-05,AG-TDM-UNIT-001,Project calculation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-05,AG-TDM-PEAK-001,Institutional reference rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-05,AG-TDM-TROUGH-001,Project sampling rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-05,AG-TDM-RANDOM-001,Project interpretation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-05,AG-TDM-TIME-CALC-001,Project calculation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-05,AG-TDM-QUALITY-001,Project validation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-05,AG-KE-001,General PK calculation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-05,AG-KE-VALIDATE-001,Project calculation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-05,AG-KE-ASSUMPTIONS-001,Project validation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-05,AG-HALFLIFE-001,General PK calculation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-05,AG-PK-EXAMPLE-001,Original educational example,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-05,AG-CLEARANCE-001,General PK concept,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-05,AG-PK-PREDICT-001,Project scope rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-05,AG-RENAL-UNSTABLE-001,Project implementation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-05,AG-ACCUMULATION-001,Project implementation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-05,AG-INITIAL-DOSE-001,Project implementation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-05,AG-MAINTENANCE-001,Project implementation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-05,AG-DOSE-INTERVAL-001,Project interpretation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-05,AG-DOSE-CALC-001,Project calculation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-05,AG-AKI-ACTION-001,Project implementation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-05,AG-ALTERNATIVE-001,Clinical factual notes,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-05,AG-DDI-RENAL-001,Project implementation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-05,AG-DDI-OTO-001,Project implementation rule,DRUG-GENTAMICIN-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-05,AG-MONITOR-RENAL-001,Project monitoring rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-05,AG-MONITOR-OTO-001,Project monitoring rule,DRUG-GENTAMICIN-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-05,AG-MONITOR-TDM-001,Clinical factual notes,KDIGO-AKI-2012,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-05,AG-MONITOR-INFECTION-001,Project monitoring rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-05,AG-RRT-001,Project scope rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-05,AG-RECOVERY-001,Project implementation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-05,AG-CAUSALITY-001,Project reasoning rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-05,AG-GRAPH-001,Project graph schema rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-05,AG-PRIORITY-001,Project implementation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-05,AG-OUTPUT-001,Project output rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-05,AG-EVIDENCE-001,Project governance rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-05,AG-EXPLANATION-001,Project communication rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-05,AG-LEAKAGE-001,Research governance rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-05,AG-RIGHTS-001,Research governance rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-06,RD-SOURCE-001,Source metadata,CJASN-AKI-MEDICATION-2023;COCKCROFT-GAULT-1976;FDA-RENAL-PK-2024;FDA-RENAL-PK-RECAP-2024;KDIGO-AKI-2012;KDIGO-CKD-2024;NIDDK-EGFR-EQUATIONS-001;NIDDK-RENAL-DOSING-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-06,RD-EVIDENCE-HIERARCHY-001,Project governance rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-06,RD-TERMINOLOGY-001,General physiology,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-06,RD-RENAL-CLEARANCE-001,General pharmacology,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-06,RD-GFR-CLEARANCE-001,General PK concept,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-06,RD-TOTAL-CL-001,General PK concept,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-06,RD-SCR-001,Project interpretation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-06,RD-UNIT-SCR-001,Project calculation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-06,RD-CG-001,Mathematical reference,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-06,RD-CG-VALIDATE-001,Project calculation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-06,RD-CG-WEIGHT-001,Project validation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-06,RD-WEIGHT-SCOPE-001,Project implementation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-06,RD-SCR-ROUNDING-001,Project validation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-06,RD-CG-LIMITATIONS-001,Project interpretation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-06,RD-MCRCL-001,Mathematical reference,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-06,RD-MCRCL-VALIDATE-001,Project validation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-06,RD-CKDEPI-CR-001,Mathematical reference,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-06,RD-CKDEPI-VALIDATE-001,Project calculation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-06,RD-CKDEPI-CRCYS-001,Mathematical reference,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-06,RD-CYSTATIN-001,Project interpretation rule,KDIGO-CKD-2024,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-06,RD-BSA-001,Mathematical reference,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-06,RD-BSA-VALIDATE-001,Project calculation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-06,RD-EGFR-INDEXED-001,General interpretation,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-06,RD-EGFR-ABSOLUTE-001,Mathematical reference,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-06,RD-DEINDEX-VALIDATE-001,Project calculation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-06,RD-BODY-SIZE-001,Project interpretation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-06,RD-COMPARISON-001,Project interpretation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-06,RD-EQUATION-SELECT-001,Project implementation rule,FDA-RENAL-PK-2024;FDA-RENAL-PK-RECAP-2024;KDIGO-CKD-2024;NIDDK-RENAL-DOSING-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-06,RD-LABEL-001,Project retrieval rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-06,RD-THRESHOLD-001,Project calculation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-06,RD-AKI-001,Project implementation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-06,RD-STEADY-STATE-001,General physiology,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-06,RD-DETERIORATION-001,Project interpretation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-06,RD-RECOVERY-001,Project interpretation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-06,RD-STABILITY-001,Project implementation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-06,RD-VALIDITY-001,Project validation rule,CJASN-AKI-MEDICATION-2023;KDIGO-CKD-2024,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-06,RD-KINETIC-EGFR-001,Project scope rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-06,RD-FLUID-001,Project interpretation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-06,RD-ACCUMULATION-001,General PK concept,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-06,RD-HALFLIFE-001,Mathematical reference,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-06,RD-ACCUMULATION-MODEL-001,General PK calculation,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-06,RD-LOADING-001,General PK concept,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-06,RD-LOADING-AKI-001,Project implementation rule,CJASN-AKI-MEDICATION-2023,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-06,RD-MAINTENANCE-001,General PK concept,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-06,RD-MAINTENANCE-AKI-001,Project implementation rule,CJASN-AKI-MEDICATION-2023,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-06,RD-DOSE-REDUCTION-001,General PK concept,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-06,RD-INTERVAL-001,General PK concept,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-06,RD-DOSE-INTERVAL-001,Project interpretation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-06,RD-DAILY-DOSE-001,Project calculation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-06,RD-ACTUAL-EXPOSURE-001,Project implementation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-06,RD-PKPD-001,Project retrieval rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-06,RD-TDM-001,Project implementation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-06,RD-NTI-001,Project screening rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-06,RD-METABOLITES-001,Project screening rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-06,RD-TOXICITY-DISTINCTION-001,Project reasoning rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-06,RD-DRUG-DISEASE-001,Project implementation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-06,RD-RRT-001,Project scope rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-06,RD-RRT-CL-001,General PK concept,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-06,RD-REASSESS-TRIGGER-001,Project implementation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-06,RD-RECOVERY-REVIEW-001,Project implementation rule,CJASN-AKI-MEDICATION-2023,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-06,RD-RECONCILIATION-001,Project implementation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-06,RD-POST-AKI-001,Project implementation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-06,RD-MONITORING-001,Project monitoring rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-06,RD-TEMPORAL-001,Research implementation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-06,RD-PROVENANCE-001,Project data schema rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-06,RD-MISSING-001,Project validation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-06,RD-EXAMPLE-CG-001,Original educational example,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-06,RD-EXAMPLE-BSA-001,Original educational example,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-06,RD-EXAMPLE-DEINDEX-001,Original educational example,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-06,RD-EXAMPLE-UNSTABLE-001,Original educational example,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-06,RD-DETERMINISTIC-001,Research implementation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-06,RD-GRAPH-001,Project graph schema rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-06,RD-RISK-001,Project implementation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-06,RD-OUTPUT-001,Project output rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-06,RD-EVIDENCE-001,Research governance rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-06,RD-EXPLANATION-001,Project communication rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-06,RD-EXPERIMENT-001,Research governance rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-06,RD-LEAKAGE-001,Research governance rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-06,RD-RIGHTS-001,Research governance rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-SOURCE-001,Source metadata,BMJ-TRIPLE-WHAMMY-2013;DRUG-LISINOPRIL-001;DRUG-METFORMIN-001;KDIGO-AKI-2012;KDIGO-CKD-2024;NICE-AKI-NG148;SSC-SEPSIS-2026;UKKA-HYPERKALEMIA-2023;UKKA-HYPERKALEMIA-2026,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-EVIDENCE-001,Research governance rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-DEFINITION-001,General pharmacology,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-AKI-BIDIRECTIONAL-001,General pharmacology,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-CLASSIFICATION-001,Project implementation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-EXPOSURE-001,Project implementation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-OVERLAP-001,Project implementation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-MULTI-NEPHRO-001,Project screening rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-MECHANISM-001,General pharmacology,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-MULTI-ASSESS-001,Project implementation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-GLOMERULAR-001,General physiology,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-NSAID-001,General pharmacology,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-ACEARB-001,General pharmacology,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-DIURETIC-001,General pharmacology,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-TRIPLE-001,Pharmacological risk concept,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-TRIPLE-MECH-001,General pharmacology,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-TRIPLE-STUDY-001,Observational evidence,BMJ-TRIPLE-WHAMMY-2013,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-TRIPLE-DETECT-001,Project implementation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-DOUBLE-COMBINATION-001,Project screening rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-LISINOPRIL-NSAID-001,Drug-label evidence,DRUG-LISINOPRIL-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-RAS-BENEFIT-001,Guideline-linked evidence,KDIGO-CKD-2024,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-RAS-MONITOR-001,Guideline-linked evidence,KDIGO-CKD-2024,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-RAS-SCR-001,Guideline-linked evidence,KDIGO-CKD-2024,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-RAS-ACUTE-001,Guideline-linked evidence,NICE-AKI-NG148,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-RAS-HYPOTENSION-001,Guideline-linked evidence,KDIGO-CKD-2024,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-RAS-K-001,Guideline-linked evidence,KDIGO-CKD-2024,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-RAS-LOW-EGFR-001,Guideline-linked evidence,KDIGO-CKD-2024,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-RAS-DUAL-001,Guideline and label evidence,DRUG-LISINOPRIL-001;KDIGO-CKD-2024,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-MRA-001,General pharmacology,KDIGO-CKD-2024,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-DIURETIC-AKI-001,Guideline-linked evidence,KDIGO-AKI-2012,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-DIURETIC-ELECTROLYTE-001,General pharmacology,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-METFORMIN-PK-001,Drug-label evidence,DRUG-METFORMIN-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-MALA-001,Drug-label evidence,DRUG-METFORMIN-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-METFORMIN-RENAL-001,Drug-label evidence,DRUG-METFORMIN-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-METFORMIN-AKI-001,Project screening rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-METFORMIN-HYPOXIA-001,Drug-label evidence,DRUG-METFORMIN-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-METFORMIN-INTAKE-001,Drug-label evidence,DRUG-METFORMIN-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-METFORMIN-CONTRAST-001,Drug-label evidence,DRUG-METFORMIN-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-LACTATE-001,Project interpretation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-MALA-ASSESS-001,Project screening rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-METFORMIN-CI-001,Drug-label evidence,DRUG-METFORMIN-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-METFORMIN-RECOVERY-001,Project implementation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-K-PHYSIOLOGY-001,General physiology,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-K-DRUGS-001,Pharmacological screening,KDIGO-CKD-2024,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-TRIMETHOPRIM-001,General pharmacology,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-K-MULTI-001,Project screening rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-K-SEVERITY-001,Guideline-linked evidence,UKKA-HYPERKALEMIA-2026,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-K-ECG-001,Version-specific guideline evidence,UKKA-HYPERKALEMIA-2023,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-K-ESCALATE-001,Project safety rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-K-PSEUDO-001,Project interpretation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-HYPOK-001,Project screening rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-HYPOMG-001,Project screening rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-HYPONA-001,Project screening rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-ACID-BASE-001,Project interpretation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-ANION-GAP-001,Mathematical reference,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-AG-ALBUMIN-001,Project scope rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-MAP-001,Mathematical reference,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-HYPOTENSION-001,Project implementation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-DRUG-HYPOTENSION-001,Project screening rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-SEPSIS-AKI-001,General clinical physiology,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-SEPSIS-MAP-001,Guideline-linked evidence,SSC-SEPSIS-2026,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-SEPSIS-ANTIBIOTIC-001,Project safety rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-SEPSIS-PK-001,General pharmacology,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-ARC-001,General pharmacology,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-FLUID-TERMS-001,General physiology,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-FLUID-CALC-001,Mathematical reference,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-FLUID-CUMULATIVE-001,Project calculation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-HYPOVOLEMIA-001,Project interpretation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-OVERLOAD-001,Project interpretation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-FLUID-SCR-001,General physiology,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-FLUID-VD-001,General pharmacology,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-SEPSIS-FLUID-001,Guideline-linked evidence,SSC-SEPSIS-2026,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-OLIGURIA-001,Project implementation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-CONVERGENCE-001,Project reasoning rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-MONITOR-001,Project monitoring rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-TRIGGER-001,Project implementation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-MONITOR-FREQ-001,Project safety rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-REVIEW-001,Project implementation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-RESTART-001,Guideline-linked project rule,KDIGO-CKD-2024,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-ESCALATION-001,Project safety rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-CAUSALITY-001,Project reasoning rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-DECHALLENGE-001,Project reasoning rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-TEMPORAL-001,Research implementation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-MISSING-001,Project validation rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-GRAPH-NODES-001,Project graph schema rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-GRAPH-EDGES-001,Project graph schema rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-GRAPH-TRIPLE-001,Project graph schema rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-GRAPH-METFORMIN-001,Project graph schema rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-GRAPH-K-001,Project graph schema rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-GRAPH-TIME-001,Project graph schema rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-EXAMPLE-001,Original educational example,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-EXAMPLE-002,Original educational example,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-OUTPUT-001,Project output rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-ATTRIBUTION-001,Research governance rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-CONFLICT-001,Research governance rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-EXPERIMENT-001,Research governance rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-LEAKAGE-001,Research governance rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-CORPUS-001,Research governance rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-07,DD-RIGHTS-001,Research governance rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-08,BL-SOURCE-001,source_metadata,CJASN-AKI-MEDICATION-2023;DRUG-AMPICILLIN-001;DRUG-CEFEPIME-001;DRUG-CEFTRIAXONE-001;DRUG-CEFTRIAXONE-002;FDA-RENAL-PK-2024;ICU-ANTIMICROBIAL-TDM-2020;KDIGO-AKI-2012;KDIGO-CKD-2024;NIDDK-RENAL-DOSING-001;SSC-SEPSIS-2026,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-08,BL-CLASS-001,clinical_evidence_candidate,DRUG-AMPICILLIN-001;DRUG-CEFEPIME-001;DRUG-CEFTRIAXONE-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-08,BL-MOA-001,clinical_evidence_candidate,DRUG-AMPICILLIN-001;DRUG-CEFEPIME-001;DRUG-CEFTRIAXONE-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-08,BL-PD-001,clinical_evidence_candidate,ICU-ANTIMICROBIAL-TDM-2020,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-08,BL-FTMIC-001,calculation_definition,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-08,BL-PD-TARGET-001,clinical_evidence_candidate,ICU-ANTIMICROBIAL-TDM-2020,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-08,BL-PD-VALIDATE-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-08,BL-ICU-PK-001,clinical_evidence_candidate,ICU-ANTIMICROBIAL-TDM-2020,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-08,BL-AKI-ACCUM-001,clinical_evidence_candidate,CJASN-AKI-MEDICATION-2023;DRUG-CEFEPIME-001;ICU-ANTIMICROBIAL-TDM-2020,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-08,BL-AKI-ESTIMATE-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-08,BL-ARC-001,clinical_evidence_candidate,ICU-ANTIMICROBIAL-TDM-2020,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-08,BL-RECOVERY-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-08,BL-FEP-PK-001,clinical_evidence_candidate,DRUG-CEFEPIME-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-08,BL-FEP-RENAL-001,clinical_evidence_candidate,DRUG-CEFEPIME-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-08,BL-FEP-DOSE-001,clinical_evidence_candidate,DRUG-CEFEPIME-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-08,BL-FEP-DOSE-VALIDATE-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-08,BL-FEP-INITIAL-001,clinical_evidence_candidate,DRUG-CEFEPIME-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-08,BL-FEP-NEURO-001,clinical_evidence_candidate,DRUG-CEFEPIME-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-08,BL-FEP-NEURO-ASSESS-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-08,BL-FEP-NEURO-ACTION-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-08,BL-FEP-KRT-001,clinical_evidence_candidate,DRUG-CEFEPIME-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-08,BL-CRO-PK-001,clinical_evidence_candidate,DRUG-CEFTRIAXONE-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-08,BL-CRO-RENAL-001,clinical_evidence_candidate,DRUG-CEFTRIAXONE-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-08,BL-CRO-HEPATIC-001,clinical_evidence_candidate,DRUG-CEFTRIAXONE-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-08,BL-CRO-BINDING-001,clinical_evidence_candidate,DRUG-CEFTRIAXONE-001;ICU-ANTIMICROBIAL-TDM-2020,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-08,BL-CRO-NEURO-001,clinical_evidence_candidate,DRUG-CEFTRIAXONE-002,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-08,BL-CRO-BILIARY-001,clinical_evidence_candidate,DRUG-CEFTRIAXONE-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-08,BL-CRO-URINARY-001,clinical_evidence_candidate,DRUG-CEFTRIAXONE-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-08,BL-CRO-CALCIUM-001,clinical_evidence_candidate,DRUG-CEFTRIAXONE-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-08,BL-CRO-KRT-001,clinical_evidence_candidate,DRUG-CEFTRIAXONE-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-08,BL-CRO-ASSESS-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-08,BL-AMP-PK-001,clinical_evidence_candidate,DRUG-AMPICILLIN-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-08,BL-AMP-INDICATION-001,clinical_evidence_candidate,DRUG-AMPICILLIN-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-08,BL-AMP-RENAL-001,evidence_gap,DRUG-AMPICILLIN-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-08,BL-AMP-NEURO-001,clinical_evidence_candidate,DRUG-AMPICILLIN-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-08,BL-AMP-KRT-001,clinical_evidence_candidate,DRUG-AMPICILLIN-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-08,BL-AMP-INFUSION-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-08,BL-AMP-ASSESS-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-08,BL-SEPSIS-TIMING-001,clinical_evidence_candidate,SSC-SEPSIS-2026,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-08,BL-SEPSIS-INFUSION-001,clinical_evidence_candidate,SSC-SEPSIS-2026,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-08,BL-SEPSIS-STEWARDSHIP-001,clinical_evidence_candidate,SSC-SEPSIS-2026,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-08,BL-SEPSIS-BALANCE-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-08,BL-TDM-001,clinical_evidence_candidate,ICU-ANTIMICROBIAL-TDM-2020;SSC-SEPSIS-2026,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-08,BL-TDM-VALIDATE-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-08,BL-MONITOR-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-08,BL-KRT-VALIDATE-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-08,BL-GRAPH-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-08,BL-RIGHTS-001,project_governance,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-09,NEU-SOURCE-001,source_metadata,CJASN-AKI-MEDICATION-2023;CKD-PAIN-PHARM-2019;DRUG-GABAPENTIN-001;DRUG-MORPHINE-001;EXTRIP-GABAPENTINOID-2022;FDA-GABAPENTINOID-RESP-2019;FDA-RENAL-PK-2024;GABAPENTIN-MYOCLONUS-2023;KDIGO-AKI-2012;KDIGO-CKD-2024;NIDDK-RENAL-DOSING-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-09,NEU-CLASS-001,clinical_evidence_candidate,DRUG-GABAPENTIN-001;DRUG-MORPHINE-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-09,NEU-PARENT-METAB-001,clinical_evidence_candidate,CKD-PAIN-PHARM-2019;DRUG-GABAPENTIN-001;DRUG-MORPHINE-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-09,NEU-ACCUM-DISTINCT-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-09,NEU-GAB-INDICATION-001,clinical_evidence_candidate,DRUG-GABAPENTIN-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-09,NEU-GAB-MOA-001,clinical_evidence_candidate,DRUG-GABAPENTIN-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-09,NEU-GAB-PK-001,clinical_evidence_candidate,DRUG-GABAPENTIN-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-09,NEU-GAB-BIOAVAIL-001,clinical_evidence_candidate,DRUG-GABAPENTIN-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-09,NEU-GAB-HALFLIFE-001,clinical_evidence_candidate,DRUG-GABAPENTIN-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-09,NEU-GAB-RENAL-001,clinical_evidence_candidate,DRUG-GABAPENTIN-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-09,NEU-GAB-RENAL-VALIDATE-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-09,NEU-GAB-FORMULATION-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-09,NEU-GAB-AKI-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-09,NEU-GAB-CNS-001,clinical_evidence_candidate,DRUG-GABAPENTIN-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-09,NEU-GAB-MYOCLONUS-001,clinical_evidence_candidate,GABAPENTIN-MYOCLONUS-2023,true,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-09,NEU-GAB-NEURO-ASSESS-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-09,NEU-GAB-RESP-001,clinical_evidence_candidate,DRUG-GABAPENTIN-001;FDA-GABAPENTINOID-RESP-2019,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-09,NEU-GAB-WITHDRAWAL-001,clinical_evidence_candidate,DRUG-GABAPENTIN-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-09,NEU-GAB-HOLD-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-09,NEU-GAB-HD-001,clinical_evidence_candidate,DRUG-GABAPENTIN-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-09,NEU-GAB-HD-DOSE-001,clinical_evidence_candidate,DRUG-GABAPENTIN-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-09,NEU-GAB-HD-VALIDATE-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-09,NEU-GAB-EXTRIP-001,clinical_evidence_candidate,EXTRIP-GABAPENTINOID-2022,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-09,NEU-GAB-EXTRIP-VALIDATE-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-09,NEU-MOR-MOA-001,clinical_evidence_candidate,DRUG-MORPHINE-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-09,NEU-MOR-FORMULATION-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-09,NEU-MOR-METAB-001,clinical_evidence_candidate,CKD-PAIN-PHARM-2019;DRUG-MORPHINE-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-09,NEU-MOR-M3G-001,clinical_evidence_candidate,CKD-PAIN-PHARM-2019,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-09,NEU-MOR-M6G-001,clinical_evidence_candidate,CKD-PAIN-PHARM-2019,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-09,NEU-MOR-RENAL-PK-001,clinical_evidence_candidate,DRUG-MORPHINE-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-09,NEU-MOR-RENAL-001,clinical_evidence_candidate,DRUG-MORPHINE-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-09,NEU-MOR-RENAL-GAP-001,evidence_gap,DRUG-MORPHINE-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-09,NEU-MOR-AKI-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-09,NEU-MOR-NEURO-001,clinical_evidence_candidate,CKD-PAIN-PHARM-2019,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-09,NEU-MOR-NEURO-ASSESS-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-09,NEU-MOR-RESP-001,clinical_evidence_candidate,DRUG-MORPHINE-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-09,NEU-MOR-BP-001,clinical_evidence_candidate,DRUG-MORPHINE-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-09,NEU-MOR-WITHDRAWAL-001,clinical_evidence_candidate,DRUG-MORPHINE-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-09,NEU-MOR-HOLD-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-09,NEU-MOR-HD-001,clinical_evidence_candidate,CKD-PAIN-PHARM-2019,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-09,NEU-MOR-HD-ASSESS-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-09,NEU-MOR-HD-GAP-001,evidence_gap,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-09,NEU-DDI-OPIOID-001,clinical_evidence_candidate,DRUG-GABAPENTIN-001;FDA-GABAPENTINOID-RESP-2019,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-09,NEU-DDI-PK-001,clinical_evidence_candidate,DRUG-GABAPENTIN-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-09,NEU-DDI-PD-001,clinical_evidence_candidate,FDA-GABAPENTINOID-RESP-2019,true,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-09,NEU-DDI-ASSESS-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-09,NEU-RESP-RISK-001,clinical_evidence_candidate,DRUG-MORPHINE-001;FDA-GABAPENTINOID-RESP-2019,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-09,NEU-RESP-ASSESS-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-09,NEU-RESP-URGENT-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-09,NEU-MOR-REVERSAL-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-09,NEU-TEMPORAL-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-09,NEU-DOSE-ASSESS-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-09,NEU-MONITOR-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-09,NEU-RECOVERY-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-09,NEU-TDM-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-09,NEU-RISK-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-09,NEU-GRAPH-NODES-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-09,NEU-GRAPH-EDGES-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-09,NEU-RIGHTS-001,project_governance,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-10,AC-SOURCE-001,source_metadata,ASH-ANTICOAGULATION-2018;ASH-HIT-2018;CJASN-AKI-MEDICATION-2023;DRUG-ENOXAPARIN-001;FDA-RENAL-PK-2024;KDIGO-AKI-2012;KDIGO-CKD-2024;NIDDK-RENAL-DOSING-001;QH-ANTICOAGULATION-2026,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-10,AC-ENOX-CLASS-001,clinical_evidence_candidate,DRUG-ENOXAPARIN-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-10,AC-ENOX-MOA-001,clinical_evidence_candidate,DRUG-ENOXAPARIN-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-10,AC-ENOX-PD-001,clinical_evidence_candidate,DRUG-ENOXAPARIN-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-10,AC-ENOX-INTERCHANGE-001,clinical_evidence_candidate,DRUG-ENOXAPARIN-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-10,AC-ENOX-PRODUCT-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-10,AC-ENOX-PK-001,clinical_evidence_candidate,DRUG-ENOXAPARIN-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-10,AC-ENOX-HALFLIFE-001,clinical_evidence_candidate,DRUG-ENOXAPARIN-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-10,AC-ENOX-RENAL-PK-001,clinical_evidence_candidate,DRUG-ENOXAPARIN-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-10,AC-ENOX-REPEAT-001,clinical_evidence_candidate,DRUG-ENOXAPARIN-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-10,AC-ENOX-AKI-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-10,AC-ENOX-ACCUM-DISTINCT-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-10,AC-ENOX-INDICATION-001,clinical_evidence_candidate,DRUG-ENOXAPARIN-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-10,AC-ENOX-INTENSITY-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-10,AC-ENOX-RENAL-001,clinical_evidence_candidate,DRUG-ENOXAPARIN-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-10,AC-ENOX-DOSE-001,clinical_evidence_candidate,DRUG-ENOXAPARIN-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-10,AC-ENOX-RENAL-MODERATE-001,clinical_evidence_candidate,DRUG-ENOXAPARIN-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-10,AC-ENOX-ACS-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-10,AC-ENOX-DOSE-VALIDATE-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-10,AC-ENOX-UNSTABLE-001,clinical_evidence_candidate,QH-ANTICOAGULATION-2026,true,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-10,AC-ENOX-ALTERNATIVE-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-10,AC-ENOX-LOWWEIGHT-001,clinical_evidence_candidate,DRUG-ENOXAPARIN-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-10,AC-ENOX-OBESITY-001,clinical_evidence_candidate,DRUG-ENOXAPARIN-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-10,AC-ENOX-WEIGHT-001,clinical_evidence_candidate,ASH-ANTICOAGULATION-2018,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-10,AC-ENOX-DOSE-CALC-001,calculation_definition,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-10,AC-ENOX-ANTIXA-001,clinical_evidence_candidate,DRUG-ENOXAPARIN-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-10,AC-ENOX-PT-APTT-001,clinical_evidence_candidate,DRUG-ENOXAPARIN-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-10,AC-ENOX-ANTIXA-PEAK-001,clinical_evidence_candidate,DRUG-ENOXAPARIN-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-10,AC-ENOX-ANTIXA-LABEL-001,clinical_evidence_candidate,DRUG-ENOXAPARIN-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-10,AC-ENOX-ANTIXA-ASH-001,clinical_evidence_candidate,ASH-ANTICOAGULATION-2018,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-10,AC-ENOX-ANTIXA-OBESITY-001,clinical_evidence_candidate,ASH-ANTICOAGULATION-2018,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-10,AC-ENOX-ANTIXA-SCOPE-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-10,AC-ENOX-ANTIXA-TARGET-001,evidence_gap,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-10,AC-ENOX-ANTIXA-VALIDATE-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-10,AC-ENOX-ANTIXA-ASSAY-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-10,AC-ENOX-BLEED-001,clinical_evidence_candidate,DRUG-ENOXAPARIN-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-10,AC-ENOX-BLEED-ASSESS-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-10,AC-ENOX-BLEED-URGENT-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-10,AC-ENOX-DDI-001,clinical_evidence_candidate,DRUG-ENOXAPARIN-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-10,AC-ENOX-DDI-ASSESS-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-10,AC-ENOX-NEURAXIAL-001,clinical_evidence_candidate,DRUG-ENOXAPARIN-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-10,AC-ENOX-PROCEDURE-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-10,AC-ENOX-K-001,clinical_evidence_candidate,DRUG-ENOXAPARIN-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-10,AC-ENOX-CBC-001,clinical_evidence_candidate,DRUG-ENOXAPARIN-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-10,AC-ENOX-PLT-001,clinical_evidence_candidate,DRUG-ENOXAPARIN-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-10,AC-HIT-MOA-001,clinical_evidence_candidate,ASH-HIT-2018,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-10,AC-HIT-HISTORY-001,clinical_evidence_candidate,DRUG-ENOXAPARIN-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-10,AC-HIT-PLT-DECLINE-001,calculation_definition,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-10,AC-HIT-TIMING-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-10,AC-HIT-4TS-001,clinical_evidence_candidate,ASH-HIT-2018,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-10,AC-HIT-4TS-VALIDATE-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-10,AC-HIT-DIFFERENTIAL-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-10,AC-HIT-TEST-001,clinical_evidence_candidate,ASH-HIT-2018,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-10,AC-HIT-MANAGEMENT-001,clinical_evidence_candidate,ASH-HIT-2018,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-10,AC-HIT-ESCALATE-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-10,AC-HIT-MONITOR-GAP-001,evidence_gap,ASH-HIT-2018,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-10,AC-ENOX-PROTAMINE-001,clinical_evidence_candidate,DRUG-ENOXAPARIN-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-10,AC-ENOX-PROTAMINE-LIMIT-001,clinical_evidence_candidate,DRUG-ENOXAPARIN-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-10,AC-ENOX-PROTAMINE-TIME-001,clinical_evidence_candidate,DRUG-ENOXAPARIN-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-10,AC-ENOX-PROTAMINE-ADR-001,clinical_evidence_candidate,DRUG-ENOXAPARIN-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-10,AC-ENOX-PROTAMINE-ASH-001,clinical_evidence_candidate,ASH-ANTICOAGULATION-2018,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-10,AC-ENOX-PROTAMINE-VALIDATE-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-10,AC-ENOX-HD-PK-001,clinical_evidence_candidate,DRUG-ENOXAPARIN-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-10,AC-ENOX-HD-INDICATION-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-10,AC-ENOX-HD-REMOVE-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-10,AC-ENOX-KRT-VALIDATE-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-10,AC-ENOX-HD-GAP-001,evidence_gap,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-10,AC-TEMPORAL-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-10,AC-MONITOR-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-10,AC-RECOVERY-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-10,AC-RISK-BALANCE-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-10,AC-RISK-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-10,AC-GRAPH-NODES-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-10,AC-GRAPH-EDGES-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-10,AC-RIGHTS-001,project_governance,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-SOURCE-IBU-001,source_metadata,DRUG-IBUPROFEN-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-SOURCE-FUR-001,source_metadata,DRUG-FUROSEMIDE-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-SOURCE-SPI-001,source_metadata,DRUG-SPIRONOLACTONE-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-SOURCE-MTZ-001,source_metadata,DRUG-METRONIDAZOLE-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-SOURCE-AML-001,source_metadata,DRUG-AMLODIPINE-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-SOURCE-NE-001,source_metadata,DRUG-NOREPINEPHRINE-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-SOURCE-KDIGO-001,source_metadata,KDIGO-AKI-2012,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-SOURCE-SSC-001,source_metadata,SSC-SEPSIS-2026,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-SOURCE-SHARED-001,source_metadata,CJASN-AKI-MEDICATION-2023;FDA-RENAL-PK-2024;KDIGO-CKD-2024;NIDDK-RENAL-DOSING-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-IBU-CLASS-001,clinical_evidence_candidate,DRUG-IBUPROFEN-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-IBU-RENAL-001,clinical_evidence_candidate,DRUG-IBUPROFEN-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-IBU-RISK-001,clinical_evidence_candidate,DRUG-IBUPROFEN-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-IBU-DOSE-001,clinical_evidence_candidate,DRUG-IBUPROFEN-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-IBU-DOSE-VALIDATE-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-IBU-TRIPLE-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-IBU-INJURY-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-IBU-FLUID-001,clinical_evidence_candidate,DRUG-IBUPROFEN-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-IBU-DUPLICATE-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-IBU-BLEED-001,clinical_evidence_candidate,DRUG-IBUPROFEN-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-IBU-MONITOR-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-FUR-CLASS-001,clinical_evidence_candidate,DRUG-FUROSEMIDE-001;KDIGO-AKI-2012,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-FUR-AKI-PREVENT-001,clinical_evidence_candidate,KDIGO-AKI-2012,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-FUR-AKI-TREAT-001,clinical_evidence_candidate,KDIGO-AKI-2012,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-FUR-VOLUME-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-FUR-DEPLETION-001,clinical_evidence_candidate,DRUG-FUROSEMIDE-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-FUR-DOSE-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-FUR-ANURIA-001,clinical_evidence_candidate,DRUG-FUROSEMIDE-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-FUR-UO-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-FUR-RECOVERY-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-FUR-ELECTROLYTE-001,clinical_evidence_candidate,DRUG-FUROSEMIDE-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-FUR-ELECTROLYTE-VALIDATE-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-FUR-OTO-001,clinical_evidence_candidate,DRUG-FUROSEMIDE-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-FUR-AG-001,clinical_evidence_candidate,DRUG-FUROSEMIDE-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-FUR-ADMIN-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-FUR-RAAS-001,clinical_evidence_candidate,DRUG-FUROSEMIDE-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-FUR-RESISTANCE-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-FUR-MONITOR-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-SPI-CLASS-001,clinical_evidence_candidate,DRUG-SPIRONOLACTONE-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-SPI-K-MOA-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-SPI-HF-DOSE-001,clinical_evidence_candidate,DRUG-SPIRONOLACTONE-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-SPI-DOSE-VALIDATE-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-SPI-K-RISK-001,clinical_evidence_candidate,DRUG-SPIRONOLACTONE-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-SPI-CONTRA-001,clinical_evidence_candidate,DRUG-SPIRONOLACTONE-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-SPI-K-MONITOR-001,clinical_evidence_candidate,DRUG-SPIRONOLACTONE-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-SPI-K-VALIDATE-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-SPI-K-URGENT-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-SPI-RAAS-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-SPI-FUR-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-SPI-HEMO-001,clinical_evidence_candidate,DRUG-SPIRONOLACTONE-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-SPI-METABOLITE-001,clinical_evidence_candidate,DRUG-SPIRONOLACTONE-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-SPI-RESIDUAL-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-SPI-MONITOR-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-MTZ-CLASS-001,clinical_evidence_candidate,DRUG-METRONIDAZOLE-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-MTZ-PK-001,clinical_evidence_candidate,DRUG-METRONIDAZOLE-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-MTZ-RENAL-PK-001,clinical_evidence_candidate,DRUG-METRONIDAZOLE-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-MTZ-METABOLITE-001,clinical_evidence_candidate,DRUG-METRONIDAZOLE-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-MTZ-METABOLITE-VALIDATE-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-MTZ-RENAL-DOSE-001,clinical_evidence_candidate,DRUG-METRONIDAZOLE-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-MTZ-AKI-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-MTZ-HEPATIC-001,clinical_evidence_candidate,DRUG-METRONIDAZOLE-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-MTZ-HEPATIC-VALIDATE-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-MTZ-NEURO-001,clinical_evidence_candidate,DRUG-METRONIDAZOLE-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-MTZ-NEURO-DIFF-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-MTZ-NEURO-URGENT-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-MTZ-CUMULATIVE-001,calculation_definition,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-MTZ-NEURO-GAP-001,evidence_gap,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-MTZ-HD-001,clinical_evidence_candidate,DRUG-METRONIDAZOLE-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-MTZ-PD-001,clinical_evidence_candidate,DRUG-METRONIDAZOLE-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-MTZ-KRT-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-MTZ-INFECTION-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-MTZ-DDI-001,clinical_evidence_candidate,DRUG-METRONIDAZOLE-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-MTZ-MONITOR-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-AML-CLASS-001,clinical_evidence_candidate,DRUG-AMLODIPINE-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-AML-RENAL-001,clinical_evidence_candidate,DRUG-AMLODIPINE-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-AML-DOSE-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-AML-HALFLIFE-001,clinical_evidence_candidate,DRUG-AMLODIPINE-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-AML-RESIDUAL-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-AML-HEPATIC-001,clinical_evidence_candidate,DRUG-AMLODIPINE-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-AML-HYPOTENSION-001,clinical_evidence_candidate,DRUG-AMLODIPINE-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-AML-HEMO-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-AML-EDEMA-001,clinical_evidence_candidate,DRUG-AMLODIPINE-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-AML-EDEMA-VALIDATE-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-AML-NE-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-AML-MONITOR-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-NE-CLASS-001,clinical_evidence_candidate,DRUG-NOREPINEPHRINE-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-NE-INDICATION-001,clinical_evidence_candidate,DRUG-NOREPINEPHRINE-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-NE-SSC-FIRST-001,clinical_evidence_candidate,SSC-SEPSIS-2026,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-NE-MAP-001,clinical_evidence_candidate,SSC-SEPSIS-2026,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-NE-MAP-OLDER-001,clinical_evidence_candidate,SSC-SEPSIS-2026,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-NE-MAP-VALIDATE-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-NE-MAP-CALC-001,calculation_definition,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-NE-HYPOVOLEMIA-001,clinical_evidence_candidate,DRUG-NOREPINEPHRINE-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-NE-RENAL-PERFUSION-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-NE-DOSE-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-NE-UNIT-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-NE-RATE-CALC-001,calculation_definition,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-NE-FLUID-001,clinical_evidence_candidate,SSC-SEPSIS-2026,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-NE-FLUID-DYNAMIC-001,clinical_evidence_candidate,SSC-SEPSIS-2026,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-NE-FLUID-VALIDATE-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-NE-ESCALATION-001,clinical_evidence_candidate,SSC-SEPSIS-2026,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-NE-ESCALATION-VALIDATE-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-NE-ISCHEMIA-001,clinical_evidence_candidate,DRUG-NOREPINEPHRINE-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-NE-EXTRAVASATION-001,clinical_evidence_candidate,DRUG-NOREPINEPHRINE-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-NE-ACCESS-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-NE-ARRHYTHMIA-001,clinical_evidence_candidate,DRUG-NOREPINEPHRINE-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-NE-WITHDRAWAL-001,clinical_evidence_candidate,DRUG-NOREPINEPHRINE-001,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-NE-MONITOR-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-CROSS-RENAL-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-CROSS-K-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-CROSS-NEURO-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-CROSS-OTO-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-CROSS-BLEED-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-CROSS-CONFOUNDING-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-TEMPORAL-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-FLUID-CALC-001,calculation_definition,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-HEMO-TRAJECTORY-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-MONITOR-TRIGGER-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-RECOVERY-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-RISK-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-GRAPH-NODES-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-GRAPH-PHARM-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-GRAPH-CLINICAL-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-GRAPH-CONTEXT-001,project_rule,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-GAP-DOSE-001,evidence_gap,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-GAP-CLINICAL-001,evidence_gap,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
+KB-11,ADD-RIGHTS-001,project_governance,,false,PENDING,false,Literal mentions only; may include adjacent headings or registry lists; not claim mapping.
