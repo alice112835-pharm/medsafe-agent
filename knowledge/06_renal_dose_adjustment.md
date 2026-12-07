@@ -5,8 +5,8 @@
 
 - Module ID: KB-06
 - Document ID: MEDSAFE-RENAL-DOSING-001
-- Document version: 1.0.0
-- Source verification date: 2026-12-06
+- Document version: 1.0.1
+- Source verification date: 2026-12-07
 - Population: Adult hospitalized patients
 - Clinical setting: Acute and critical care
 - Scope: Renal medication safety assessment
@@ -236,7 +236,59 @@ international clinical guideline.
 
 All proposed source identifiers require
 registration and review before retrieval.
+### Updated source verification
 
+Verification date:
+2026-12-07
+
+FDA renal PK guidance:
+
+- Publication: March 2024
+- Status: Final Level 1 Guidance
+- Docket: FDA-2010-D-0133
+- Official landing page: VERIFIED
+- Guidance recap: VERIFIED
+
+KDIGO CKD 2024:
+
+Relevant practice points:
+
+- 4.2.2: Creatinine-based eGFR.
+- 4.2.3: More accurate GFR assessment.
+- 4.2.4: Nonindexed eGFR.
+- 4.2.5: Non-steady-state conditions.
+
+These are practice points, not
+graded recommendations.
+
+NIDDK resources:
+
+- Adult CKD drug dosing: VERIFIED
+- Adult eGFR equations: VERIFIED
+
+CJASN clinical review:
+
+Authors:
+Michael L Behal
+Alexander H Flannery
+Erin F Barreto
+
+PMID:
+36723347
+
+Full-text accessibility:
+VERIFIED
+
+Cockcroft-Gault original publication:
+
+Direct source reverification:
+PENDING
+
+All proposed source IDs require
+formal registry reconciliation.
+
+Source accessibility does not establish
+permission for redistribution or AI retrieval.
 ---
 
 ## 2. Evidence Hierarchy
@@ -536,7 +588,43 @@ Do not assume that measured body
 weight represents dry weight.
 
 Record the selected weight type.
+### Weight selection safeguards
 
+Project implementation rules:
+
+Distinguish measured body weight,
+estimated dry weight and drug-specific
+dosing weight.
+
+Record:
+
+- Weight value and unit.
+- Weight measurement time.
+- Weight selection method.
+- Relevant fluid accumulation.
+- Supporting clinical protocol.
+
+Do not automatically use actual body
+weight in every patient.
+
+Do not automatically substitute ideal
+or adjusted body weight.
+
+Do not apply an adjusted weight
+correction factor without a justified
+and applicable protocol.
+
+When multiple weight methods are
+clinically plausible, sensitivity
+analysis may demonstrate uncertainty.
+
+Do not select the weight method
+solely because it produces a preferred
+renal dosing category.
+
+If weight selection is unresolved,
+report the limitation and request
+professional review.
 ---
 
 ## 12. Weight Formula Scope
@@ -747,7 +835,37 @@ inputs from names or appearance.
 
 Do not label the result as
 measured GFR.
+### Laboratory standardization safeguards
 
+Reference:
+NIDDK eGFR Equations for Adults.
+
+The CKD-EPI equations use standardized
+filtration marker measurements.
+
+Project implementation rules:
+
+Record creatinine assay standardization
+when available.
+
+For the combined equation, validate:
+
+- Positive finite cystatin C.
+- Cystatin C expressed in mg/L.
+- Relevant measurement time.
+- Appropriate clinical applicability.
+
+Do not assume laboratory assay
+standardization when undocumented.
+
+Do not mix coefficients from
+different equation versions.
+
+Distinguish mathematical validity
+from clinical accuracy.
+
+Do not interpret a numerical estimate
+as an exact measurement of GFR.
 ---
 
 ## 19. CKD-EPI Creatinine-Cystatin C Equation
@@ -830,7 +948,40 @@ Source anchors:
 
 - KDIGO CKD 2024, Sections 1.2 and 4.2.
 - NIDDK adult eGFR equation resource.
+### Combined marker assessment
 
+Reference sources:
+
+- KDIGO-CKD-2024, Practice Point 4.2.3.
+- NIDDK adult eGFR equations.
+- NIDDK adult CKD drug dosing.
+
+Project implementation rules:
+
+Consider a combined creatinine-cystatin C
+estimate when additional accuracy
+is clinically important.
+
+Examples include:
+
+- Proximity to a renal dosing boundary.
+- Serious exposure-related toxicity.
+- Unusual muscle mass.
+- Unreliable creatinine-based estimates.
+
+Evaluate non-GFR determinants affecting
+both filtration markers.
+
+Do not assume the combined equation
+is always superior in every patient.
+
+Do not assume cystatin C eliminates
+estimation limitations during evolving AKI.
+
+Consider measured kidney function
+assessment when clinically appropriate.
+
+Do not invent unavailable biomarkers.
 ---
 
 ## 21. Body Surface Area
@@ -1042,7 +1193,51 @@ Cockcroft-Gault or other measures.
 Do not silently substitute a
 different equation when a reference
 specifies a particular method.
+### Regulatory and clinical applicability
 
+Reference sources:
+
+- FDA-RENAL-PK-2024
+- FDA-RENAL-PK-RECAP-2024
+- KDIGO-CKD-2024, Section 4.2
+- NIDDK-RENAL-DOSING-001
+
+Distinguish regulatory pharmacokinetic
+study recommendations from bedside
+medication dosing requirements.
+
+Project implementation rules:
+
+Identify the renal metric used by
+the applicable drug-specific reference.
+
+Possible metrics include:
+
+- Estimated creatinine clearance.
+- Measured creatinine clearance.
+- Indexed eGFR.
+- Absolute eGFR.
+- Serum creatinine.
+
+Do not impose Cockcroft-Gault
+on every medication.
+
+Do not impose de-indexed CKD-EPI
+on every medication.
+
+Do not silently reinterpret an
+indexed threshold as an absolute
+clearance threshold.
+
+If the reference does not specify
+an equation, report that uncertainty.
+
+Evaluate discrepancies between
+relevant guidelines and drug labels.
+
+Request professional review when
+the choice of renal metric may
+change medication management.
 ---
 
 ## 29. Drug Label Requirements
@@ -1268,7 +1463,48 @@ may remain clinically unsuitable.
 
 Do not use such an estimate for
 automatic dose classification.
+### Non-steady-state calculation governance
 
+Reference sources:
+
+- KDIGO-CKD-2024, Practice Point 4.2.5.
+- CJASN-AKI-MEDICATION-2023.
+
+Project implementation rules:
+
+Evaluate renal estimation using three
+independent dimensions:
+
+1. Mathematical validity.
+2. Clinical applicability.
+3. Drug-specific applicability.
+
+A mathematically valid result may
+remain unsuitable for dose selection.
+
+During evolving AKI:
+
+- Preserve supplied numerical estimates.
+- Identify the estimation method.
+- Flag non-steady-state limitations.
+- Do not treat the result as current
+  measured kidney function.
+- Do not automatically assign a definitive
+  renal dosing category.
+
+During renal recovery, reassess the
+risk of inadequate drug exposure.
+
+Do not infer steady state from
+a single creatinine measurement.
+
+Do not use BSA de-indexing to
+correct non-steady-state error.
+
+Do not fabricate kinetic eGFR.
+
+Use only information available
+at the assessment cutoff.
 ---
 
 ## 37. Kinetic eGFR
@@ -1492,7 +1728,42 @@ because renal estimation is incomplete.
 
 This prototype does not calculate
 individualized loading doses.
+### Initial exposure safeguards
 
+Reference:
+CJASN-AKI-MEDICATION-2023,
+Clinical Application section.
+
+Project implementation rules:
+
+Distinguish an initial loading dose
+from repeated maintenance treatment.
+
+Evaluate whether previous doses
+or residual drug concentrations
+are already present.
+
+Consider changes in distribution
+volume during critical illness.
+
+Do not assume renal impairment
+requires proportional loading dose
+reduction.
+
+Do not assume loading doses are
+unaffected by all clinical conditions.
+
+Evaluate drug-specific contraindications,
+maximum doses and toxicity concerns.
+
+Balance treatment urgency against
+the risks of excessive exposure.
+
+Request timely professional review
+for time-sensitive treatment.
+
+Do not calculate or prescribe an
+individualized loading dose.
 ---
 
 ## 44. Maintenance Dose
@@ -1554,7 +1825,45 @@ Potential review intents:
 - Consider temporary interruption.
 
 Do not issue autonomous dose changes.
+### Dynamic maintenance exposure review
 
+Reference:
+CJASN-AKI-MEDICATION-2023.
+
+Project implementation rules:
+
+Evaluate the clearance of both
+parent drug and relevant metabolites.
+
+Distinguish:
+
+- Potential accumulation.
+- Measured excessive exposure.
+- Suspected clinical toxicity.
+- Confirmed adverse drug reaction.
+
+Do not treat these findings as
+equivalent.
+
+Assess the appropriateness of
+dose reduction and interval extension
+using drug-specific PK/PD evidence.
+
+Consider the consequences of
+inadequate therapeutic exposure.
+
+Do not apply a universal percentage
+dose reduction based on eGFR decline.
+
+Do not assume total drug clearance
+changes in direct proportion to GFR.
+
+Reassess the regimen when renal
+function, fluid status, drug exposure
+or treatment requirements change.
+
+Do not generate autonomous
+medication adjustment orders.
 ---
 
 ## 46. Dose Reduction
@@ -1962,7 +2271,46 @@ the pre-AKI regimen.
 
 Document the required professional
 review and remaining uncertainties.
+### Recovery-phase reassessment safeguards
 
+Reference:
+CJASN-AKI-MEDICATION-2023,
+Clinical Application section.
+
+Project implementation rules:
+
+Reassess previously modified regimens
+when kidney function improves.
+
+Review:
+
+- Serial creatinine measurements.
+- Urine output trajectory.
+- Current fluid status.
+- Hemodynamic changes.
+- Actual medication administration.
+- Available drug concentrations.
+- Current treatment indication.
+- Kidney replacement therapy changes.
+
+Evaluate both excessive exposure
+and inadequate exposure.
+
+Do not infer complete renal recovery
+from one declining creatinine value.
+
+Do not automatically restore the
+pre-AKI medication regimen.
+
+Distinguish dose reassessment from
+restarting a previously held drug.
+
+Evaluate the original reason for
+medication interruption before
+considering resumption.
+
+Document the conditions requiring
+further professional reassessment.
 ---
 
 ## 61. Medication Reconciliation
@@ -2570,7 +2918,59 @@ Verify clinical factual accuracy.
 
 Confirm retrieval eligibility before
 adding the module to the active index.
+### Updated evidence and retrieval governance
 
+FDA guidance identity:
+VERIFIED
+
+FDA guidance recap accessibility:
+VERIFIED
+
+KDIGO CKD Section 4.2 review:
+PARTIAL
+
+NIDDK equation coefficient review:
+COMPLETED
+
+CJASN clinical review identity:
+VERIFIED
+
+Cockcroft-Gault original source review:
+PENDING
+
+Full knowledge-unit review:
+PENDING
+
+Public repository permission review:
+PENDING
+
+AI retrieval permission review:
+PENDING
+
+Retrieval eligible: false
+
+Separate clinical evidence from:
+
+- Mathematical equations.
+- Deterministic calculation rules.
+- Calculation unit tests.
+- Project implementation instructions.
+- Output schemas.
+- Graph relationship definitions.
+- Benchmark governance.
+
+Apply equivalent calculation and
+validation logic across all
+experimental groups.
+
+Do not give the RAG group exclusive
+access to calculation capabilities.
+
+Do not index benchmark patient data,
+ground truth or previous results.
+
+Only approved evidence units may
+enter the active retrieval corpus.
 ---
 
 ## 80. Scope and Disclaimer
