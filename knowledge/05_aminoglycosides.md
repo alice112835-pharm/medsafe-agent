@@ -5,8 +5,8 @@
 
 - Module ID: KB-05
 - Document ID: MEDSAFE-AMINOGLYCOSIDES-001
-- Document version: 1.0.0
-- Last source verification: 2026-12-06
+- Document version: 1.0.1
+- Last source verification: 2026-12-07
 - Primary drug: Gentamicin sulfate
 - Drug class: Aminoglycoside antibiotic
 - Population: Adult hospitalized patients
@@ -158,7 +158,69 @@ before activating retrieval.
 
 Register additional sources separately
 if their use is approved.
+### Additional critical care TDM reference
 
+Title:
+Antimicrobial therapeutic drug monitoring
+in critically ill adult patients:
+a Position Paper
+
+First author:
+Mohd H Abdul-Aziz
+
+Journal:
+Intensive Care Medicine
+
+Publication year:
+2020
+
+Volume:
+46
+
+Pages:
+1127-1153
+
+DOI:
+10.1007/s00134-020-06050-1
+
+PMID:
+32383061
+
+PMCID:
+PMC7223855
+
+Official full-text URL:
+https://pmc.ncbi.nlm.nih.gov/articles/PMC7223855/
+
+Relevant sections:
+
+- Aminoglycosides
+- Table 1
+- Table 4
+
+Proposed source ID:
+ICU-ANTIMICROBIAL-TDM-2020
+
+Source registration: PENDING
+Permission review: PENDING
+Retrieval eligible: false
+
+### Source verification limitations
+
+Hospira DailyMed label identity:
+VERIFIED
+
+KDIGO 2012 Chapter 3.8:
+VERIFIED
+
+UCSF Gentamicin webpage accessibility:
+VERIFIED
+
+SFVA 2025 Guidebook:
+REVERIFICATION_PENDING
+
+Do not activate unverified institutional
+protocols for automated clinical retrieval.
 ---
 
 ## 2. Drug Identification
@@ -360,7 +422,39 @@ to reach a numerical ratio.
 
 Evaluate toxicity risk, organism
 susceptibility and alternative therapy.
+### Critical care PK/PD interpretation
 
+Reference:
+Abdul-Aziz et al., 2020,
+Aminoglycosides section and Table 4.
+
+A Cmax/MIC target of approximately
+8-10 or greater is discussed for
+aminoglycoside antibacterial efficacy
+in the critical care setting.
+
+Project implementation rules:
+
+Distinguish measured post-infusion
+concentration from model-estimated Cmax.
+
+Use compatible concentration units
+for Cmax and MIC.
+
+Record the organism and MIC method
+when available.
+
+Do not fabricate an MIC value.
+
+Do not apply this target automatically
+to synergistic treatment.
+
+Do not increase exposure solely to
+achieve a numerical PK/PD target.
+
+Consider AUC-based assessment when
+supported by an appropriate external
+pharmacokinetic method.
 ---
 
 ## 9. Pharmacokinetic Characteristics
@@ -727,7 +821,33 @@ a validated nomogram calculator.
 
 Do not generate a new dosing interval
 by visually guessing a nomogram result.
+### Protocol verification safeguard
 
+Protocol verification status:
+REVERIFICATION_PENDING
+
+Retrieval eligible: false
+
+The referenced SFVA 2025 protocol
+requires direct source verification
+before retrieval activation.
+
+Project implementation rules:
+
+Do not use this protocol to determine
+a dosing interval during unstable AKI.
+
+Do not substitute a conventional
+peak or trough target for a timed
+extended-interval concentration.
+
+Do not extrapolate between different
+nomogram dose frameworks.
+
+Do not generate an individualized
+nomogram-based regimen without
+a validated implementation and
+professional review.
 ---
 
 ## 21. Synergistic Treatment
@@ -787,7 +907,43 @@ as automatically acceptable.
 
 Assess regimen, indication, sample
 timing and applicable protocol.
+### Source-specific concentration interpretation
 
+Primary source:
+DRUG-GENTAMICIN-001
+
+Source sections:
+
+- Boxed Warning
+- Dosage and Administration
+
+The label concentration warnings
+must be distinguished from
+indication-specific therapeutic targets.
+
+Additional reference:
+Abdul-Aziz et al., 2020, Table 4.
+
+The critical care position paper
+suggests a gentamicin/tobramycin
+Cmin target below 0.5 mg/L.
+
+Project implementation rules:
+
+Do not merge the label warning
+thresholds and critical care targets
+into a universal therapeutic range.
+
+Do not classify a concentration
+as acceptable solely because it
+is below the label warning threshold.
+
+Verify the drug, indication,
+monitoring method, dosing strategy
+and actual sampling time.
+
+Report uncertainty when the
+appropriate target cannot be established.
 ---
 
 ## 23. Institutional Target Selection
@@ -936,7 +1092,37 @@ solely because its label says trough.
 
 Report uncertainty when timing
 cannot be verified.
+### Temporal and sampling safeguards
 
+Distinguish:
+
+- Scheduled administration time.
+- Actual administration time.
+- Actual infusion completion time.
+- Specimen collection time.
+- Laboratory result availability time.
+
+A sample may be analytically valid
+but incorrectly classified as a trough.
+
+Do not discard a measured concentration
+solely because its timing is inappropriate
+for trough interpretation.
+
+Do not use future administration events
+to retrospectively validate a trough
+at an earlier assessment cutoff.
+
+Do not access laboratory results
+that were unavailable at the cutoff.
+
+If the next dose has not occurred,
+report intended pre-dose sampling
+rather than retrospectively confirmed
+trough classification.
+
+Evaluate the safety relevance of
+unexpected concentrations separately.
 ---
 
 ## 28. Random Concentration Assessment
@@ -1113,7 +1299,37 @@ may not predict future elimination.
 
 Do not use an unreliable estimate
 to determine a new medication regimen.
+### Additional pharmacokinetic safeguards
 
+Project implementation rules:
+
+Both concentration results must be
+available at the assessment cutoff.
+
+Verify that both samples belong to
+the same relevant elimination phase.
+
+Do not combine concentrations from
+different dosing intervals without
+an appropriate pharmacokinetic model.
+
+Distinguish an apparent historical
+elimination rate from a prediction
+of future drug clearance.
+
+During rapidly changing AKI,
+do not assume constant elimination.
+
+The prototype does not implement
+a clinically validated individualized
+pharmacokinetic dosing engine.
+
+Deterministic calculations must be
+implemented and tested separately
+from the retrieval corpus.
+
+Apply identical calculation rules
+across all experimental groups.
 ---
 
 ## 34. Half-Life Calculation
@@ -1539,7 +1755,33 @@ establishes clinical ototoxicity.
 
 Request professional review of
 potentially harmful combinations.
+### Label-specific avoidance warning
 
+Source ID: DRUG-GENTAMICIN-001
+Source section: Boxed Warning
+
+The prescribing information advises
+against concurrent exposure to potent
+diuretics such as furosemide and
+ethacrynic acid because of toxicity concerns.
+
+Project implementation rules:
+
+Distinguish a label-based avoidance
+warning from a formal contraindication.
+
+Do not downgrade a documented avoidance
+warning to an unsupported low-risk finding.
+
+Evaluate the necessity of both therapies.
+
+Consider concurrent and recent
+nephrotoxic or ototoxic exposures.
+
+Request professional medication review.
+
+Do not autonomously discontinue
+essential treatment.
 ---
 
 ## 48. Renal Monitoring
@@ -1595,7 +1837,29 @@ assessment after treatment ends.
 
 Do not diagnose permanent hearing
 loss without sufficient evidence.
+### Delayed toxicity monitoring
 
+Source ID: DRUG-GENTAMICIN-001
+Source section: Boxed Warning
+
+Auditory, vestibular or renal toxicity
+may become apparent after treatment ends.
+
+Serial audiometry may be appropriate
+when feasible, especially in patients
+with increased toxicity risk.
+
+Project implementation rules:
+
+Absence of reported auditory symptoms
+does not establish absence of injury.
+
+Consider follow-up assessment when
+clinically indicated.
+
+Do not infer that a concentration
+within a reference range eliminates
+ototoxicity risk.
 ---
 
 ## 50. TDM Monitoring Plan
@@ -1635,7 +1899,48 @@ Consider repeat assessment after:
 
 Document the intended sampling
 method and relevant administration times.
+### KDIGO recommendation grading
 
+Source ID: KDIGO-AKI-2012
+Source chapter: 3.8
+
+Recommendation 3.8.1:
+Selection of suitable less nephrotoxic
+therapeutic alternatives.
+Grade: 2A
+
+Recommendation 3.8.2:
+Once-daily dosing preference in patients
+with normal, stable kidney function.
+Grade: 2B
+
+Recommendation 3.8.3:
+TDM for multiple daily dosing
+lasting more than 24 hours.
+Grade: 1A
+
+Recommendation 3.8.4:
+TDM for once-daily dosing
+lasting more than 48 hours.
+Grade: 2C
+
+Recommendation 3.8.5:
+Local administration when feasible
+and clinically suitable.
+Grade: 2B
+
+Project implementation rules:
+
+Do not interpret the monitoring
+durations as mandatory waiting periods.
+
+Prioritize earlier reassessment
+when renal function or hemodynamic
+status changes rapidly.
+
+Do not assume that renal recovery
+immediately restores previous
+drug clearance.
 ---
 
 ## 51. Infection Response Monitoring
@@ -1997,7 +2302,32 @@ without appropriate authorization.
 Do not activate this module until
 source mapping, factual accuracy and
 reuse eligibility have been reviewed.
+### Updated source review status
 
+Primary label identity: VERIFIED
+KDIGO Chapter 3.8 verification: COMPLETED
+Core PK/PD reference review: PARTIAL
+SFVA protocol verification: PENDING
+Full knowledge-unit review: PENDING
+Public repository permission review: PENDING
+AI retrieval permission review: PENDING
+Retrieval eligible: false
+
+The proposed critical care TDM source
+requires registration in references.json.
+
+Do not index institutional nomograms,
+unapproved third-party text, project
+implementation rules, calculation examples,
+output schemas or benchmark governance
+as clinical evidence.
+
+Shared reasoning and mathematical
+validation must remain consistent
+across experimental groups.
+
+Only approved evidence units may enter
+the research retrieval corpus.
 ---
 
 ## 62. Scope and Disclaimer
