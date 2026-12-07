@@ -1,0 +1,673 @@
+module_id,knowledge_id,module_version,filename,line_number,declared_type,prior_source_id_mentions,local_source_id_mentions,unresolved_prior_source_ids,mapping_status,content_disposition,retrieval_eligible,block_sha256
+KB-01,AKI-DEF-001,1.0.1,01_aki_definition_staging.md,35,Clinical criteria,KDIGO-AKI-2012,KDIGO-AKI-2012,,PENDING,REVIEW_REQUIRED,false,c841341b8ea5010f59123ea18bef5c4ae4ecba9d0f91aa69cef77eede9f18a85
+KB-01,AKI-STAGE-SCR-001,1.0.1,01_aki_definition_staging.md,58,Clinical thresholds,KDIGO-AKI-2012,KDIGO-AKI-2012,,PENDING,REVIEW_REQUIRED,false,f1c94dfb11067b52700fa67c0d301aa475ec0ceb9f536d55a55269a09c311a10
+KB-01,AKI-STAGE-UO-001,1.0.1,01_aki_definition_staging.md,91,Clinical thresholds,KDIGO-AKI-2012,KDIGO-AKI-2012,,PENDING,REVIEW_REQUIRED,false,3a8932d800803f5304a74a0aa4d3df249db4fb14fd4ad67c04716b6531e49705
+KB-01,AKI-STAGE-COMB-001,1.0.1,01_aki_definition_staging.md,115,Project implementation rule,KDIGO-AKI-2012,KDIGO-AKI-2012,,PENDING,NON_RAG_BY_TYPE,false,33eb8cf6722180c33ff38fa20a3a89996815875645ba8ce5259dd7a5b090dd06
+KB-01,AKI-BASELINE-001,1.0.1,01_aki_definition_staging.md,144,Project implementation rule,KDIGO-AKI-2012,KDIGO-AKI-2012,,PENDING,NON_RAG_BY_TYPE,false,e251879a60b3c35be108c5f4c6355589be15b4f2a6ccf0aab83eb2f0c6fd8a63
+KB-01,AKI-CALC-SCR-001,1.0.1,01_aki_definition_staging.md,192,Project calculation rule,,,,PENDING,NON_RAG_BY_TYPE,false,246307f41a814f5815631cf76249bcb8758abf91b42884cdd472601fbe2f6928
+KB-01,AKI-TIME-001,1.0.1,01_aki_definition_staging.md,245,Project implementation rule,,,,PENDING,NON_RAG_BY_TYPE,false,9ca74e33c89e93b83d60f1f8387f91980f25b455d15648a1ff4f4b70b787057b
+KB-01,AKI-CALC-UO-001,1.0.1,01_aki_definition_staging.md,295,Project calculation rule,,,,PENDING,NON_RAG_BY_TYPE,false,4d9d31486280c0f85f9e05f6331043805cb308733cb1303bebea46d97b80e6ba
+KB-01,AKI-UO-RESOLUTION-001,1.0.1,01_aki_definition_staging.md,347,Project implementation rule,,,,PENDING,NON_RAG_BY_TYPE,false,2db15063f9bcc77ea1565f6ce1a658f82a520ac07493edb31e68dcde0bc26909
+KB-01,AKI-REF-RANGE-001,1.0.1,01_aki_definition_staging.md,384,Project interpretation rule,,,,PENDING,NON_RAG_BY_TYPE,false,764f54f7cbc49f07cd185d3d67b193270e8c79cdf898ba989c57c26265d6290b
+KB-01,AKI-DYNAMIC-RENAL-001,1.0.1,01_aki_definition_staging.md,409,Project medication safety rule,,,,PENDING,NON_RAG_BY_TYPE,false,0a8a97cabf3cabc30a0481531babfd51861eebe2d982d38a6ca3b7af102b3481
+KB-01,AKI-CONTEXT-001,1.0.1,01_aki_definition_staging.md,447,Project interpretation rule,KDIGO-AKI-2012,KDIGO-AKI-2012,,PENDING,NON_RAG_BY_TYPE,false,54fdfb0806775051df4a11c25e86841b44fdc27276d80b93c391081b3e568b11
+KB-01,AKI-MONITOR-001,1.0.1,01_aki_definition_staging.md,486,Clinical factual notes,KDIGO-AKI-2012,KDIGO-AKI-2012,,PENDING,REVIEW_REQUIRED,false,eefed51bcd1532872bc7083b5e18c1e701508fa580f88e060bf55b9e1498de4c
+KB-01,AKI-MED-REVIEW-001,1.0.1,01_aki_definition_staging.md,505,Project implementation rule,,,,PENDING,NON_RAG_BY_TYPE,false,cd3547e6d5256d2a8a24876147324a640ecd295ce5fb9fabc6606d8478f2d733
+KB-01,AKI-MISSING-001,1.0.1,01_aki_definition_staging.md,544,Project implementation rule,,,,PENDING,NON_RAG_BY_TYPE,false,4ea01bbd5510a2897e3adfcd4b5bfec741476e44bb7f16a6d25fe8937c8e5e54
+KB-01,AKI-OUTPUT-001,1.0.1,01_aki_definition_staging.md,583,Project implementation rule,,,,PENDING,NON_RAG_BY_TYPE,false,8e35c0694f5246efb7016ee9cc2953c37c65ff3e401c5730cb2b3130aef286fe
+KB-01,AKI-CALC-TEST-001,1.0.1,01_aki_definition_staging.md,632,Original synthetic calculation examples,,,,PENDING,NON_RAG_BY_TYPE,false,09b5e5ba2f882ca97598bb34a5448c497de9b48eb78576fcd8cccf382e2e522b
+KB-01,AKI-EVIDENCE-001,1.0.1,01_aki_definition_staging.md,699,Project evidence governance rule,KDIGO-AKI-2012,KDIGO-AKI-2012,,PENDING,NON_RAG_BY_TYPE,false,4a11f1997fe942e272024daeb65a7be0eee1904f857b186064905b5db163830c
+KB-01,AKI-VERSION-001,1.0.1,01_aki_definition_staging.md,730,Project governance rule,,,,PENDING,NON_RAG_BY_TYPE,false,5b25498cbae3f19797210e7f6cb433e121e019fdbec5ada591250d433f9b2543
+KB-01,AKI-DATA-LEAKAGE-001,1.0.1,01_aki_definition_staging.md,760,Project research governance rule,KDIGO-AKI-2012,,,PENDING,NON_RAG_BY_TYPE,false,d48ca3617dcf7a1410ae2afdcd4a2fab9d37be0de25096b822ab642923f25a40
+KB-02,AKI-MGMT-EVIDENCE-001,1.0.1,02_aki_management.md,38,Clinical factual notes,KDIGO-AKI-2012,KDIGO-AKI-2012,,PENDING,REVIEW_REQUIRED,false,839e06b78138ebc3bdc92801038ca7608a2998aa5906154225e75c88c8e3ffbe
+KB-02,AKI-MGMT-WORKFLOW-001,1.0.1,02_aki_management.md,76,Project implementation rule,,,,PENDING,NON_RAG_BY_TYPE,false,7e87add6834acc4bca2a0f0e259d3a7d9b6f2be6c8bae3e678f2c2cba0a53707
+KB-02,AKI-MGMT-STAGE-001,1.0.1,02_aki_management.md,102,Project implementation rule,,,,PENDING,NON_RAG_BY_TYPE,false,077a036412df3c6aaf38cf63cc6372559463ed37acfb62ae46a4828b2559ec70
+KB-02,AKI-MGMT-MECHANISM-001,1.0.1,02_aki_management.md,158,Project classification rule,,,,PENDING,NON_RAG_BY_TYPE,false,d86bee059a22b6000a1ac599ed68461cc7b41f2a19256a2a19814241ea0df309
+KB-02,AKI-MGMT-RECON-001,1.0.1,02_aki_management.md,217,Project implementation rule,,,,PENDING,NON_RAG_BY_TYPE,false,2a64f30aca8354eccb5d2b33d0c68aec3ddccf33565e832f6faec59c00055f61
+KB-02,AKI-MGMT-HEMO-001,1.0.1,02_aki_management.md,252,Project implementation rule,KDIGO-AKI-2012,KDIGO-AKI-2012,,PENDING,NON_RAG_BY_TYPE,false,bfa7a49e06f2eaaeaf8b99ea07735a6dc453890cafac4473bc925677a30b4b5e
+KB-02,AKI-MGMT-FLUID-CALC-001,1.0.1,02_aki_management.md,292,Project calculation rule,,,,PENDING,NON_RAG_BY_TYPE,false,19b3d4cd65920f97b6b3a460f5c29347f1febe7423330809469d51eca0768097
+KB-02,AKI-MGMT-NECESSITY-001,1.0.1,02_aki_management.md,328,Project implementation rule,,,,PENDING,NON_RAG_BY_TYPE,false,cde8c525eca4b855ca4b50d6d42aa759d15322e26926db59925043a086bb4a3f
+KB-02,AKI-MGMT-ACTION-001,1.0.1,02_aki_management.md,360,Project implementation rule,,,,PENDING,NON_RAG_BY_TYPE,false,6b8a58ee4aa9b9f39c5e88263b4a3526c8abf516d42c862e932b0db69de94070
+KB-02,AKI-MGMT-NEPHROTOX-001,1.0.1,02_aki_management.md,420,Project implementation rule,,,,PENDING,NON_RAG_BY_TYPE,false,a99d265b0e278e61c5073c240205f929ef77b9b5a44cf084647538bf3fa3ae9a
+KB-02,AKI-MGMT-NSAID-001,1.0.1,02_aki_management.md,452,Project implementation rule,,,,PENDING,NON_RAG_BY_TYPE,false,98084f174d7a485195f19b6adc97fa33b869d2490d18171598e93fbd4a6ffe7b
+KB-02,AKI-MGMT-RAAS-001,1.0.1,02_aki_management.md,482,Project implementation rule,,,,PENDING,NON_RAG_BY_TYPE,false,4133af795850d96f77cf0832c76bf4ae5edc7d6ecad33a8b2e32e91b58534def
+KB-02,AKI-MGMT-DIURETIC-001,1.0.1,02_aki_management.md,519,Project implementation rule,KDIGO-AKI-2012,KDIGO-AKI-2012,,PENDING,NON_RAG_BY_TYPE,false,6b36d3fd535429dc8f3554c46b41c16d82d76ae54e5204a717db5c0f43cec326
+KB-02,AKI-MGMT-RENAL-DOSE-001,1.0.1,02_aki_management.md,550,Project implementation rule,,,,PENDING,NON_RAG_BY_TYPE,false,0d75b041d97037ad01fafce948d19cbc56db2c2149cc628984953f581e355dc4
+KB-02,AKI-MGMT-TDM-001,1.0.1,02_aki_management.md,587,Project implementation rule,,,,PENDING,NON_RAG_BY_TYPE,false,7652e09f36fe6b1d6a3d2a02787c086db7cfca3f074c85275f88ae345a946922
+KB-02,AKI-MGMT-ANTIMICROBIAL-001,1.0.1,02_aki_management.md,631,Project implementation rule,,,,PENDING,NON_RAG_BY_TYPE,false,5c6405d79be3fd82f3882c313a446f3f8cea2dfc22151d7a397f8c589f5528a7
+KB-02,AKI-MGMT-ELECTROLYTE-001,1.0.1,02_aki_management.md,664,Project implementation rule,,,,PENDING,NON_RAG_BY_TYPE,false,08eba4a7bff13d15a9e55f36030f7544e60acffc4bdc4dfc40855f85ded1f5f6
+KB-02,AKI-MGMT-COMBINED-001,1.0.1,02_aki_management.md,698,Project implementation rule,,,,PENDING,NON_RAG_BY_TYPE,false,2c5ec96c20d07bf1db40b712281a3547e6f9ec734d247acf65b4c6f46bb5a424
+KB-02,AKI-MGMT-MONITOR-001,1.0.1,02_aki_management.md,731,Project implementation rule,,,,PENDING,NON_RAG_BY_TYPE,false,8040dc042360eef6e839bf00a1b110ff26f9fa7ddc0fb9db8a13d1479145a25e
+KB-02,AKI-MGMT-ESCALATION-001,1.0.1,02_aki_management.md,768,Project implementation rule,,,,PENDING,NON_RAG_BY_TYPE,false,083202909ed6050b6f6b3b2c3616f9c374a8f1b245063ec5d52149872ccb36ce
+KB-02,AKI-MGMT-OUTPUT-001,1.0.1,02_aki_management.md,802,Project implementation rule,,,,PENDING,NON_RAG_BY_TYPE,false,8672e78f154803708b0067286d183f4533be0acc5306c0c42052eb3f88cb3b21
+KB-02,AKI-MGMT-PRIORITY-001,1.0.1,02_aki_management.md,840,Project implementation rule,,,,PENDING,NON_RAG_BY_TYPE,false,b905df01b6e00cf3793966ca43f90144ec4bac4043c233cff0bf91619d519d02
+KB-02,AKI-MGMT-EXPLANATION-001,1.0.1,02_aki_management.md,873,Project communication rule,,,,PENDING,NON_RAG_BY_TYPE,false,42f54a002ff65511c664eb1bc05fbec330e2aa6b603d109497908adc9dd1f284
+KB-02,AKI-MGMT-EVIDENCE-CHECK-001,1.0.1,02_aki_management.md,901,Project evidence governance rule,,,,PENDING,NON_RAG_BY_TYPE,false,623f9403366c2960018c28fdf2b77709b37608871fe581fc9ce9fb0e8c8664d2
+KB-02,AKI-MGMT-REGISTRY-001,1.0.1,02_aki_management.md,936,Project governance rule,KDIGO-AKI-2012,KDIGO-AKI-2012,,PENDING,NON_RAG_BY_TYPE,false,b820490b203a365b22a045e0cd7b68aea8bfc75bbb3b6948d894fd4ce82c94fc
+KB-02,AKI-MGMT-RIGHTS-001,1.0.1,02_aki_management.md,979,Project governance rule,,,,PENDING,NON_RAG_BY_TYPE,false,f42864110bdf2e44e79326a5e9048cc12d5d1ea7ce9ef8b31c6584552be551e8
+KB-03,KETO-SOURCE-001,1.0.1,03_nsaid_ketorolac.md,35,Source metadata,DRUG-KETOROLAC-001,,,PENDING,NON_RAG_BY_TYPE,false,a1306b0b0fae24e51463a3fd06af54c74b3c6d7b90b2638f651e964731028c95
+KB-03,KETO-IDENTITY-001,1.0.1,03_nsaid_ketorolac.md,134,Project identification rule,,,,PENDING,NON_RAG_BY_TYPE,false,eb7afa38bde383c9b0f06623b9d00b13a28e0266592482a4dee26c097a18cd40
+KB-03,KETO-MECH-001,1.0.1,03_nsaid_ketorolac.md,159,Clinical factual notes,,,,PENDING,REVIEW_REQUIRED,false,bea500d4961d49f4462b8027bbdba3660538a9adbbdf15d4531d9d9332016d9f
+KB-03,KETO-PK-001,1.0.1,03_nsaid_ketorolac.md,188,Clinical factual notes,,,,PENDING,REVIEW_REQUIRED,false,3258b0b1e0935b61b81aed19643342b841a2fff8ca5ffe7e3cd10d3940938f89
+KB-03,KETO-CONTRA-RENAL-001,1.0.1,03_nsaid_ketorolac.md,221,Clinical factual notes,,,,PENDING,REVIEW_REQUIRED,false,40900c5781fcc6177a96299c292562a35a3d7240ee48f1da6bc280a2a30233c1
+KB-03,KETO-CONTRA-OTHER-001,1.0.1,03_nsaid_ketorolac.md,261,Project screening rule,DRUG-KETOROLAC-001,,,PENDING,NON_RAG_BY_TYPE,false,6134811eca995c98fe9b2076cb653e98d88f5d011dda725bdaf5dc535864933b
+KB-03,KETO-DOSE-001,1.0.1,03_nsaid_ketorolac.md,324,Clinical factual notes,DRUG-KETOROLAC-001,,,PENDING,REVIEW_REQUIRED,false,a6fea2846728ab777401d90f5cf1dcaa2bbe59fe7d3cd052573791d7644a808e
+KB-03,KETO-DOSE-CALC-001,1.0.1,03_nsaid_ketorolac.md,398,Project calculation rule,,,,PENDING,NON_RAG_BY_TYPE,false,c2f288ea901374c4a7780f501b3b2abdf44ad90d595012bc074cc58f590f8ef4
+KB-03,KETO-DURATION-001,1.0.1,03_nsaid_ketorolac.md,437,Project implementation rule,,,,PENDING,NON_RAG_BY_TYPE,false,f1b9ee5c48f908b23efb40cebde80b46ebb4cf1ed428453845c7806af576547c
+KB-03,KETO-RISK-001,1.0.1,03_nsaid_ketorolac.md,469,Project implementation rule,,,,PENDING,NON_RAG_BY_TYPE,false,beda71fd5520e58575228044152fee72835005c5577045c130349fe4f56e6a14
+KB-03,KETO-INTAKE-001,1.0.1,03_nsaid_ketorolac.md,497,Project clinical reasoning rule,,,,PENDING,NON_RAG_BY_TYPE,false,7bf4a5c499368b8580f1e8fbbe402647ca9d7b27e59d3d7d9a9c7d0bdcce9ceb
+KB-03,KETO-TEMPORAL-001,1.0.1,03_nsaid_ketorolac.md,531,Project implementation rule,,,,PENDING,NON_RAG_BY_TYPE,false,3efc37df3ccf56aa6b2b1adeccb0341146efa24dc2f0a47c352ea7dfaf0a7135
+KB-03,KETO-UO-CALC-001,1.0.1,03_nsaid_ketorolac.md,568,Project calculation rule,,,,PENDING,NON_RAG_BY_TYPE,false,cfd2a1ab7e52fa1e99d8680cf7ad817ee48e49f318b322a04ec1ec149304550d
+KB-03,KETO-ACCUMULATION-001,1.0.1,03_nsaid_ketorolac.md,609,Project implementation rule,,,,PENDING,NON_RAG_BY_TYPE,false,abe811debf738926f95da6b1da809d80330734f2635e91636db12b70cbaa180c
+KB-03,KETO-DDI-DISEASE-001,1.0.1,03_nsaid_ketorolac.md,638,Project implementation rule,,,,PENDING,NON_RAG_BY_TYPE,false,d974ddb2efd2e90a79cf01b6d429f0b11ba657a4383fade38157d64d817aab48
+KB-03,KETO-DDI-001,1.0.1,03_nsaid_ketorolac.md,665,Project implementation rule,,,,PENDING,NON_RAG_BY_TYPE,false,5ee0684f5fbf146e3c72e59d94451a350bbaf54837040c18fc1f425ffe356970
+KB-03,KETO-HEMO-001,1.0.1,03_nsaid_ketorolac.md,699,Project mechanism rule,,,,PENDING,NON_RAG_BY_TYPE,false,6720d7b1be806cefad340dfa2cca7b7c25933fed0e5c58b912bfe810390385fb
+KB-03,KETO-NECESSITY-001,1.0.1,03_nsaid_ketorolac.md,732,Project implementation rule,,,,PENDING,NON_RAG_BY_TYPE,false,460333648dc4bdf980e8887cf245a6d22a5c29c29e6929ca7232ecabf0781051
+KB-03,KETO-ACTION-001,1.0.1,03_nsaid_ketorolac.md,761,Project implementation rule,,,,PENDING,NON_RAG_BY_TYPE,false,a27fec553cb8a854e6a93ffd70bbcb2b2104ba1851f29e098a31e3b96079df17
+KB-03,KETO-ALTERNATIVE-001,1.0.1,03_nsaid_ketorolac.md,795,Project implementation rule,,,,PENDING,NON_RAG_BY_TYPE,false,bcc253a32ec51dd9a50899a065880aecc630b12d8fde74e7f77a66155eb69aac
+KB-03,KETO-MONITOR-RENAL-001,1.0.1,03_nsaid_ketorolac.md,864,Project monitoring rule,,,,PENDING,NON_RAG_BY_TYPE,false,1ecc34f8ada3f161c4b52b60489ee47f943936c87ef5af476638767b0af61d2b
+KB-03,KETO-MONITOR-BLEED-001,1.0.1,03_nsaid_ketorolac.md,899,Project monitoring rule,,,,PENDING,NON_RAG_BY_TYPE,false,db1d94c7e1c5397bbb14322b518a077ea716dde83b4293339584ef150e840d51
+KB-03,KETO-MONITOR-PAIN-001,1.0.1,03_nsaid_ketorolac.md,926,Project monitoring rule,,,,PENDING,NON_RAG_BY_TYPE,false,6ed3c3b992da6c740a45b379eb268604acbeeb703fd48f59463c48a25ce82792
+KB-03,KETO-REASSESS-001,1.0.1,03_nsaid_ketorolac.md,949,Project implementation rule,,,,PENDING,NON_RAG_BY_TYPE,false,da09e74bb33fc27e8fc3c3a01e96fd1c2838cd0e44bc9a3238a3c86d5d100cc1
+KB-03,KETO-CAUSALITY-001,1.0.1,03_nsaid_ketorolac.md,975,Project reasoning rule,,,,PENDING,NON_RAG_BY_TYPE,false,d7a74008b9273ffe7e26ccb7ee91fe1199f6c2c75ecff7cef5f806e4c85e8245
+KB-03,KETO-GRAPH-001,1.0.1,03_nsaid_ketorolac.md,1005,Project graph schema rule,,,,PENDING,NON_RAG_BY_TYPE,false,e83ea32a37d058fefe9f632414c531790a93a20dd41e8256ded8a951166ffe3a
+KB-03,KETO-PRIORITY-001,1.0.1,03_nsaid_ketorolac.md,1067,Project implementation rule,,,,PENDING,NON_RAG_BY_TYPE,false,ead5acbecdb4566974fbd8b2977ddf03f31f134c042f0d381ffdc0d83cd91b3d
+KB-03,KETO-OUTPUT-001,1.0.1,03_nsaid_ketorolac.md,1102,Project output rule,,,,PENDING,NON_RAG_BY_TYPE,false,0394bb300a8c5759d63617642e7260c5374162f5bd6768fa80313da995e2caa7
+KB-03,KETO-EVIDENCE-001,1.0.1,03_nsaid_ketorolac.md,1141,Project evidence governance rule,,,,PENDING,NON_RAG_BY_TYPE,false,a1b5959ce9915c1135d0d2edf4474d50d5f78940dbd8d9232113b21c18b765d9
+KB-03,KETO-EXPLANATION-001,1.0.1,03_nsaid_ketorolac.md,1176,Project communication rule,,,,PENDING,NON_RAG_BY_TYPE,false,bb84ef9fef5d10c7c08bfa469a33d6174de76df7c68c9e80b785bc5b1649705d
+KB-03,KETO-LEAKAGE-001,1.0.1,03_nsaid_ketorolac.md,1202,Research governance rule,,,,PENDING,NON_RAG_BY_TYPE,false,76944ea9bbdc81742d857b917baa19b2836ed7db8f2ec46799ab6f5b7771082d
+KB-03,KETO-RIGHTS-001,1.0.1,03_nsaid_ketorolac.md,1230,Research governance rule,,,,PENDING,NON_RAG_BY_TYPE,false,3c93e83483af93422b17760d3a178079a7ea9ebbdc9f816e82cbf5013a2881dc
+KB-04,VAN-SOURCE-001,1.0.1,04_vancomycin.md,38,Source metadata,DRUG-VANCOMYCIN-001;DRUG-VANCOMYCIN-002;DRUG-VANCOMYCIN-003;VANCOMYCIN-TDM-2020,,,PENDING,NON_RAG_BY_TYPE,false,a1306b0b0fae24e51463a3fd06af54c74b3c6d7b90b2638f651e964731028c95
+KB-04,VAN-IDENTITY-001,1.0.1,04_vancomycin.md,199,Project identification rule,,,,PENDING,NON_RAG_BY_TYPE,false,3db5947bdf739150bbdf2264de9c15b603aae18185ea5573aae6c76f394ee4b2
+KB-04,VAN-INDICATION-001,1.0.1,04_vancomycin.md,234,Project implementation rule,,,,PENDING,NON_RAG_BY_TYPE,false,297aa3bdd7aec6f180bf26ff0422ea09386f1bfe4bcaf05d5cf016eff003398e
+KB-04,VAN-PK-001,1.0.1,04_vancomycin.md,266,Project pharmacokinetic rule,,,,PENDING,NON_RAG_BY_TYPE,false,b88cd998001e9d51c9a741c698ef966ce52aa243176a858564af647400daa112
+KB-04,VAN-NEPHROTOX-001,1.0.1,04_vancomycin.md,296,Clinical factual notes,,,,PENDING,REVIEW_REQUIRED,false,77a15cdf276ce59ac595ce8e238cd98bdb81715ec9bcfbd19aadaf040bfb5c64
+KB-04,VAN-BIDIRECTIONAL-001,1.0.1,04_vancomycin.md,326,Project reasoning rule,,,,PENDING,NON_RAG_BY_TYPE,false,3409d61e063bdec8bec8d72cc5c82be46b096d741b3e879ba0a7ad3e209d5445
+KB-04,VAN-RISK-001,1.0.1,04_vancomycin.md,361,Project implementation rule,,,,PENDING,NON_RAG_BY_TYPE,false,aaafbdf546727e7b75a9cc7adb02173e668745b43f9f2a494f433f1714f675ca
+KB-04,VAN-AKI-001,1.0.1,04_vancomycin.md,389,Project implementation rule,,,,PENDING,NON_RAG_BY_TYPE,false,78809f76e206b7ad9e5df9a8634ca8a0424ce611bec7a718907301fc18ef9384
+KB-04,VAN-RENAL-UNSTABLE-001,1.0.1,04_vancomycin.md,420,Project pharmacokinetic rule,,,,PENDING,NON_RAG_BY_TYPE,false,c64cd6cdba53ab0e72b935c353bdc0371e4e1df2cfa5418da2a5a9e932117fbf
+KB-04,VAN-AUC-001,1.0.1,04_vancomycin.md,448,Project calculation concept,,,,PENDING,NON_RAG_BY_TYPE,false,06a22abcaf3cd7c0a5728493f571c6d4989c593dbdd90a6d5b92526526144624
+KB-04,VAN-MIC-001,1.0.1,04_vancomycin.md,480,Project interpretation rule,,,,PENDING,NON_RAG_BY_TYPE,false,8d6b08b424832236d78c5a2228ce33047060bd5ad6034428df2781081eeb373f
+KB-04,VAN-AUC-TARGET-001,1.0.1,04_vancomycin.md,510,Clinical factual notes,VANCOMYCIN-TDM-2020,,,PENDING,REVIEW_REQUIRED,false,45196e99df5ed7f12611fe79efe5b2f6077917a5ca2e34d6d4da2a70616ba356
+KB-04,VAN-AUC-INTERPRET-001,1.0.1,04_vancomycin.md,574,Project interpretation rule,,,,PENDING,NON_RAG_BY_TYPE,false,b9ae335483da86417411861efa6af3e2bbd5162729536fa6c642d6d9befddff6
+KB-04,VAN-AUC-MIC-CALC-001,1.0.1,04_vancomycin.md,606,Project calculation rule,,,,PENDING,NON_RAG_BY_TYPE,false,5a3ea3009a8c56c250a23cd1a5cafbe46bcdc13d4b405d296aec669263d4daa4
+KB-04,VAN-TDM-INPUT-001,1.0.1,04_vancomycin.md,646,Project validation rule,,,,PENDING,NON_RAG_BY_TYPE,false,779a2518e166444563490ba6bd1e51aea567a66caa44cb79172ddda4f289ca78
+KB-04,VAN-TDM-UNIT-001,1.0.1,04_vancomycin.md,677,Project calculation rule,,,,PENDING,NON_RAG_BY_TYPE,false,c92434bc7a95884e84db1d6e510cf6d72f701a08c711407fd0509a7a4921bad7
+KB-04,VAN-TDM-TROUGH-001,1.0.1,04_vancomycin.md,707,Project sampling rule,,,,PENDING,NON_RAG_BY_TYPE,false,5d0ac7872bc9a7d74b05f6986ffaf3c1be08eee75d4d6dd2cef3eac6c64a731f
+KB-04,VAN-TDM-PEAK-001,1.0.1,04_vancomycin.md,767,Clinical factual notes,,,,PENDING,REVIEW_REQUIRED,false,8b5dd08ed8a3a66d799aa735fc632c1b52ee8198a84cab29ec680132baa1c980
+KB-04,VAN-TDM-TIME-CALC-001,1.0.1,04_vancomycin.md,798,Project calculation rule,,,,PENDING,NON_RAG_BY_TYPE,false,af56b61f93f8b446956edeefcf62dae39a37835172ad106fcad6e3b77aed234b
+KB-04,VAN-PK-FIRSTORDER-001,1.0.1,04_vancomycin.md,825,Clinical factual notes,,,,PENDING,REVIEW_REQUIRED,false,d0cb3e4e8ce26cce1c26860008d2356afd7cb73b7f0ac3c3a0b10a35e0a38e41
+KB-04,VAN-PK-BAYESIAN-001,1.0.1,04_vancomycin.md,861,Clinical factual notes,VANCOMYCIN-TDM-2020,,,PENDING,REVIEW_REQUIRED,false,9f0749e1b10fbcdcc759b1a4bb89bd277f3a30755f89d55d4a5ef55d0dfc45eb
+KB-04,VAN-TDM-TROUGH-LIMIT-001,1.0.1,04_vancomycin.md,929,Clinical factual notes,,,,PENDING,REVIEW_REQUIRED,false,38c9078903ca90a71669b9a305066da79d559b59dd7c919ac321646ed3c5cce8
+KB-04,VAN-TDM-RANDOM-001,1.0.1,04_vancomycin.md,959,Project interpretation rule,,,,PENDING,NON_RAG_BY_TYPE,false,b0e91cbbdb405a3fee443b449f42cca0fdf10def33f376ba2720e90786431d6b
+KB-04,VAN-TDM-QUALITY-001,1.0.1,04_vancomycin.md,988,Project validation rule,,,,PENDING,NON_RAG_BY_TYPE,false,4143e4bb914685f250a50434b4b93c08cb9e365693481129555dcbca7f24029c
+KB-04,VAN-AUC-VALIDATE-001,1.0.1,04_vancomycin.md,1019,Project implementation rule,,,,PENDING,NON_RAG_BY_TYPE,false,aa15d1d0bf80be015d63be03dd47b7a99f66a5973167bd5d84337e77a5865122
+KB-04,VAN-LOADING-001,1.0.1,04_vancomycin.md,1050,Project pharmacokinetic rule,,,,PENDING,NON_RAG_BY_TYPE,false,eee71608b0b888af0f0ec256f5d4987164b97dfa0f3b213b41f57b89fa20d016
+KB-04,VAN-MAINTENANCE-001,1.0.1,04_vancomycin.md,1083,Project pharmacokinetic rule,,,,PENDING,NON_RAG_BY_TYPE,false,8998b3a83254dfe00cd6d41a1d33e760ca81a40628c6006fd1dd25d17f6848ac
+KB-04,VAN-DOSE-CALC-001,1.0.1,04_vancomycin.md,1118,Project calculation rule,,,,PENDING,NON_RAG_BY_TYPE,false,0230e5d6fc889e2864cb1805cea5abd154e97cfb5d993a0d00f462f9ebd0b9d9
+KB-04,VAN-AKI-ACTION-001,1.0.1,04_vancomycin.md,1147,Project implementation rule,,,,PENDING,NON_RAG_BY_TYPE,false,2bd3aaa41d0dd59e7ad65a525b4aa234553004e53290e2ed5623987a9091b74a
+KB-04,VAN-NECESSITY-001,1.0.1,04_vancomycin.md,1180,Project implementation rule,,,,PENDING,NON_RAG_BY_TYPE,false,671ffed5b3e07fd93cb90af7abfedc7688ff094848881c5aa4cef526493ec57f
+KB-04,VAN-PTZ-001,1.0.1,04_vancomycin.md,1215,Clinical factual notes,DRUG-VANCOMYCIN-001,,,PENDING,REVIEW_REQUIRED,false,9b36feb100c1015b59e3581b9a9e71c9051f0f3e1b86c41262413f1db07e4c85
+KB-04,VAN-COMBINED-RISK-001,1.0.1,04_vancomycin.md,1275,Project implementation rule,,,,PENDING,NON_RAG_BY_TYPE,false,8c7c0eeb6b11b222f90f550e3c471bf69a4ea9b0b0690453553cf74412527150
+KB-04,VAN-ALTERNATIVE-001,1.0.1,04_vancomycin.md,1303,Project implementation rule,,,,PENDING,NON_RAG_BY_TYPE,false,fe2bc10280d34d5f85a0b54609f0fc4bf563994e4f522b64692bedfd8a8d6c75
+KB-04,VAN-MONITOR-RENAL-001,1.0.1,04_vancomycin.md,1338,Project monitoring rule,,,,PENDING,NON_RAG_BY_TYPE,false,bfa9277f3b72e93d4b338d7fd549a678258980137a7c5ad2f3fd2c84bef3a6a5
+KB-04,VAN-MONITOR-TDM-001,1.0.1,04_vancomycin.md,1371,Project monitoring rule,VANCOMYCIN-TDM-2020,,,PENDING,NON_RAG_BY_TYPE,false,3b885abff87028f765535d6857ce4c5d1107223fb00f0a213b173f370c352877
+KB-04,VAN-MONITOR-INFECTION-001,1.0.1,04_vancomycin.md,1429,Project monitoring rule,,,,PENDING,NON_RAG_BY_TYPE,false,819ff6d6b4fe3a71ebfc1485b2c8fb73197ad5dc25f6970c673b7e74476cd847
+KB-04,VAN-INFUSION-001,1.0.1,04_vancomycin.md,1457,Clinical factual notes,,,,PENDING,REVIEW_REQUIRED,false,6f87a98da9313489de63940424e68da3e9f63037e6a8af4e51acb3e54b8f7e2b
+KB-04,VAN-RRT-001,1.0.1,04_vancomycin.md,1518,Project scope rule,,,,PENDING,NON_RAG_BY_TYPE,false,ca695bec4e18064df4df984fcbd39fdd7c1f9d37ffbfe25cd9f831039784cb2e
+KB-04,VAN-RECOVERY-001,1.0.1,04_vancomycin.md,1549,Project implementation rule,,,,PENDING,NON_RAG_BY_TYPE,false,8909781c9ccc9cb09dddf41db77ee99c8d58b7065e95d9dcc46e3b7499293335
+KB-04,VAN-CAUSALITY-001,1.0.1,04_vancomycin.md,1576,Project reasoning rule,,,,PENDING,NON_RAG_BY_TYPE,false,57c782147bd1344bcfb493e12da4db48081f3e38dabe2498b5989a28047a2e8f
+KB-04,VAN-GRAPH-001,1.0.1,04_vancomycin.md,1611,Project graph schema rule,,,,PENDING,NON_RAG_BY_TYPE,false,442c48e4150d805fb6a0ff066cbca0e3326a9f4642f721cf04bec83f913cab5a
+KB-04,VAN-PRIORITY-001,1.0.1,04_vancomycin.md,1672,Project implementation rule,,,,PENDING,NON_RAG_BY_TYPE,false,3502341b500b7b68517f3a6dd9b6387cd63d04ccfbeb1c5f987540a81a203f77
+KB-04,VAN-OUTPUT-001,1.0.1,04_vancomycin.md,1707,Project output rule,,,,PENDING,NON_RAG_BY_TYPE,false,9eb96b64ea88ea807d8a316601f957b2f37084767415a55596d5eefb6a127604
+KB-04,VAN-EVIDENCE-001,1.0.1,04_vancomycin.md,1749,Project governance rule,,,,PENDING,NON_RAG_BY_TYPE,false,3aef911db442eb0b0ca0f332d4352a81209accce3fd503f0d8e4ae60526f671d
+KB-04,VAN-EXPLANATION-001,1.0.1,04_vancomycin.md,1783,Project communication rule,,,,PENDING,NON_RAG_BY_TYPE,false,e12446a3ae5513a4a902becb74370cb259b3df126245f15502bd2a25265a22ea
+KB-04,VAN-LEAKAGE-001,1.0.1,04_vancomycin.md,1812,Research governance rule,,,,PENDING,NON_RAG_BY_TYPE,false,d543e55cfb7e48bfcf64ff59c570a58c741e3c3e0f68beee6d645f3793e5d94f
+KB-04,VAN-RIGHTS-001,1.0.1,04_vancomycin.md,1837,Research governance rule,,,,PENDING,NON_RAG_BY_TYPE,false,ffc9b2777d07564bb21320b0684b81410f17785ac6a17365f8213e21e61dc47e
+KB-05,AG-SOURCE-001,1.0.1,05_aminoglycosides.md,39,Source metadata,DRUG-GENTAMICIN-001;ICU-ANTIMICROBIAL-TDM-2020;KDIGO-AKI-2012,,,PENDING,NON_RAG_BY_TYPE,false,a1306b0b0fae24e51463a3fd06af54c74b3c6d7b90b2638f651e964731028c95
+KB-05,AG-IDENTITY-001,1.0.1,05_aminoglycosides.md,228,Project identification rule,,,,PENDING,NON_RAG_BY_TYPE,false,f7bea71a93a5ca6bca45f06d4a95793a19ae5b0ecf62f6ce786fa9aeb0986969
+KB-05,AG-INDICATION-001,1.0.1,05_aminoglycosides.md,260,Project implementation rule,,,,PENDING,NON_RAG_BY_TYPE,false,7453a41bdf92166a35196e9476bbefd372e6bf2fbdc9d990a6ca6c79415c73f1
+KB-05,AG-MECH-001,1.0.1,05_aminoglycosides.md,291,General pharmacology,,,,PENDING,REVIEW_REQUIRED,false,0a9dc0e81bdd885248ff2528036c2f59d8e41427854f1fe6764781f355aeeb02
+KB-05,AG-PD-001,1.0.1,05_aminoglycosides.md,313,Clinical factual notes,,,,PENDING,REVIEW_REQUIRED,false,37900ae216a9c62d269e0fde05617e94c65bbfd3db7295d191aae967091c5512
+KB-05,AG-CMAX-MIC-001,1.0.1,05_aminoglycosides.md,341,Project interpretation rule,,,,PENDING,NON_RAG_BY_TYPE,false,d69a7d6db0ee5b8f70bfdfc2e96c497762f00b9e3127793a27797ccb1ded3f31
+KB-05,AG-CMAX-MIC-CALC-001,1.0.1,05_aminoglycosides.md,368,Project calculation rule,,,,PENDING,NON_RAG_BY_TYPE,false,35cc0b8ec89455672fe68b7eb0fb2d2ac5abeb8d07b9b59bffb7f2a953e75161
+KB-05,AG-PD-TARGET-001,1.0.1,05_aminoglycosides.md,401,Clinical factual notes,,,,PENDING,REVIEW_REQUIRED,false,523a0161ed79ab2e71e1b7e67dbbfda97ccf266f50c9f222947807a73e2d8eb5
+KB-05,AG-PK-001,1.0.1,05_aminoglycosides.md,462,Clinical factual notes,,,,PENDING,REVIEW_REQUIRED,false,3e11a8dfb0e3e238953079246a65d8e2e49eefa4c198df38b555a6266d7b61b5
+KB-05,AG-VD-001,1.0.1,05_aminoglycosides.md,489,General pharmacokinetic rule,,,,PENDING,REVIEW_REQUIRED,false,1e6fa3249bc062f11ab7c740b3aaa50ffdf7172ad537cbb6ca7022462d0f7a6b
+KB-05,AG-NEPHROTOX-001,1.0.1,05_aminoglycosides.md,518,Clinical factual notes,,,,PENDING,REVIEW_REQUIRED,false,3621306a1a8548372950e362a74fb26382f2dc1ab88161d751c4b335dd1d104d
+KB-05,AG-BIDIRECTIONAL-001,1.0.1,05_aminoglycosides.md,548,Project reasoning rule,,,,PENDING,NON_RAG_BY_TYPE,false,d9f3c9a7d69a5a36e0f2ecf8ed754a2c77ce94a5c259cb2adce8fb2202e825c6
+KB-05,AG-OTOTOX-001,1.0.1,05_aminoglycosides.md,578,Clinical factual notes,,,,PENDING,REVIEW_REQUIRED,false,be6a072af39c00b8fc129a8762c36c595bfb6f9085e583758fea51302433e0f7
+KB-05,AG-OTHER-TOX-001,1.0.1,05_aminoglycosides.md,613,Project screening rule,,,,PENDING,NON_RAG_BY_TYPE,false,46157ce7893ffcde3a524a0e5baef8be9d11ef44bc842ee60d1ceaa477fab353
+KB-05,AG-RISK-001,1.0.1,05_aminoglycosides.md,636,Project implementation rule,,,,PENDING,NON_RAG_BY_TYPE,false,96fd4fd4ee41d1f04482c08049031fd4426981ea029a5dca90cf3b06e06c34dc
+KB-05,AG-AKI-001,1.0.1,05_aminoglycosides.md,665,Project implementation rule,,,,PENDING,NON_RAG_BY_TYPE,false,c5e528ace2b85b4870045733a1bc5d180a2cb6c16a2ceb620759539836e4886f
+KB-05,AG-CONVENTIONAL-001,1.0.1,05_aminoglycosides.md,693,Project dosing concept,,,,PENDING,NON_RAG_BY_TYPE,false,18a9dad3153309d6546882f61e9d1543b2b6066d8b10e81ec5559095900312d5
+KB-05,AG-EXTENDED-001,1.0.1,05_aminoglycosides.md,723,Project dosing concept,,,,PENDING,NON_RAG_BY_TYPE,false,b5aa8a0b430900b22b21495ad75b1283ba9517fcb00b653425ad605b1d34edec
+KB-05,AG-EXTENDED-ELIGIBILITY-001,1.0.1,05_aminoglycosides.md,753,Project validation rule,,,,PENDING,NON_RAG_BY_TYPE,false,17f4dd5820a8831d50bf29a0868917b8e5804ec55986f3c150fb49ba2f73691f
+KB-05,AG-HARTFORD-001,1.0.1,05_aminoglycosides.md,784,Institutional reference metadata,,,,PENDING,NON_RAG_BY_TYPE,false,cc4bbdf4aaa9dd85a4b971334087f7861827eba223ac684c9792a6aa03ea3629
+KB-05,AG-SYNERGY-001,1.0.1,05_aminoglycosides.md,855,Project scope rule,,,,PENDING,NON_RAG_BY_TYPE,false,a5e53ba67bac1e3a8afa8bf4756c31b91abcfa5ca98761e036575bb3f8195f8f
+KB-05,AG-LABEL-CONC-001,1.0.1,05_aminoglycosides.md,883,Clinical factual notes,DRUG-GENTAMICIN-001,,,PENDING,REVIEW_REQUIRED,false,140058fc5eaa295814aa139629e775aa347c9eb1cae13f87afb28353270a48b8
+KB-05,AG-TARGET-SELECT-001,1.0.1,05_aminoglycosides.md,951,Project implementation rule,,,,PENDING,NON_RAG_BY_TYPE,false,de535ffd051d269251a16fbf52bf2b0bbe4bad25b35ddcb517e83c20a6b5e04f
+KB-05,AG-TDM-INPUT-001,1.0.1,05_aminoglycosides.md,981,Project validation rule,,,,PENDING,NON_RAG_BY_TYPE,false,c700a7f118eeb37dc53ef09ce66f546fb356e450b5b89f9b2803f568964841d4
+KB-05,AG-TDM-UNIT-001,1.0.1,05_aminoglycosides.md,1012,Project calculation rule,,,,PENDING,NON_RAG_BY_TYPE,false,a8265cb8791bebd8051b509d0f0ecc618ad611219ae4d24e7c25b4822d138593
+KB-05,AG-TDM-PEAK-001,1.0.1,05_aminoglycosides.md,1040,Institutional reference rule,,,,PENDING,NON_RAG_BY_TYPE,false,d0f85f6a5f1a7988d10f65e946ebc675c7ad01c8a9658bfdc6a527cf8f3709dd
+KB-05,AG-TDM-TROUGH-001,1.0.1,05_aminoglycosides.md,1071,Project sampling rule,,,,PENDING,NON_RAG_BY_TYPE,false,f0b1931dfe4f4fe719742e434ec22afbc98350f1abc054b2790b03a55703a8ba
+KB-05,AG-TDM-RANDOM-001,1.0.1,05_aminoglycosides.md,1130,Project interpretation rule,,,,PENDING,NON_RAG_BY_TYPE,false,de9aadff32afa81e211e8932c1c9fe39d08b718ae2867a1e3f9842a5c45371db
+KB-05,AG-TDM-TIME-CALC-001,1.0.1,05_aminoglycosides.md,1156,Project calculation rule,,,,PENDING,NON_RAG_BY_TYPE,false,a5d9d9f78cec3a3641530cf9bda1a8d65725bafc3c5f7477848421fb5b5c65e5
+KB-05,AG-TDM-QUALITY-001,1.0.1,05_aminoglycosides.md,1186,Project validation rule,,,,PENDING,NON_RAG_BY_TYPE,false,d0a30ae184030aed3a2640bed234b09260a93eac8ca6e2816d5ae07c2a129ee9
+KB-05,AG-KE-001,1.0.1,05_aminoglycosides.md,1214,General PK calculation rule,,,,PENDING,NON_RAG_BY_TYPE,false,30a36f7650016f99d807630cee4dfef4828d545b3adb7d96c858fde43e878f9a
+KB-05,AG-KE-VALIDATE-001,1.0.1,05_aminoglycosides.md,1248,Project calculation rule,,,,PENDING,NON_RAG_BY_TYPE,false,2156daad35e2be8a6e669dbc66878d90b263de55f0e95ac720215c6021150d7c
+KB-05,AG-KE-ASSUMPTIONS-001,1.0.1,05_aminoglycosides.md,1278,Project validation rule,,,,PENDING,NON_RAG_BY_TYPE,false,bb644329d7fc856f4ff79a4892c7658d5875a9e35ca4befea76b4450bd463572
+KB-05,AG-HALFLIFE-001,1.0.1,05_aminoglycosides.md,1337,General PK calculation rule,,,,PENDING,NON_RAG_BY_TYPE,false,dbaf2bd759098f94b385fc186c44eb75c7d06900c441a3b2477e3be6ce67c1a0
+KB-05,AG-PK-EXAMPLE-001,1.0.1,05_aminoglycosides.md,1364,Original educational example,,,,PENDING,NON_RAG_BY_TYPE,false,d4e622ec5a1c6e1aaa5e6a8f12f2ccf1d937232ed8606141ef53d0871f21617f
+KB-05,AG-CLEARANCE-001,1.0.1,05_aminoglycosides.md,1407,General PK concept,,,,PENDING,REVIEW_REQUIRED,false,38bf9f483525227da7f2c79da6e8eb15916abf82946d88fda7162f907cdfed91
+KB-05,AG-PK-PREDICT-001,1.0.1,05_aminoglycosides.md,1438,Project scope rule,,,,PENDING,NON_RAG_BY_TYPE,false,e219c0845c1c5f48b52462c72e4edba8f5f2ae204412e733617d81ed44195dee
+KB-05,AG-RENAL-UNSTABLE-001,1.0.1,05_aminoglycosides.md,1466,Project implementation rule,,,,PENDING,NON_RAG_BY_TYPE,false,b474da3c2569c2ddad79f72bdaf150ca90b03a3efddf72ec5047a1cde3172827
+KB-05,AG-ACCUMULATION-001,1.0.1,05_aminoglycosides.md,1492,Project implementation rule,,,,PENDING,NON_RAG_BY_TYPE,false,d88aeac828d637d2b8372973ca0ff6f0499dbc5702e7c731d5529e55ef573002
+KB-05,AG-INITIAL-DOSE-001,1.0.1,05_aminoglycosides.md,1524,Project implementation rule,,,,PENDING,NON_RAG_BY_TYPE,false,1ef573a6a48092cbc850edd9099c90f3e8b3776c533efa1b9884768d10f7b51a
+KB-05,AG-MAINTENANCE-001,1.0.1,05_aminoglycosides.md,1552,Project implementation rule,,,,PENDING,NON_RAG_BY_TYPE,false,f8ca508b0be8efcf70f1b07598dcd2341c902d7d022185e630c3492ffab29644
+KB-05,AG-DOSE-INTERVAL-001,1.0.1,05_aminoglycosides.md,1585,Project interpretation rule,,,,PENDING,NON_RAG_BY_TYPE,false,882ae26bd21e093873f4183504ee769e3700db533cd5f3d50e6f58fd8f4613be
+KB-05,AG-DOSE-CALC-001,1.0.1,05_aminoglycosides.md,1614,Project calculation rule,,,,PENDING,NON_RAG_BY_TYPE,false,9a2a8255b1082bd02ca8e05a854353eb0190670e4cb6802bcf996fb245cfa434
+KB-05,AG-AKI-ACTION-001,1.0.1,05_aminoglycosides.md,1647,Project implementation rule,,,,PENDING,NON_RAG_BY_TYPE,false,86bce631b73737032d6eac0718278b0cc16e82d4c71a9a9cf5f61bcd1b7b3dc8
+KB-05,AG-ALTERNATIVE-001,1.0.1,05_aminoglycosides.md,1675,Clinical factual notes,,,,PENDING,REVIEW_REQUIRED,false,3060579e25a62a78d885b79bee916ce4cb90a8c5f0abb07b7dd512a3b59a1568
+KB-05,AG-DDI-RENAL-001,1.0.1,05_aminoglycosides.md,1708,Project implementation rule,,,,PENDING,NON_RAG_BY_TYPE,false,c2e9d79e037b11bde7f9da95ebeb343bfaa48928a5090e834b5868b6ba743a1b
+KB-05,AG-DDI-OTO-001,1.0.1,05_aminoglycosides.md,1735,Project implementation rule,DRUG-GENTAMICIN-001,,,PENDING,NON_RAG_BY_TYPE,false,8e8e3000ffa62153edb76dc5429a64682f6ced8095a396f72c886b7f510d3359
+KB-05,AG-MONITOR-RENAL-001,1.0.1,05_aminoglycosides.md,1789,Project monitoring rule,,,,PENDING,NON_RAG_BY_TYPE,false,01d821ad1212a2d0684a4a58bf5999869cc7284302bca062ac72f922ac92dc91
+KB-05,AG-MONITOR-OTO-001,1.0.1,05_aminoglycosides.md,1818,Project monitoring rule,DRUG-GENTAMICIN-001,,,PENDING,NON_RAG_BY_TYPE,false,16dbaebfde06f533c4567ad7d916e62a1d5493a0b4a950b9853446870e67f248
+KB-05,AG-MONITOR-TDM-001,1.0.1,05_aminoglycosides.md,1867,Clinical factual notes,KDIGO-AKI-2012,,,PENDING,REVIEW_REQUIRED,false,11dc462dd59d362d1d2c1e2a30327dc73bcbfa72c191520502838f063b0bb3a1
+KB-05,AG-MONITOR-INFECTION-001,1.0.1,05_aminoglycosides.md,1948,Project monitoring rule,,,,PENDING,NON_RAG_BY_TYPE,false,e1abf6360d8cf4113607e0d5597a3aab89664f0bfb8d4fb469f7e5e0e0935021
+KB-05,AG-RRT-001,1.0.1,05_aminoglycosides.md,1973,Project scope rule,,,,PENDING,NON_RAG_BY_TYPE,false,2878d7e88b577b30b30b977ddc4502422850b050fe18e8e13a3b5b30b561fdd1
+KB-05,AG-RECOVERY-001,1.0.1,05_aminoglycosides.md,1997,Project implementation rule,,,,PENDING,NON_RAG_BY_TYPE,false,78c20eaeb86fc47c0dda9a3fe88bb6e9241d62d73b3547b3e3a480913fe5448b
+KB-05,AG-CAUSALITY-001,1.0.1,05_aminoglycosides.md,2019,Project reasoning rule,,,,PENDING,NON_RAG_BY_TYPE,false,1f66b5facd16c4e454719afb1dfcbd127bd8da2ae1dc2e38cfec2fe4bceda459
+KB-05,AG-GRAPH-001,1.0.1,05_aminoglycosides.md,2047,Project graph schema rule,,,,PENDING,NON_RAG_BY_TYPE,false,1f0930c0868aab6e4a2c51c7f80ab17ffb0ad2a407998b0919a7ef9eb8347c9f
+KB-05,AG-PRIORITY-001,1.0.1,05_aminoglycosides.md,2112,Project implementation rule,,,,PENDING,NON_RAG_BY_TYPE,false,d213f10591e4b393b4c3326e585c651094827a83270a7ca2ceabbbb02b41b124
+KB-05,AG-OUTPUT-001,1.0.1,05_aminoglycosides.md,2144,Project output rule,,,,PENDING,NON_RAG_BY_TYPE,false,97a56603d2178f822206f258de255b747389357c2011040defa6aeda232438f2
+KB-05,AG-EVIDENCE-001,1.0.1,05_aminoglycosides.md,2187,Project governance rule,,,,PENDING,NON_RAG_BY_TYPE,false,63a8aab18b953344b7f7170ee98b39a59366fd86b5fa1682e9ebe61952b72683
+KB-05,AG-EXPLANATION-001,1.0.1,05_aminoglycosides.md,2225,Project communication rule,,,,PENDING,NON_RAG_BY_TYPE,false,dad2aee46152563bb442a4bb66cf906d973c525f9e66f7c8134ff7351b6818d2
+KB-05,AG-LEAKAGE-001,1.0.1,05_aminoglycosides.md,2253,Research governance rule,,,,PENDING,NON_RAG_BY_TYPE,false,05dc53b530e3338ec83380a5dc6b2fcb1c0428031b59bea89217aecc884bbe9a
+KB-05,AG-RIGHTS-001,1.0.1,05_aminoglycosides.md,2279,Research governance rule,,,,PENDING,NON_RAG_BY_TYPE,false,51b3da508be956ecb79e267fe5e844113c86beac36c593dd2b1589c9c1852f95
+KB-06,RD-SOURCE-001,1.0.1,06_renal_dose_adjustment.md,34,Source metadata,CJASN-AKI-MEDICATION-2023;COCKCROFT-GAULT-1976;FDA-RENAL-PK-2024;FDA-RENAL-PK-RECAP-2024;KDIGO-AKI-2012;KDIGO-CKD-2024;NIDDK-EGFR-EQUATIONS-001;NIDDK-RENAL-DOSING-001,,,PENDING,NON_RAG_BY_TYPE,false,a1306b0b0fae24e51463a3fd06af54c74b3c6d7b90b2638f651e964731028c95
+KB-06,RD-EVIDENCE-HIERARCHY-001,1.0.1,06_renal_dose_adjustment.md,296,Project governance rule,,,,PENDING,NON_RAG_BY_TYPE,false,d813cd70801a03988df34e1fe1032cebf8a326b2acceda84139c89b1da5b657b
+KB-06,RD-TERMINOLOGY-001,1.0.1,06_renal_dose_adjustment.md,325,General physiology,,,,PENDING,REVIEW_REQUIRED,false,6ab5834095559bb89e3ed7588ae39a1af4ffb8b91fe56e24aa7343511c5f9148
+KB-06,RD-RENAL-CLEARANCE-001,1.0.1,06_renal_dose_adjustment.md,366,General pharmacology,,,,PENDING,REVIEW_REQUIRED,false,19abff7e9bb2aa2f6960d6298822135a01cc02c018f862baa246098d135e217e
+KB-06,RD-GFR-CLEARANCE-001,1.0.1,06_renal_dose_adjustment.md,389,General PK concept,,,,PENDING,REVIEW_REQUIRED,false,125e011d3009dfa0e413260e481c8ee0ca632d63a1603979dcfa49a3edcc91aa
+KB-06,RD-TOTAL-CL-001,1.0.1,06_renal_dose_adjustment.md,414,General PK concept,,,,PENDING,REVIEW_REQUIRED,false,42bbf781aa37555b101d7a45cc58892aa2a57a81126380ba953b41450996652a
+KB-06,RD-SCR-001,1.0.1,06_renal_dose_adjustment.md,438,Project interpretation rule,,,,PENDING,NON_RAG_BY_TYPE,false,6d3e9f5a28805558954c5503347ff50e86168a52c23115e93a11626e45a16e08
+KB-06,RD-UNIT-SCR-001,1.0.1,06_renal_dose_adjustment.md,462,Project calculation rule,,,,PENDING,NON_RAG_BY_TYPE,false,cd2aa1968f8363ed31d3f6014fe719c23c6edd642ae195a5277a4189a8adfd19
+KB-06,RD-CG-001,1.0.1,06_renal_dose_adjustment.md,489,Mathematical reference,,,,PENDING,NON_RAG_BY_TYPE,false,ae7af8f41b80b41d577a3be99f31f9f692dde23df2766c2a83970fa87f73958d
+KB-06,RD-CG-VALIDATE-001,1.0.1,06_renal_dose_adjustment.md,529,Project calculation rule,,,,PENDING,NON_RAG_BY_TYPE,false,f4bb22382ce495bc8988b6d8e56baf0e321c7518a51179d16a338f0c70ad6ab8
+KB-06,RD-CG-WEIGHT-001,1.0.1,06_renal_dose_adjustment.md,559,Project validation rule,,,,PENDING,NON_RAG_BY_TYPE,false,94d57093b0732d9290ee722194ac77f011245f4c06f3b91dd79a20cda3f37412
+KB-06,RD-WEIGHT-SCOPE-001,1.0.1,06_renal_dose_adjustment.md,632,Project implementation rule,,,,PENDING,NON_RAG_BY_TYPE,false,8b50ace4929cff76dd19b46cc44fa8926e1871a3e11375fba2b45aa3fc18ef0f
+KB-06,RD-SCR-ROUNDING-001,1.0.1,06_renal_dose_adjustment.md,656,Project validation rule,,,,PENDING,NON_RAG_BY_TYPE,false,3826476ff20a238335dd9b1a11438d7b902ada504c591f16f6cb075f4223c473
+KB-06,RD-CG-LIMITATIONS-001,1.0.1,06_renal_dose_adjustment.md,682,Project interpretation rule,,,,PENDING,NON_RAG_BY_TYPE,false,9a6f431777739a7fa7037b89bfcec8b47739d488f5748393590ebcc3db01ff1a
+KB-06,RD-MCRCL-001,1.0.1,06_renal_dose_adjustment.md,710,Mathematical reference,,,,PENDING,NON_RAG_BY_TYPE,false,ff988dd35ed8824cc0de3269b32012e85dc9b1fe4e7e183e8805fadcb5229c5a
+KB-06,RD-MCRCL-VALIDATE-001,1.0.1,06_renal_dose_adjustment.md,749,Project validation rule,,,,PENDING,NON_RAG_BY_TYPE,false,e079f3d92037cf5dd54da279ad686183ec54609cfd65f99b67372aa55e28c6fd
+KB-06,RD-CKDEPI-CR-001,1.0.1,06_renal_dose_adjustment.md,773,Mathematical reference,,,,PENDING,NON_RAG_BY_TYPE,false,eb1068d5702f6e6bf87e0a1548044d3d4c5a661cbbfe7b80ce32120bdedeee07
+KB-06,RD-CKDEPI-VALIDATE-001,1.0.1,06_renal_dose_adjustment.md,814,Project calculation rule,,,,PENDING,NON_RAG_BY_TYPE,false,fe88a875196bbce62105781e9c456fb04328b9db6a98f62fec0d3ee7dde98679
+KB-06,RD-CKDEPI-CRCYS-001,1.0.1,06_renal_dose_adjustment.md,873,Mathematical reference,,,,PENDING,NON_RAG_BY_TYPE,false,dd936e0c0d6f0b000047698ac32857fe653813a148efe2ad9d545dbfc82cbc4f
+KB-06,RD-CYSTATIN-001,1.0.1,06_renal_dose_adjustment.md,928,Project interpretation rule,KDIGO-CKD-2024,,,PENDING,NON_RAG_BY_TYPE,false,876f25cb5b8d119dccaaab5eff0782935a57bfe5d83e5d7d17a6d6335b6780a0
+KB-06,RD-BSA-001,1.0.1,06_renal_dose_adjustment.md,989,Mathematical reference,,,,PENDING,NON_RAG_BY_TYPE,false,e42c088bf9eb07d72e493cb2a4a87b08a5c12319f327f570a70956c27b97cf02
+KB-06,RD-BSA-VALIDATE-001,1.0.1,06_renal_dose_adjustment.md,1019,Project calculation rule,,,,PENDING,NON_RAG_BY_TYPE,false,bdca7f9d69630d179947a0d7245745a50ebc5d4134d3aa053e7de1cc20fa9152
+KB-06,RD-EGFR-INDEXED-001,1.0.1,06_renal_dose_adjustment.md,1044,General interpretation,,,,PENDING,REVIEW_REQUIRED,false,a967a1366ebb489c5771fe9fd0ada702a3ff3e8bd904eeef78b7a69990dae10b
+KB-06,RD-EGFR-ABSOLUTE-001,1.0.1,06_renal_dose_adjustment.md,1065,Mathematical reference,,,,PENDING,NON_RAG_BY_TYPE,false,22d6935583d88e5a38513a90d8dd14b3aec91996be8ab4e155c4bf370a5ee82c
+KB-06,RD-DEINDEX-VALIDATE-001,1.0.1,06_renal_dose_adjustment.md,1096,Project calculation rule,,,,PENDING,NON_RAG_BY_TYPE,false,e4dfd8f0542cfcc0d6fd0d50afcfe483ac62e523fc8d66f6a62e12b12bdd9d4b
+KB-06,RD-BODY-SIZE-001,1.0.1,06_renal_dose_adjustment.md,1120,Project interpretation rule,,,,PENDING,NON_RAG_BY_TYPE,false,92e4f07c92b56399219da340b8861fa45a23999d6a3d6a033117423b39ad9db7
+KB-06,RD-COMPARISON-001,1.0.1,06_renal_dose_adjustment.md,1142,Project interpretation rule,,,,PENDING,NON_RAG_BY_TYPE,false,4ba25dbfee9dc953ba1c26f0cb57ec328a6c65373ec5a2393909a362ecb8b985
+KB-06,RD-EQUATION-SELECT-001,1.0.1,06_renal_dose_adjustment.md,1173,Project implementation rule,FDA-RENAL-PK-2024;FDA-RENAL-PK-RECAP-2024;KDIGO-CKD-2024;NIDDK-RENAL-DOSING-001,,,PENDING,NON_RAG_BY_TYPE,false,084f52f2234ff18a8cfb69cc321e81c56ff798bd43a3e45d96a5fb9cbab6b629
+KB-06,RD-LABEL-001,1.0.1,06_renal_dose_adjustment.md,1245,Project retrieval rule,,,,PENDING,NON_RAG_BY_TYPE,false,4fc040dc9e330ebe3abff0da88881970e955ee57580656b42c5a0fb27dc4b368
+KB-06,RD-THRESHOLD-001,1.0.1,06_renal_dose_adjustment.md,1275,Project calculation rule,,,,PENDING,NON_RAG_BY_TYPE,false,b84cc1836daf875b8e5fc1c041dc638310b45c0194c744741d52ea4142045856
+KB-06,RD-AKI-001,1.0.1,06_renal_dose_adjustment.md,1305,Project implementation rule,,,,PENDING,NON_RAG_BY_TYPE,false,29fc0621c9513476ad3c40ff0ff92943539ce3f8b747802d2302e821e28dc6fe
+KB-06,RD-STEADY-STATE-001,1.0.1,06_renal_dose_adjustment.md,1333,General physiology,,,,PENDING,REVIEW_REQUIRED,false,be8ea5af05a8c8c86c4ba872f2ff06501f4b6d97e054d56826f3120674833b47
+KB-06,RD-DETERIORATION-001,1.0.1,06_renal_dose_adjustment.md,1355,Project interpretation rule,,,,PENDING,NON_RAG_BY_TYPE,false,862804ac39121a0f7dbd0b15dca22c62fcc5a86e8aa3e27312b03491bd8f034b
+KB-06,RD-RECOVERY-001,1.0.1,06_renal_dose_adjustment.md,1380,Project interpretation rule,,,,PENDING,NON_RAG_BY_TYPE,false,d65002bcdc0c5ad726bd2c491ec083bed533ae568ebcf4d2deac9797a7be467d
+KB-06,RD-STABILITY-001,1.0.1,06_renal_dose_adjustment.md,1405,Project implementation rule,,,,PENDING,NON_RAG_BY_TYPE,false,9ba471be45178f649671eba3c824a6a88669631139a0614eac7433f7b26a44f1
+KB-06,RD-VALIDITY-001,1.0.1,06_renal_dose_adjustment.md,1437,Project validation rule,CJASN-AKI-MEDICATION-2023;KDIGO-CKD-2024,,,PENDING,NON_RAG_BY_TYPE,false,73459112edc135e31f403f7b745a1e6fac4f18c2acd2a3c4f2b57e6565a9c717
+KB-06,RD-KINETIC-EGFR-001,1.0.1,06_renal_dose_adjustment.md,1512,Project scope rule,,,,PENDING,NON_RAG_BY_TYPE,false,f96776046811db2c907a01daa13b8a919922524ce73e49b1b24f9c8c0c564b0c
+KB-06,RD-FLUID-001,1.0.1,06_renal_dose_adjustment.md,1545,Project interpretation rule,,,,PENDING,NON_RAG_BY_TYPE,false,d3c499694df2d6e2c364abbfe5be0f0773b7afba2b31f446a93c122c48552ef2
+KB-06,RD-ACCUMULATION-001,1.0.1,06_renal_dose_adjustment.md,1576,General PK concept,,,,PENDING,REVIEW_REQUIRED,false,5fe815acb65618347b3ac0bb4f69d361540f674d02852ae25bb210d70bd3e36d
+KB-06,RD-HALFLIFE-001,1.0.1,06_renal_dose_adjustment.md,1601,Mathematical reference,,,,PENDING,NON_RAG_BY_TYPE,false,88e635c588460cf86f9170c66cc95a1d0d4442b0370e99e478682a6886e3dbb3
+KB-06,RD-ACCUMULATION-MODEL-001,1.0.1,06_renal_dose_adjustment.md,1632,General PK calculation,,,,PENDING,NON_RAG_BY_TYPE,false,7d7c1ad18a7552835b6647a210bb96f1d99d323911d1e525c0c7ca1a6679d366
+KB-06,RD-LOADING-001,1.0.1,06_renal_dose_adjustment.md,1668,General PK concept,,,,PENDING,REVIEW_REQUIRED,false,cd3fdf6c45ab10ae6a8bbc886e9e870687874d7006914fbea0b97409c6fbce7b
+KB-06,RD-LOADING-AKI-001,1.0.1,06_renal_dose_adjustment.md,1704,Project implementation rule,CJASN-AKI-MEDICATION-2023,,,PENDING,NON_RAG_BY_TYPE,false,02fbf79b7f6324d2cb709484a0180aed8490b1910724f21fc2d186913437183c
+KB-06,RD-MAINTENANCE-001,1.0.1,06_renal_dose_adjustment.md,1771,General PK concept,,,,PENDING,REVIEW_REQUIRED,false,6dfc852967aadffb78c758616aefefaaeb9437ac421bcc2e5942b8ae03c8f9ca
+KB-06,RD-MAINTENANCE-AKI-001,1.0.1,06_renal_dose_adjustment.md,1803,Project implementation rule,CJASN-AKI-MEDICATION-2023,,,PENDING,NON_RAG_BY_TYPE,false,fe8435ebafb16bac792fe8264dc817c42177c4b71c06d0b96698f3f7cf7eb954
+KB-06,RD-DOSE-REDUCTION-001,1.0.1,06_renal_dose_adjustment.md,1871,General PK concept,,,,PENDING,REVIEW_REQUIRED,false,20dfd82a1611331b0dde1bcd4ea858d08517d3875a1df4ae1c045ea648e7323e
+KB-06,RD-INTERVAL-001,1.0.1,06_renal_dose_adjustment.md,1896,General PK concept,,,,PENDING,REVIEW_REQUIRED,false,6f8817649954584972e39bdaecf71994955258aec539cc6a3622e3fa4561d79d
+KB-06,RD-DOSE-INTERVAL-001,1.0.1,06_renal_dose_adjustment.md,1922,Project interpretation rule,,,,PENDING,NON_RAG_BY_TYPE,false,149a9a2c895c67478cea7638ddd43bed03ce132c7f163cbfa23202f3e74437bf
+KB-06,RD-DAILY-DOSE-001,1.0.1,06_renal_dose_adjustment.md,1947,Project calculation rule,,,,PENDING,NON_RAG_BY_TYPE,false,e10843214d22e2a49c9c2c1b601591cb9e5afa9fac56d6117ce76fe070e385e9
+KB-06,RD-ACTUAL-EXPOSURE-001,1.0.1,06_renal_dose_adjustment.md,1974,Project implementation rule,,,,PENDING,NON_RAG_BY_TYPE,false,844b6ecfe53a8bb893e4091244ca6f25d4596f3506fe079e38a42bf02de26c59
+KB-06,RD-PKPD-001,1.0.1,06_renal_dose_adjustment.md,2002,Project retrieval rule,,,,PENDING,NON_RAG_BY_TYPE,false,62e40a52b8efd9ba88cb2164888c10aaa4a0238ea8fd91c4578d5168e43a13e5
+KB-06,RD-TDM-001,1.0.1,06_renal_dose_adjustment.md,2030,Project implementation rule,,,,PENDING,NON_RAG_BY_TYPE,false,d485b80b20120573d730385015964198b286de8f0076a3a83323bf2cd69c8a72
+KB-06,RD-NTI-001,1.0.1,06_renal_dose_adjustment.md,2057,Project screening rule,,,,PENDING,NON_RAG_BY_TYPE,false,7d44655f15b93e1e33198ea6b9b0a4395d7b6e7dbb5e19cff3c3320e2facc1bb
+KB-06,RD-METABOLITES-001,1.0.1,06_renal_dose_adjustment.md,2082,Project screening rule,,,,PENDING,NON_RAG_BY_TYPE,false,fa7b98fa602782a6e4c254f07221e37a4d5602460ca745b7ebbeda8327bd8d29
+KB-06,RD-TOXICITY-DISTINCTION-001,1.0.1,06_renal_dose_adjustment.md,2110,Project reasoning rule,,,,PENDING,NON_RAG_BY_TYPE,false,2d415da0b49d4c00eb7508f52cbe761504a2f40bf6df7f291bda8d79ee7e6f8e
+KB-06,RD-DRUG-DISEASE-001,1.0.1,06_renal_dose_adjustment.md,2136,Project implementation rule,,,,PENDING,NON_RAG_BY_TYPE,false,d45c59880928286046212d8d9157313d7a9a81642d04ba24ae31b80e971f9a4d
+KB-06,RD-RRT-001,1.0.1,06_renal_dose_adjustment.md,2164,Project scope rule,,,,PENDING,NON_RAG_BY_TYPE,false,41162c16e877f41ae1ca45b0689aff4a7f9ace029b9db3d00e8767347569a7e5
+KB-06,RD-RRT-CL-001,1.0.1,06_renal_dose_adjustment.md,2199,General PK concept,,,,PENDING,REVIEW_REQUIRED,false,35388989eef08765318ddecf309f29bd9847b54ee5bbe0617ada5c6f6050e157
+KB-06,RD-REASSESS-TRIGGER-001,1.0.1,06_renal_dose_adjustment.md,2226,Project implementation rule,,,,PENDING,NON_RAG_BY_TYPE,false,a2cb517c7dc8df59c47db028cecf2f80069a57841839f6e3b8fff41e3a8107b4
+KB-06,RD-RECOVERY-REVIEW-001,1.0.1,06_renal_dose_adjustment.md,2251,Project implementation rule,CJASN-AKI-MEDICATION-2023,,,PENDING,NON_RAG_BY_TYPE,false,e7555a59a7694793f3e71c607d6f91b98b6096ebea523b0de12b6b1e68aa8670
+KB-06,RD-RECONCILIATION-001,1.0.1,06_renal_dose_adjustment.md,2318,Project implementation rule,,,,PENDING,NON_RAG_BY_TYPE,false,8bb07f0249f47ca3be114e5899cbbb0a789202a04f1e4a810907255bddc4c1a3
+KB-06,RD-POST-AKI-001,1.0.1,06_renal_dose_adjustment.md,2347,Project implementation rule,,,,PENDING,NON_RAG_BY_TYPE,false,ed9549b58b30a481f3f7967b9ca6928754d5891311a71e8a30121450de62f656
+KB-06,RD-MONITORING-001,1.0.1,06_renal_dose_adjustment.md,2371,Project monitoring rule,,,,PENDING,NON_RAG_BY_TYPE,false,7974b0d15b3d83a860194b0292c8f4680c608cd4eb1a2f22695ed8f8c5bf367c
+KB-06,RD-TEMPORAL-001,1.0.1,06_renal_dose_adjustment.md,2399,Research implementation rule,,,,PENDING,NON_RAG_BY_TYPE,false,ffafbab4b3e8ee17fd468c188fac32fd5dc273094ce58db60331f2bb2b571885
+KB-06,RD-PROVENANCE-001,1.0.1,06_renal_dose_adjustment.md,2426,Project data schema rule,,,,PENDING,NON_RAG_BY_TYPE,false,0dead8387132e04bb511d779b3dc7e54ac3c31155e95d7539b3adc030398daf4
+KB-06,RD-MISSING-001,1.0.1,06_renal_dose_adjustment.md,2455,Project validation rule,,,,PENDING,NON_RAG_BY_TYPE,false,c14c10d8afda21f3ed0c73fe93fb04e96cd1945014daaced6869fa8218d17714
+KB-06,RD-EXAMPLE-CG-001,1.0.1,06_renal_dose_adjustment.md,2492,Original educational example,,,,PENDING,NON_RAG_BY_TYPE,false,ad3ab2d10211a6df0d82d0736431e66c424b1075b319577368c6aaa23ff58232
+KB-06,RD-EXAMPLE-BSA-001,1.0.1,06_renal_dose_adjustment.md,2528,Original educational example,,,,PENDING,NON_RAG_BY_TYPE,false,2ef176dd8798609da2e26b866ed3ce3fe4fa970fa7a596d3b37246bfcd2c269a
+KB-06,RD-EXAMPLE-DEINDEX-001,1.0.1,06_renal_dose_adjustment.md,2551,Original educational example,,,,PENDING,NON_RAG_BY_TYPE,false,4d3d03fa7715307033b11367a204789d9eb7fc9c322b5ed451254b2de53fc914
+KB-06,RD-EXAMPLE-UNSTABLE-001,1.0.1,06_renal_dose_adjustment.md,2580,Original educational example,,,,PENDING,NON_RAG_BY_TYPE,false,5ec4a614853ece8ab8da6101bc262af6a5d9e305dd123a65a9019ed480b6f037
+KB-06,RD-DETERMINISTIC-001,1.0.1,06_renal_dose_adjustment.md,2607,Research implementation rule,,,,PENDING,NON_RAG_BY_TYPE,false,0cbeb2391b8315c85f7536644433858e5203bdfe6fea276ce1a9264bc74aff74
+KB-06,RD-GRAPH-001,1.0.1,06_renal_dose_adjustment.md,2637,Project graph schema rule,,,,PENDING,NON_RAG_BY_TYPE,false,3c4ba64c908c0a2e55a7336a73da9527eaa0588e1d450ca7aa3a6d301c9a2ed6
+KB-06,RD-RISK-001,1.0.1,06_renal_dose_adjustment.md,2703,Project implementation rule,,,,PENDING,NON_RAG_BY_TYPE,false,2c3b077a4da0c5f6cb4932637465e938661b41b077aa01564133b92fdf4a5c66
+KB-06,RD-OUTPUT-001,1.0.1,06_renal_dose_adjustment.md,2734,Project output rule,,,,PENDING,NON_RAG_BY_TYPE,false,921b84ca76c5faff1e4b18e7c6543639649e14b589c91f5d19b1419bba62664a
+KB-06,RD-EVIDENCE-001,1.0.1,06_renal_dose_adjustment.md,2775,Research governance rule,,,,PENDING,NON_RAG_BY_TYPE,false,d2d2e759785b1717b64ded059468345f2899ae8c3329d435549a2f33176c5678
+KB-06,RD-EXPLANATION-001,1.0.1,06_renal_dose_adjustment.md,2806,Project communication rule,,,,PENDING,NON_RAG_BY_TYPE,false,e0a5318a0e1674d96c89dfe6778cc8479a9153aa01e3239acf0979145cff3c7a
+KB-06,RD-EXPERIMENT-001,1.0.1,06_renal_dose_adjustment.md,2831,Research governance rule,,,,PENDING,NON_RAG_BY_TYPE,false,912326f12b58845ca0acccaac6c2c7aaca267459738dbe25ead477d79e374659
+KB-06,RD-LEAKAGE-001,1.0.1,06_renal_dose_adjustment.md,2867,Research governance rule,,,,PENDING,NON_RAG_BY_TYPE,false,6a2d3ff305da0d70ad7583bbf844766fc9bb75115443ec07d39e02599debdaff
+KB-06,RD-RIGHTS-001,1.0.1,06_renal_dose_adjustment.md,2898,Research governance rule,,,,PENDING,NON_RAG_BY_TYPE,false,bb34f2f958799cec5c12365d81f65f81a00ddb392f9e908ac0df49e8f1b6a48a
+KB-07,DD-SOURCE-001,1.0.1,07_drug_disease_interactions.md,38,Source metadata,BMJ-TRIPLE-WHAMMY-2013;DRUG-LISINOPRIL-001;DRUG-METFORMIN-001;KDIGO-AKI-2012;KDIGO-CKD-2024;NICE-AKI-NG148;SSC-SEPSIS-2026;UKKA-HYPERKALEMIA-2023;UKKA-HYPERKALEMIA-2026,,,PENDING,NON_RAG_BY_TYPE,false,a1306b0b0fae24e51463a3fd06af54c74b3c6d7b90b2638f651e964731028c95
+KB-07,DD-EVIDENCE-001,1.0.1,07_drug_disease_interactions.md,327,Research governance rule,,,,PENDING,NON_RAG_BY_TYPE,false,8784c7d00e286d9f11c2f24b9743f785374690e50b8e33aa3520c153d2b9b19a
+KB-07,DD-DEFINITION-001,1.0.1,07_drug_disease_interactions.md,350,General pharmacology,,,,PENDING,REVIEW_REQUIRED,false,ca12447a15292726792605085a3db4dbeecfe99a148fabbd9dc6a4883ffacd8a
+KB-07,DD-AKI-BIDIRECTIONAL-001,1.0.1,07_drug_disease_interactions.md,376,General pharmacology,,,,PENDING,REVIEW_REQUIRED,false,1e095fa10749cf25ad44f6a2175f3298be3039ef31148dd38a71129b32ae4e11
+KB-07,DD-CLASSIFICATION-001,1.0.1,07_drug_disease_interactions.md,407,Project implementation rule,,,,PENDING,NON_RAG_BY_TYPE,false,0ae9d0e6e1a305c5604216fff5db0da5d4f2af939880f52436741d80d1ff493b
+KB-07,DD-EXPOSURE-001,1.0.1,07_drug_disease_interactions.md,434,Project implementation rule,,,,PENDING,NON_RAG_BY_TYPE,false,2d4dd83d34fb50012a708f213936c6998cc66f1c3e85d0ab90832539b3fd2ed6
+KB-07,DD-OVERLAP-001,1.0.1,07_drug_disease_interactions.md,460,Project implementation rule,,,,PENDING,NON_RAG_BY_TYPE,false,b0fb73f1e558f022ffbbce2c06c55e7841c8b5516e4b04bffd0b07ebd4c72de6
+KB-07,DD-MULTI-NEPHRO-001,1.0.1,07_drug_disease_interactions.md,487,Project screening rule,,,,PENDING,NON_RAG_BY_TYPE,false,fb7ebcf990ca7339bf17723a3e63a058506d76f7d48d6dc13bc20c02f67cae62
+KB-07,DD-MECHANISM-001,1.0.1,07_drug_disease_interactions.md,546,General pharmacology,,,,PENDING,REVIEW_REQUIRED,false,208c141eea5b0fc7619f3cd10ebf399e918981fa5b15ecf1a233e55b6bcf6801
+KB-07,DD-MULTI-ASSESS-001,1.0.1,07_drug_disease_interactions.md,569,Project implementation rule,,,,PENDING,NON_RAG_BY_TYPE,false,f62facc337d3ce224235bb86f1d7802814b28e7ec174fde72f8442a354862c8c
+KB-07,DD-GLOMERULAR-001,1.0.1,07_drug_disease_interactions.md,595,General physiology,,,,PENDING,REVIEW_REQUIRED,false,faa7387a05995ead19a3232dd8d2940216e7e48817c58a0a34695a7100021b94
+KB-07,DD-NSAID-001,1.0.1,07_drug_disease_interactions.md,624,General pharmacology,,,,PENDING,REVIEW_REQUIRED,false,bb8469e1d23438a81fc56e231db58cc94e1ebe4ebb680fe601356a6edccba1ec
+KB-07,DD-ACEARB-001,1.0.1,07_drug_disease_interactions.md,652,General pharmacology,,,,PENDING,REVIEW_REQUIRED,false,341da5c1763eb8ab7c846f03f6122f8110ce378300dfc387385304e8477d0a1e
+KB-07,DD-DIURETIC-001,1.0.1,07_drug_disease_interactions.md,680,General pharmacology,,,,PENDING,REVIEW_REQUIRED,false,a5c7468a27d3caba9ad30f442db5ae70e529114fc164724515560832d353af1f
+KB-07,DD-TRIPLE-001,1.0.1,07_drug_disease_interactions.md,703,Pharmacological risk concept,,,,PENDING,REVIEW_REQUIRED,false,68d9f649e69ab9007e3f5ed70e1fbe8ed8777c6070d3cdcc8b8304a719b7fdf5
+KB-07,DD-TRIPLE-MECH-001,1.0.1,07_drug_disease_interactions.md,727,General pharmacology,,,,PENDING,REVIEW_REQUIRED,false,1594743635823e7deefd08ebd246c353c9719d3601da5d3760ad968d865f9031
+KB-07,DD-TRIPLE-STUDY-001,1.0.1,07_drug_disease_interactions.md,753,Observational evidence,BMJ-TRIPLE-WHAMMY-2013,BMJ-TRIPLE-WHAMMY-2013,,PENDING,REVIEW_REQUIRED,false,2d19ecf76fc9af3a843ba299e86c93f9e18569194818180e7b9bb8de94d8422c
+KB-07,DD-TRIPLE-DETECT-001,1.0.1,07_drug_disease_interactions.md,792,Project implementation rule,,,,PENDING,NON_RAG_BY_TYPE,false,a60642568f3b4b526011d798d5b9495ce05e2eca2f7a0f0ba8ab88925cd28700
+KB-07,DD-DOUBLE-COMBINATION-001,1.0.1,07_drug_disease_interactions.md,855,Project screening rule,,,,PENDING,NON_RAG_BY_TYPE,false,62a5b84eccd5fffe2d5648f115a7c6911af6532969787d70b20fc5925d741c6b
+KB-07,DD-LISINOPRIL-NSAID-001,1.0.1,07_drug_disease_interactions.md,881,Drug-label evidence,DRUG-LISINOPRIL-001,DRUG-LISINOPRIL-001,,PENDING,REVIEW_REQUIRED,false,2499026957239f2658d96136c9c2d49435ba347f657610aa926cd9e1b90efe44
+KB-07,DD-RAS-BENEFIT-001,1.0.1,07_drug_disease_interactions.md,909,Guideline-linked evidence,KDIGO-CKD-2024,KDIGO-CKD-2024,,PENDING,REVIEW_REQUIRED,false,9168c186af2ad0f338914b272472ebee7ab00980a77585a1179e76da3ae90d65
+KB-07,DD-RAS-MONITOR-001,1.0.1,07_drug_disease_interactions.md,934,Guideline-linked evidence,KDIGO-CKD-2024,KDIGO-CKD-2024,,PENDING,REVIEW_REQUIRED,false,d8c7d48e69c522b1ac3d0a493a8fefb7503914c167da02a9757db4bd02620cc2
+KB-07,DD-RAS-SCR-001,1.0.1,07_drug_disease_interactions.md,964,Guideline-linked evidence,KDIGO-CKD-2024,KDIGO-CKD-2024,,PENDING,REVIEW_REQUIRED,false,71ea849e60f8b940d420a06fcac920c756a2872a0422992064e23fa0661aa65f
+KB-07,DD-RAS-ACUTE-001,1.0.1,07_drug_disease_interactions.md,1021,Guideline-linked evidence,NICE-AKI-NG148,NICE-AKI-NG148,,PENDING,REVIEW_REQUIRED,false,9c722c5fdeef23725450f54a4e2adf57327e770b6b6862af4c9dcf6b6aa8ed28
+KB-07,DD-RAS-HYPOTENSION-001,1.0.1,07_drug_disease_interactions.md,1047,Guideline-linked evidence,KDIGO-CKD-2024,KDIGO-CKD-2024,,PENDING,REVIEW_REQUIRED,false,3fee21ec3818073ccb31c6614d3ef1c3269c93e0e8e6a141025658fc6ea3322b
+KB-07,DD-RAS-K-001,1.0.1,07_drug_disease_interactions.md,1076,Guideline-linked evidence,KDIGO-CKD-2024,KDIGO-CKD-2024,,PENDING,REVIEW_REQUIRED,false,6e5b04febf9ee42b5cdabb611f19c1791cadac1e49950a6fc07495098ad471af
+KB-07,DD-RAS-LOW-EGFR-001,1.0.1,07_drug_disease_interactions.md,1104,Guideline-linked evidence,KDIGO-CKD-2024,KDIGO-CKD-2024,,PENDING,REVIEW_REQUIRED,false,d36bbb896bd092113b2ee11506e476cee7910c4067b3856436f20d27a18a503e
+KB-07,DD-RAS-DUAL-001,1.0.1,07_drug_disease_interactions.md,1127,Guideline and label evidence,DRUG-LISINOPRIL-001;KDIGO-CKD-2024,DRUG-LISINOPRIL-001;KDIGO-CKD-2024,,PENDING,REVIEW_REQUIRED,false,11b7b6aa229427c5f62ef7510ec9a8c7deb60338d55749659682ca1815b6c891
+KB-07,DD-MRA-001,1.0.1,07_drug_disease_interactions.md,1152,General pharmacology,KDIGO-CKD-2024,,,PENDING,REVIEW_REQUIRED,false,e030bde752e13784f8f379f4f5d135487013a6e04e01cf9c47fde1bf8ceeb01a
+KB-07,DD-DIURETIC-AKI-001,1.0.1,07_drug_disease_interactions.md,1210,Guideline-linked evidence,KDIGO-AKI-2012,KDIGO-AKI-2012,,PENDING,REVIEW_REQUIRED,false,a0d3e226c1d339a47aa6eefb55e41db1803c2178380ff4457a6e4f1cff361088
+KB-07,DD-DIURETIC-ELECTROLYTE-001,1.0.1,07_drug_disease_interactions.md,1237,General pharmacology,,,,PENDING,REVIEW_REQUIRED,false,3a405623f2ca71a04a69d84a734b09d60a902f74d956cf79f2b0ee6289eff10d
+KB-07,DD-METFORMIN-PK-001,1.0.1,07_drug_disease_interactions.md,1261,Drug-label evidence,DRUG-METFORMIN-001,DRUG-METFORMIN-001,,PENDING,REVIEW_REQUIRED,false,6e407b9c02c9ba37f1a2c349556f038431d157892d7bc88d7e5c80149fb68cf4
+KB-07,DD-MALA-001,1.0.1,07_drug_disease_interactions.md,1287,Drug-label evidence,DRUG-METFORMIN-001,DRUG-METFORMIN-001,,PENDING,REVIEW_REQUIRED,false,7fbe4c4ba36d1053efc2d6c20043b267a49ecfb64a7ac98fe3742b4c0e7c9fe6
+KB-07,DD-METFORMIN-RENAL-001,1.0.1,07_drug_disease_interactions.md,1354,Drug-label evidence,DRUG-METFORMIN-001,DRUG-METFORMIN-001,,PENDING,REVIEW_REQUIRED,false,db5e936ce3c6b160fafc5875eae140950d2b8a8a780d453bb80845bb42cbab85
+KB-07,DD-METFORMIN-AKI-001,1.0.1,07_drug_disease_interactions.md,1400,Project screening rule,,,,PENDING,NON_RAG_BY_TYPE,false,cb781fa3e641c4550c2dd7580904c6ef8ee234c4635a4dac18e13033e14fe26a
+KB-07,DD-METFORMIN-HYPOXIA-001,1.0.1,07_drug_disease_interactions.md,1425,Drug-label evidence,DRUG-METFORMIN-001,DRUG-METFORMIN-001,,PENDING,REVIEW_REQUIRED,false,f633df165be34c20e301634a431a13ad98276c5bf6575391323671a8ae357896
+KB-07,DD-METFORMIN-INTAKE-001,1.0.1,07_drug_disease_interactions.md,1455,Drug-label evidence,DRUG-METFORMIN-001,DRUG-METFORMIN-001,,PENDING,REVIEW_REQUIRED,false,6666bef84773991b317279fdf710be19fcfdbf5261986826ee1f995ace339996
+KB-07,DD-METFORMIN-CONTRAST-001,1.0.1,07_drug_disease_interactions.md,1483,Drug-label evidence,DRUG-METFORMIN-001,DRUG-METFORMIN-001,,PENDING,REVIEW_REQUIRED,false,4d7ab78cecac7f4bd768be104fa197c0e1e5d9e8a171674798b12d0d01c9471d
+KB-07,DD-LACTATE-001,1.0.1,07_drug_disease_interactions.md,1520,Project interpretation rule,,,,PENDING,NON_RAG_BY_TYPE,false,95b408bc71f4ac6cf379822fcc8aae7578a9359e5d4e962602fe834dcdf6a5a4
+KB-07,DD-MALA-ASSESS-001,1.0.1,07_drug_disease_interactions.md,1549,Project screening rule,,,,PENDING,NON_RAG_BY_TYPE,false,ac020e78835eb13e24277e5dbc0d4ea17cb521680ba1edf7ec6fa9ef98285477
+KB-07,DD-METFORMIN-CI-001,1.0.1,07_drug_disease_interactions.md,1612,Drug-label evidence,DRUG-METFORMIN-001,DRUG-METFORMIN-001,,PENDING,REVIEW_REQUIRED,false,b480878a582402c61c7e89b97658564f039002196fc1b9bb6f9c1f55caeb775a
+KB-07,DD-METFORMIN-RECOVERY-001,1.0.1,07_drug_disease_interactions.md,1638,Project implementation rule,,,,PENDING,NON_RAG_BY_TYPE,false,48b05f542a01e5cf3704e35ecdd541326d08ee2aa876abe62a9d6948446d5201
+KB-07,DD-K-PHYSIOLOGY-001,1.0.1,07_drug_disease_interactions.md,1664,General physiology,,,,PENDING,REVIEW_REQUIRED,false,3d35859cfcc449fe9d2e7c3d527f989e8106db36a683098fab1e936cdfeee517
+KB-07,DD-K-DRUGS-001,1.0.1,07_drug_disease_interactions.md,1691,Pharmacological screening,KDIGO-CKD-2024,KDIGO-CKD-2024,,PENDING,REVIEW_REQUIRED,false,cae38924fb3ab5d4d56e6da191b4523be17cb7d4831d87546893372ca124783a
+KB-07,DD-TRIMETHOPRIM-001,1.0.1,07_drug_disease_interactions.md,1719,General pharmacology,,,,PENDING,REVIEW_REQUIRED,false,31027e6757b9748f108cae1374fdf56c760ccf0619389992191a9abcd33cdc11
+KB-07,DD-K-MULTI-001,1.0.1,07_drug_disease_interactions.md,1739,Project screening rule,,,,PENDING,NON_RAG_BY_TYPE,false,05e526d69228d4b7679921953ef76d0157344fed37908a786e2e862a575a502c
+KB-07,DD-K-SEVERITY-001,1.0.1,07_drug_disease_interactions.md,1765,Guideline-linked evidence,UKKA-HYPERKALEMIA-2026,UKKA-HYPERKALEMIA-2026,,PENDING,REVIEW_REQUIRED,false,a19b2309bc120e5a5ba27493867644a1c2b0a6fbbc7a99fa3edcb5f49b31f410
+KB-07,DD-K-ECG-001,1.0.1,07_drug_disease_interactions.md,1812,Version-specific guideline evidence,UKKA-HYPERKALEMIA-2023,UKKA-HYPERKALEMIA-2023,,PENDING,REVIEW_REQUIRED,false,c53c36ecd62603b96f6ad277105d7ce51ae6e7bc6c309cde3afe5045c190259a
+KB-07,DD-K-ESCALATE-001,1.0.1,07_drug_disease_interactions.md,1864,Project safety rule,,,,PENDING,NON_RAG_BY_TYPE,false,83e3aa100c4215d1716a9b22e854d2bc97543ed4099bab8fbb95e6a482814b08
+KB-07,DD-K-PSEUDO-001,1.0.1,07_drug_disease_interactions.md,1892,Project interpretation rule,,,,PENDING,NON_RAG_BY_TYPE,false,84a59ccf22dcaf19f67589f2e142025a4c4a6fc4ae4cc8613908218dcb0df67b
+KB-07,DD-HYPOK-001,1.0.1,07_drug_disease_interactions.md,1917,Project screening rule,,,,PENDING,NON_RAG_BY_TYPE,false,19cd1f242286beed09f7f0f9a816619e64cba3783c585513957ab7b0ac2b9cf8
+KB-07,DD-HYPOMG-001,1.0.1,07_drug_disease_interactions.md,1940,Project screening rule,,,,PENDING,NON_RAG_BY_TYPE,false,1bf7c1acd14e141eff7a64255eb082ffc81833f231a17e694d1d4a90c91179eb
+KB-07,DD-HYPONA-001,1.0.1,07_drug_disease_interactions.md,1965,Project screening rule,,,,PENDING,NON_RAG_BY_TYPE,false,e36562e8f3532f65d52403f3a111bc95b4737f6ce19fd8555323c60b1f67f7b8
+KB-07,DD-ACID-BASE-001,1.0.1,07_drug_disease_interactions.md,1992,Project interpretation rule,,,,PENDING,NON_RAG_BY_TYPE,false,cf4f6c15afd7ee44447952e205dee89920d0763244b0f1f973f55215519f86a0
+KB-07,DD-ANION-GAP-001,1.0.1,07_drug_disease_interactions.md,2018,Mathematical reference,,,,PENDING,NON_RAG_BY_TYPE,false,9a27175f10e97a84b8f64beb1e6f43460854753bf46a3193726ee18935e88a70
+KB-07,DD-AG-ALBUMIN-001,1.0.1,07_drug_disease_interactions.md,2046,Project scope rule,,,,PENDING,NON_RAG_BY_TYPE,false,6dc3735d8abffa28c0525a0793462e8c191f8d931938d0600680be26ca7804eb
+KB-07,DD-MAP-001,1.0.1,07_drug_disease_interactions.md,2069,Mathematical reference,,,,PENDING,NON_RAG_BY_TYPE,false,11ec98d5a3e3aa79418d5c06ec81bfd0513249ed1f13a3657a6761047a7fda63
+KB-07,DD-HYPOTENSION-001,1.0.1,07_drug_disease_interactions.md,2099,Project implementation rule,,,,PENDING,NON_RAG_BY_TYPE,false,ca9a6554d5080077cc7855e9180a001b561af2a0edaf64dfc4a0f55060cce35e
+KB-07,DD-DRUG-HYPOTENSION-001,1.0.1,07_drug_disease_interactions.md,2123,Project screening rule,,,,PENDING,NON_RAG_BY_TYPE,false,47fb7514ebc7c6a1e547041ee38879087477d377725ac0b6d3a429aa86d73ece
+KB-07,DD-SEPSIS-AKI-001,1.0.1,07_drug_disease_interactions.md,2147,General clinical physiology,,,,PENDING,REVIEW_REQUIRED,false,b89ac809abf37d80469f0bfb76dea8fa0538b78906b8df291ec624fae191c54c
+KB-07,DD-SEPSIS-MAP-001,1.0.1,07_drug_disease_interactions.md,2172,Guideline-linked evidence,SSC-SEPSIS-2026,SSC-SEPSIS-2026,,PENDING,REVIEW_REQUIRED,false,d9ab1173a3bacd9a78f07a7bbd63a1f24580747c7b86220037e4e77f5897ccc8
+KB-07,DD-SEPSIS-ANTIBIOTIC-001,1.0.1,07_drug_disease_interactions.md,2232,Project safety rule,,,,PENDING,NON_RAG_BY_TYPE,false,fff370f1ad6f505fbdabc25470e83fa4690bd03fac53e96efd1095bfc9540bae
+KB-07,DD-SEPSIS-PK-001,1.0.1,07_drug_disease_interactions.md,2289,General pharmacology,,,,PENDING,REVIEW_REQUIRED,false,ad840e3912939e6eb8efc76d3aac9ee6259a406d49155c7a452b903b81ef7ee8
+KB-07,DD-ARC-001,1.0.1,07_drug_disease_interactions.md,2315,General pharmacology,,,,PENDING,REVIEW_REQUIRED,false,1a3f78a19fbadd341dd89e56e273ffdec464fb2c1f0857723cea0d04da39796c
+KB-07,DD-FLUID-TERMS-001,1.0.1,07_drug_disease_interactions.md,2338,General physiology,,,,PENDING,REVIEW_REQUIRED,false,d580c3eca2dbb71bf09f46db8881cbe956fa4da593e7804e2c14def1adea2303
+KB-07,DD-FLUID-CALC-001,1.0.1,07_drug_disease_interactions.md,2363,Mathematical reference,,,,PENDING,NON_RAG_BY_TYPE,false,91226cc1cce4091274a6ee653efd9b2812e7cd849af2fa8934bd45989c6129fe
+KB-07,DD-FLUID-CUMULATIVE-001,1.0.1,07_drug_disease_interactions.md,2388,Project calculation rule,,,,PENDING,NON_RAG_BY_TYPE,false,3b5e40cd6e37faec9ad6807e95a6371c7ab5c12e6b327ee24acc9442e0c24102
+KB-07,DD-HYPOVOLEMIA-001,1.0.1,07_drug_disease_interactions.md,2411,Project interpretation rule,,,,PENDING,NON_RAG_BY_TYPE,false,9091e7a14a1f8958abc04ce7d2a14f68ef0a3b2b20d27a066e32ffc37d280026
+KB-07,DD-OVERLOAD-001,1.0.1,07_drug_disease_interactions.md,2434,Project interpretation rule,,,,PENDING,NON_RAG_BY_TYPE,false,77fbfbb63fc46e804a69cf7825a9b8624a99c293fb3f5bbdd37c8155006925a4
+KB-07,DD-FLUID-SCR-001,1.0.1,07_drug_disease_interactions.md,2457,General physiology,,,,PENDING,REVIEW_REQUIRED,false,3a4fc93c42b289846917b74078e870920107457282aadb670831b1bbc021548c
+KB-07,DD-FLUID-VD-001,1.0.1,07_drug_disease_interactions.md,2478,General pharmacology,,,,PENDING,REVIEW_REQUIRED,false,43df748ef31201e27fd297045f88ae32401d0228540f6378e26c586990cb6985
+KB-07,DD-SEPSIS-FLUID-001,1.0.1,07_drug_disease_interactions.md,2502,Guideline-linked evidence,SSC-SEPSIS-2026,SSC-SEPSIS-2026,,PENDING,REVIEW_REQUIRED,false,b68057c877cd11ec853f5ad07fec3202aeeed120f524c179912fdacbacf37ce1
+KB-07,DD-OLIGURIA-001,1.0.1,07_drug_disease_interactions.md,2565,Project implementation rule,,,,PENDING,NON_RAG_BY_TYPE,false,821abe80667d0aac9907af575e7a7dbc514171ef1506b03bfa31a17d8558abbe
+KB-07,DD-CONVERGENCE-001,1.0.1,07_drug_disease_interactions.md,2595,Project reasoning rule,,,,PENDING,NON_RAG_BY_TYPE,false,a9799eb65a512633ae5ea90ec12769b7754d0d4c9bcbf1f1afcc7315fd89cad7
+KB-07,DD-MONITOR-001,1.0.1,07_drug_disease_interactions.md,2622,Project monitoring rule,,,,PENDING,NON_RAG_BY_TYPE,false,6874e3e5ea305c69caed6c12a7b89b15c24bec1350b39266cc888f1dc4f445ef
+KB-07,DD-TRIGGER-001,1.0.1,07_drug_disease_interactions.md,2654,Project implementation rule,,,,PENDING,NON_RAG_BY_TYPE,false,be839bb1cfcf0a00470c65f2641981e669ed9f8322141f068741f42f61f9497a
+KB-07,DD-MONITOR-FREQ-001,1.0.1,07_drug_disease_interactions.md,2685,Project safety rule,,,,PENDING,NON_RAG_BY_TYPE,false,cc415a00e2aa2da532d96f321972fea2984770200e4c95169c412d5cb6eff096
+KB-07,DD-REVIEW-001,1.0.1,07_drug_disease_interactions.md,2742,Project implementation rule,,,,PENDING,NON_RAG_BY_TYPE,false,5b3389ba0fa51e1f333cd0efcc9d8259787a999ea672b3f34b652ce796570f2b
+KB-07,DD-RESTART-001,1.0.1,07_drug_disease_interactions.md,2766,Guideline-linked project rule,KDIGO-CKD-2024,KDIGO-CKD-2024,,PENDING,NON_RAG_BY_TYPE,false,3f64b897cfc6d49161150d3a549a0ca7ecc211cc64b189f9837b48c2f3435f66
+KB-07,DD-ESCALATION-001,1.0.1,07_drug_disease_interactions.md,2800,Project safety rule,,,,PENDING,NON_RAG_BY_TYPE,false,4baeaf3abca2ff8625be311c5aecace112f94851b548203e1d750ead1c5ab729
+KB-07,DD-CAUSALITY-001,1.0.1,07_drug_disease_interactions.md,2828,Project reasoning rule,,,,PENDING,NON_RAG_BY_TYPE,false,945f1dea515e2c207afdbcae0658489354fd0c4adc53418f2a93905862077d08
+KB-07,DD-DECHALLENGE-001,1.0.1,07_drug_disease_interactions.md,2851,Project reasoning rule,,,,PENDING,NON_RAG_BY_TYPE,false,dcbf5e4dc8a137cefc4431008e83a73fcf485645412d14be9712eb0a9d558642
+KB-07,DD-TEMPORAL-001,1.0.1,07_drug_disease_interactions.md,2876,Research implementation rule,,,,PENDING,NON_RAG_BY_TYPE,false,874f9ff581ed5b3577f5a22dffd23ffce07da3310d19b73c289baf9ccf19b496
+KB-07,DD-MISSING-001,1.0.1,07_drug_disease_interactions.md,2903,Project validation rule,,,,PENDING,NON_RAG_BY_TYPE,false,f2a56e8412aa7c1da4602773526b301ad35c4beb5ab4687be880604c5b8cf753
+KB-07,DD-GRAPH-NODES-001,1.0.1,07_drug_disease_interactions.md,2931,Project graph schema rule,,,,PENDING,NON_RAG_BY_TYPE,false,f77319bfa25590cd3c47d67895582acb9dcd8ee4ae04ea5b8983f7ecaabc044a
+KB-07,DD-GRAPH-EDGES-001,1.0.1,07_drug_disease_interactions.md,2961,Project graph schema rule,,,,PENDING,NON_RAG_BY_TYPE,false,507ce4c6d06a10eebc5a0ade881676e956c5c0c4646837e2017cd2dccf6af579
+KB-07,DD-GRAPH-TRIPLE-001,1.0.1,07_drug_disease_interactions.md,3023,Project graph schema rule,,,,PENDING,NON_RAG_BY_TYPE,false,9eb91b26d2b9527720fad1e83a894fca2be475a2c4ebf8fc87d97fcb46fed562
+KB-07,DD-GRAPH-METFORMIN-001,1.0.1,07_drug_disease_interactions.md,3062,Project graph schema rule,,,,PENDING,NON_RAG_BY_TYPE,false,117698061c7ccbc5d570612ae52d7b9e2a6e0fc9a55b0f9f5307146faa2176cd
+KB-07,DD-GRAPH-K-001,1.0.1,07_drug_disease_interactions.md,3098,Project graph schema rule,,,,PENDING,NON_RAG_BY_TYPE,false,a6f57a14cf64017bd61bcdae6949001c3a621d8a99d154d19014fdfda643f0f1
+KB-07,DD-GRAPH-TIME-001,1.0.1,07_drug_disease_interactions.md,3135,Project graph schema rule,,,,PENDING,NON_RAG_BY_TYPE,false,dbf2581eab1830619971536f06f0bb19b8a01eb8a5950be4a58dfc5e7bb9b8b4
+KB-07,DD-EXAMPLE-001,1.0.1,07_drug_disease_interactions.md,3160,Original educational example,,,,PENDING,NON_RAG_BY_TYPE,false,83fd42a764a697e4b6a25a43babbea2b743bb570a0591a1732a9fc88fea6bfbc
+KB-07,DD-EXAMPLE-002,1.0.1,07_drug_disease_interactions.md,3187,Original educational example,,,,PENDING,NON_RAG_BY_TYPE,false,6216dc9bb5b9895212b307b01103c9af3662490e0a153db0235f0c1c80c484e1
+KB-07,DD-OUTPUT-001,1.0.1,07_drug_disease_interactions.md,3213,Project output rule,,,,PENDING,NON_RAG_BY_TYPE,false,44915025324e2995f82a438ef09c3c5276b96261d3961e4163021932a2b484aa
+KB-07,DD-ATTRIBUTION-001,1.0.1,07_drug_disease_interactions.md,3246,Research governance rule,,,,PENDING,NON_RAG_BY_TYPE,false,73d82ee334e736fdcb906df6bf4cac5f108acff92862ccb47ab69ceb817e72ef
+KB-07,DD-CONFLICT-001,1.0.1,07_drug_disease_interactions.md,3272,Research governance rule,,,,PENDING,NON_RAG_BY_TYPE,false,c495901652b53698fe9f335b7371920fb6921373c10fb2ae162610866f018033
+KB-07,DD-EXPERIMENT-001,1.0.1,07_drug_disease_interactions.md,3294,Research governance rule,,,,PENDING,NON_RAG_BY_TYPE,false,d18484401968a91a331111a9be5311fc3a57a045b582c8d63673342c41354979
+KB-07,DD-LEAKAGE-001,1.0.1,07_drug_disease_interactions.md,3323,Research governance rule,,,,PENDING,NON_RAG_BY_TYPE,false,8dd69f4d60bdce4ba59ffeaa509902e5b9f67a7965d68a0dba235f04d335eef0
+KB-07,DD-CORPUS-001,1.0.1,07_drug_disease_interactions.md,3345,Research governance rule,,,,PENDING,NON_RAG_BY_TYPE,false,549d12b1270f7968e398d5fbf192cfcff78b8a09da92a28d1046d67e5948bc95
+KB-07,DD-RIGHTS-001,1.0.1,07_drug_disease_interactions.md,3373,Research governance rule,,,,PENDING,NON_RAG_BY_TYPE,false,4332305f97651e815902e4bf6a169e2b490eae749ca66e1ae241ed0c203fdedb
+KB-08,BL-SOURCE-001,1.0.0,08_beta_lactam_antibiotics.md,51,source_metadata,CJASN-AKI-MEDICATION-2023;DRUG-AMPICILLIN-001;DRUG-CEFEPIME-001;DRUG-CEFTRIAXONE-001;DRUG-CEFTRIAXONE-002;FDA-RENAL-PK-2024;ICU-ANTIMICROBIAL-TDM-2020;KDIGO-AKI-2012;KDIGO-CKD-2024;NIDDK-RENAL-DOSING-001;SSC-SEPSIS-2026,,,PENDING,NON_RAG_BY_TYPE,false,8bfbe9810eef009dd326eb585959a46834d74b0f2eac23596c63f6b1b70080fc
+KB-08,BL-CLASS-001,1.0.0,08_beta_lactam_antibiotics.md,264,clinical_evidence_candidate,DRUG-AMPICILLIN-001;DRUG-CEFEPIME-001;DRUG-CEFTRIAXONE-001,DRUG-AMPICILLIN-001;DRUG-CEFEPIME-001;DRUG-CEFTRIAXONE-001,,PENDING,REVIEW_REQUIRED,false,20df259d32c3c02fc5d428cd3799055d2b1f7762192deac5fb8f737426f256a0
+KB-08,BL-MOA-001,1.0.0,08_beta_lactam_antibiotics.md,293,clinical_evidence_candidate,DRUG-AMPICILLIN-001;DRUG-CEFEPIME-001;DRUG-CEFTRIAXONE-001,DRUG-AMPICILLIN-001;DRUG-CEFEPIME-001;DRUG-CEFTRIAXONE-001,,PENDING,REVIEW_REQUIRED,false,03fdef9221740bc26998399923cc52ba6fdcf98fe70f1eb88cd61a9c8d1a8b25
+KB-08,BL-PD-001,1.0.0,08_beta_lactam_antibiotics.md,322,clinical_evidence_candidate,ICU-ANTIMICROBIAL-TDM-2020,ICU-ANTIMICROBIAL-TDM-2020,,PENDING,REVIEW_REQUIRED,false,29fa4414f693c001fb4be3c2f9656a47ae13981dc61df427788dcd7dc085bc2e
+KB-08,BL-FTMIC-001,1.0.0,08_beta_lactam_antibiotics.md,344,calculation_definition,,,,PENDING,NON_RAG_BY_TYPE,false,a41f6486ff13d0956cdee19aa555b282122ac3c21c4440257ea738e404ddb01f
+KB-08,BL-PD-TARGET-001,1.0.0,08_beta_lactam_antibiotics.md,374,clinical_evidence_candidate,ICU-ANTIMICROBIAL-TDM-2020,ICU-ANTIMICROBIAL-TDM-2020,,PENDING,REVIEW_REQUIRED,false,207d002a3696a7f75811893d4f5dbb181649de0db6c93bf3e203e6edd3e59cb8
+KB-08,BL-PD-VALIDATE-001,1.0.0,08_beta_lactam_antibiotics.md,401,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,fd5f75f21d858eac2d368006f19b8b63fc617300c251a2cdffc94ab68e08b2f9
+KB-08,BL-ICU-PK-001,1.0.0,08_beta_lactam_antibiotics.md,434,clinical_evidence_candidate,ICU-ANTIMICROBIAL-TDM-2020,ICU-ANTIMICROBIAL-TDM-2020,,PENDING,REVIEW_REQUIRED,false,f9fe2f768703324f509cb9d673eda0ca4b017e8c16bac388e3968390a596eacd
+KB-08,BL-AKI-ACCUM-001,1.0.0,08_beta_lactam_antibiotics.md,455,clinical_evidence_candidate,CJASN-AKI-MEDICATION-2023;DRUG-CEFEPIME-001;ICU-ANTIMICROBIAL-TDM-2020,CJASN-AKI-MEDICATION-2023;DRUG-CEFEPIME-001;ICU-ANTIMICROBIAL-TDM-2020,,PENDING,REVIEW_REQUIRED,false,f0d43794bf22c55001e978a15fe9b03331197f3d08fb917746dbe2a38a3c88ae
+KB-08,BL-AKI-ESTIMATE-001,1.0.0,08_beta_lactam_antibiotics.md,480,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,234c6e944fcd2687dc4d2fddd7d18048e74e05ec9ade77174e49b9b2046ddcd4
+KB-08,BL-ARC-001,1.0.0,08_beta_lactam_antibiotics.md,505,clinical_evidence_candidate,ICU-ANTIMICROBIAL-TDM-2020,ICU-ANTIMICROBIAL-TDM-2020,,PENDING,REVIEW_REQUIRED,false,d903f82248d729949e62e9f89333f9eb03a55816f98be42cf74529cbdafb8e5c
+KB-08,BL-RECOVERY-001,1.0.0,08_beta_lactam_antibiotics.md,527,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,c749d88a4aba2335162a912911980b96e2bddfd04d5bee37042b233e3ddf7377
+KB-08,BL-FEP-PK-001,1.0.0,08_beta_lactam_antibiotics.md,559,clinical_evidence_candidate,DRUG-CEFEPIME-001,DRUG-CEFEPIME-001,,PENDING,REVIEW_REQUIRED,false,7a9f8b6c58b0f5f4bbd52951213b82455c4462a8acea2a8a3c11335538168edc
+KB-08,BL-FEP-RENAL-001,1.0.0,08_beta_lactam_antibiotics.md,585,clinical_evidence_candidate,DRUG-CEFEPIME-001,DRUG-CEFEPIME-001,,PENDING,REVIEW_REQUIRED,false,fd1b076a22ad07b92c061dc27dcb17ac64346c8a1973475dafc2aaf26a2db33b
+KB-08,BL-FEP-DOSE-001,1.0.0,08_beta_lactam_antibiotics.md,610,clinical_evidence_candidate,DRUG-CEFEPIME-001,DRUG-CEFEPIME-001,,PENDING,REVIEW_REQUIRED,false,41d38d5fa98e49d135d036a799cf4f57bea53044c7fbd33b99a440ac47c8880e
+KB-08,BL-FEP-DOSE-VALIDATE-001,1.0.0,08_beta_lactam_antibiotics.md,648,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,d10bd558b949cf9afb5d1160a4c94bc81b23d3b9de588bca28647650f2fa0766
+KB-08,BL-FEP-INITIAL-001,1.0.0,08_beta_lactam_antibiotics.md,682,clinical_evidence_candidate,DRUG-CEFEPIME-001,DRUG-CEFEPIME-001,,PENDING,REVIEW_REQUIRED,false,4866493d1dd153891e1df39d135e03d878081fcbb2673990d157e7f8107a450c
+KB-08,BL-FEP-NEURO-001,1.0.0,08_beta_lactam_antibiotics.md,708,clinical_evidence_candidate,DRUG-CEFEPIME-001,DRUG-CEFEPIME-001,,PENDING,REVIEW_REQUIRED,false,0c92e157e7043e35c99a46ba6ec4c4544483c4a245a7108e9c80ea279650dd6b
+KB-08,BL-FEP-NEURO-ASSESS-001,1.0.0,08_beta_lactam_antibiotics.md,738,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,88f39b2d16bd5b82f256e8c08ba5f7007e090aa19e8f55b9ba66fcec0d844797
+KB-08,BL-FEP-NEURO-ACTION-001,1.0.0,08_beta_lactam_antibiotics.md,771,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,fcbbba7e0982d57f8fadad27685888288347eb5c0ed2d10861901b850ca711b8
+KB-08,BL-FEP-KRT-001,1.0.0,08_beta_lactam_antibiotics.md,794,clinical_evidence_candidate,DRUG-CEFEPIME-001,DRUG-CEFEPIME-001,,PENDING,REVIEW_REQUIRED,false,dfa0916a8843e267bb0371bfaa9f8e79314a7b680e6e76df26ea948115402272
+KB-08,BL-CRO-PK-001,1.0.0,08_beta_lactam_antibiotics.md,827,clinical_evidence_candidate,DRUG-CEFTRIAXONE-001,DRUG-CEFTRIAXONE-001,,PENDING,REVIEW_REQUIRED,false,e7a5af6e0be6a46d0e0140ffa19f8acec38e07cf96bb037ca480ac5dfe200b66
+KB-08,BL-CRO-RENAL-001,1.0.0,08_beta_lactam_antibiotics.md,848,clinical_evidence_candidate,DRUG-CEFTRIAXONE-001,DRUG-CEFTRIAXONE-001,,PENDING,REVIEW_REQUIRED,false,9cb1368ef91b0748e78ef2dba8ea0e522f5f0a98dddacc647c8b0a5b9855dc23
+KB-08,BL-CRO-HEPATIC-001,1.0.0,08_beta_lactam_antibiotics.md,873,clinical_evidence_candidate,DRUG-CEFTRIAXONE-001,DRUG-CEFTRIAXONE-001,,PENDING,REVIEW_REQUIRED,false,8509b338513af7446613b372c708077e5ce30f463abbd35a91a1a5d548519278
+KB-08,BL-CRO-BINDING-001,1.0.0,08_beta_lactam_antibiotics.md,896,clinical_evidence_candidate,DRUG-CEFTRIAXONE-001;ICU-ANTIMICROBIAL-TDM-2020,DRUG-CEFTRIAXONE-001;ICU-ANTIMICROBIAL-TDM-2020,,PENDING,REVIEW_REQUIRED,false,59f6dcb132fc5904527b503b5182eac7e3e340d536aef63acea56215649a9012
+KB-08,BL-CRO-NEURO-001,1.0.0,08_beta_lactam_antibiotics.md,920,clinical_evidence_candidate,DRUG-CEFTRIAXONE-002,DRUG-CEFTRIAXONE-002,,PENDING,REVIEW_REQUIRED,false,66f4cde4fc168bd41dd49dffe2d9ebc622cddeebc16bfc8df5cbc03fa5455e39
+KB-08,BL-CRO-BILIARY-001,1.0.0,08_beta_lactam_antibiotics.md,949,clinical_evidence_candidate,DRUG-CEFTRIAXONE-001,DRUG-CEFTRIAXONE-001,,PENDING,REVIEW_REQUIRED,false,e0fd976b9bb2c0d309f49ebe561713b2b25ec52c41b623e2fb6d0141fd5e462e
+KB-08,BL-CRO-URINARY-001,1.0.0,08_beta_lactam_antibiotics.md,973,clinical_evidence_candidate,DRUG-CEFTRIAXONE-001,DRUG-CEFTRIAXONE-001,,PENDING,REVIEW_REQUIRED,false,9ac038dcf133fcd869472327e7d803870be53f41e5fe1c0489b6f990efee332c
+KB-08,BL-CRO-CALCIUM-001,1.0.0,08_beta_lactam_antibiotics.md,995,clinical_evidence_candidate,DRUG-CEFTRIAXONE-001,DRUG-CEFTRIAXONE-001,,PENDING,REVIEW_REQUIRED,false,d62fd334dbe56fa65076287bb19f6877516831980c3d85827de4cb578c52307f
+KB-08,BL-CRO-KRT-001,1.0.0,08_beta_lactam_antibiotics.md,1028,clinical_evidence_candidate,DRUG-CEFTRIAXONE-001,DRUG-CEFTRIAXONE-001,,PENDING,REVIEW_REQUIRED,false,2376018bf08e81f80e1c904f0ea5272408fd0a057aa7de4a231255226cf1b77e
+KB-08,BL-CRO-ASSESS-001,1.0.0,08_beta_lactam_antibiotics.md,1054,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,83f23366e75848e8f7c74285feca517636dea578bb32892e4182ed5df51ae7b4
+KB-08,BL-AMP-PK-001,1.0.0,08_beta_lactam_antibiotics.md,1087,clinical_evidence_candidate,DRUG-AMPICILLIN-001,DRUG-AMPICILLIN-001,,PENDING,REVIEW_REQUIRED,false,59ee8067f2e5e9c296cee8ddc3ea2326f47c3ab4a6876d39effae1efdd4c73b7
+KB-08,BL-AMP-INDICATION-001,1.0.0,08_beta_lactam_antibiotics.md,1114,clinical_evidence_candidate,DRUG-AMPICILLIN-001,DRUG-AMPICILLIN-001,,PENDING,REVIEW_REQUIRED,false,7032c83686b45762972e666b42262d2a0fafa55b067359c6d5411ccf769ff795
+KB-08,BL-AMP-RENAL-001,1.0.0,08_beta_lactam_antibiotics.md,1140,evidence_gap,DRUG-AMPICILLIN-001,DRUG-AMPICILLIN-001,,PENDING,NON_RAG_BY_TYPE,false,e7da260f7fad45c33021223a032e0902c2ab5e4aca1c47982c98d93f25be6907
+KB-08,BL-AMP-NEURO-001,1.0.0,08_beta_lactam_antibiotics.md,1172,clinical_evidence_candidate,DRUG-AMPICILLIN-001,DRUG-AMPICILLIN-001,,PENDING,REVIEW_REQUIRED,false,865723f9afcbf4188e4375da5c7617857e5c6dab5609f0ee9396d95eb4cca551
+KB-08,BL-AMP-KRT-001,1.0.0,08_beta_lactam_antibiotics.md,1196,clinical_evidence_candidate,DRUG-AMPICILLIN-001,DRUG-AMPICILLIN-001,,PENDING,REVIEW_REQUIRED,false,0b709d0ca32b6453fda5aef44a16b5d99a1043ceabcea581cc9c0bf26dca8f28
+KB-08,BL-AMP-INFUSION-001,1.0.0,08_beta_lactam_antibiotics.md,1219,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,b84671f1788f2225bacdc3da41990bf2bc1db1c95c8e0f291c982bc33b3bb53f
+KB-08,BL-AMP-ASSESS-001,1.0.0,08_beta_lactam_antibiotics.md,1250,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,668285c249b521380f067ea0768b961be1c38418e35c1b3d0eef15d2bc7aa636
+KB-08,BL-SEPSIS-TIMING-001,1.0.0,08_beta_lactam_antibiotics.md,1284,clinical_evidence_candidate,SSC-SEPSIS-2026,SSC-SEPSIS-2026,,PENDING,REVIEW_REQUIRED,false,94e5a61aaf70976467bbfb6722d025f10c529d220fd3f8b3181eb665eaa8bad3
+KB-08,BL-SEPSIS-INFUSION-001,1.0.0,08_beta_lactam_antibiotics.md,1311,clinical_evidence_candidate,SSC-SEPSIS-2026,SSC-SEPSIS-2026,,PENDING,REVIEW_REQUIRED,false,478124beecacd472ac70e94a3d846ea2ebf0fa2e3c241e1f8e95c418b79dee50
+KB-08,BL-SEPSIS-STEWARDSHIP-001,1.0.0,08_beta_lactam_antibiotics.md,1338,clinical_evidence_candidate,SSC-SEPSIS-2026,SSC-SEPSIS-2026,,PENDING,REVIEW_REQUIRED,false,0823a3cf1666be36fb2da4ad0181fa0f6dcbf7b2d5c192aefd29b4d59a24af36
+KB-08,BL-SEPSIS-BALANCE-001,1.0.0,08_beta_lactam_antibiotics.md,1364,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,040c6216f8c0fe20fee790a9dea2a184f823ad8eacd5731a525006ac75411eb9
+KB-08,BL-TDM-001,1.0.0,08_beta_lactam_antibiotics.md,1396,clinical_evidence_candidate,ICU-ANTIMICROBIAL-TDM-2020;SSC-SEPSIS-2026,ICU-ANTIMICROBIAL-TDM-2020;SSC-SEPSIS-2026,,PENDING,REVIEW_REQUIRED,false,c37e70ceeeed483eee800ae70917bb6fd5f84115bce1531965104d336fe8730f
+KB-08,BL-TDM-VALIDATE-001,1.0.0,08_beta_lactam_antibiotics.md,1423,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,bd8d5bb383e711ede1ef0b1665d5808fb0263b45aa53401fb6a908690af915ad
+KB-08,BL-MONITOR-001,1.0.0,08_beta_lactam_antibiotics.md,1460,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,68f565643a0d2b581da0baa538abb8676d43d2cf0e1b7e728d64f3a3df39accd
+KB-08,BL-KRT-VALIDATE-001,1.0.0,08_beta_lactam_antibiotics.md,1488,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,02167b43af8392da383b1fd459b42a2c3e7b9f32e2a0e2dd637c010518f9c8f3
+KB-08,BL-GRAPH-001,1.0.0,08_beta_lactam_antibiotics.md,1517,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,38bed8ff52c61ebeb7379a17b4803d3968844a888fbebc42b7ffa1b13d39e5e1
+KB-08,BL-RIGHTS-001,1.0.0,08_beta_lactam_antibiotics.md,1561,project_governance,,,,PENDING,NON_RAG_BY_TYPE,false,e4a41a5c8efecb8646eae66f511636952df91c29eae32351a939b1c9492a882f
+KB-09,NEU-SOURCE-001,1.0.0,09_neurological_medications.md,53,source_metadata,CJASN-AKI-MEDICATION-2023;CKD-PAIN-PHARM-2019;DRUG-GABAPENTIN-001;DRUG-MORPHINE-001;EXTRIP-GABAPENTINOID-2022;FDA-GABAPENTINOID-RESP-2019;FDA-RENAL-PK-2024;GABAPENTIN-MYOCLONUS-2023;KDIGO-AKI-2012;KDIGO-CKD-2024;NIDDK-RENAL-DOSING-001,,,PENDING,NON_RAG_BY_TYPE,false,8bfbe9810eef009dd326eb585959a46834d74b0f2eac23596c63f6b1b70080fc
+KB-09,NEU-CLASS-001,1.0.0,09_neurological_medications.md,332,clinical_evidence_candidate,DRUG-GABAPENTIN-001;DRUG-MORPHINE-001,DRUG-GABAPENTIN-001;DRUG-MORPHINE-001,,PENDING,REVIEW_REQUIRED,false,68a72fc463b1a29ec992905f680dd60f0c6266a3d5a2deac1c04c552b2d1303d
+KB-09,NEU-PARENT-METAB-001,1.0.0,09_neurological_medications.md,359,clinical_evidence_candidate,CKD-PAIN-PHARM-2019;DRUG-GABAPENTIN-001;DRUG-MORPHINE-001,CKD-PAIN-PHARM-2019;DRUG-GABAPENTIN-001;DRUG-MORPHINE-001,,PENDING,REVIEW_REQUIRED,false,c2f387a0e7eb801d2720bc6e18ad3c346b6adc7af3cb08321f5f7c7e7e921a70
+KB-09,NEU-ACCUM-DISTINCT-001,1.0.0,09_neurological_medications.md,384,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,b41ba746f7e475e23fca2ec05b2f9c5bc1e068b26d947c6c8ba5882c31f0512a
+KB-09,NEU-GAB-INDICATION-001,1.0.0,09_neurological_medications.md,415,clinical_evidence_candidate,DRUG-GABAPENTIN-001,DRUG-GABAPENTIN-001,,PENDING,REVIEW_REQUIRED,false,b19a154930fb3d7d66753d86a01ca74534c7430df5fc51e1e945990023dfe240
+KB-09,NEU-GAB-MOA-001,1.0.0,09_neurological_medications.md,441,clinical_evidence_candidate,DRUG-GABAPENTIN-001,DRUG-GABAPENTIN-001,,PENDING,REVIEW_REQUIRED,false,05b9936447f55d53f231493d672357e4bbc2759e00dd1fdd6a93ad5b14e8b0f1
+KB-09,NEU-GAB-PK-001,1.0.0,09_neurological_medications.md,466,clinical_evidence_candidate,DRUG-GABAPENTIN-001,DRUG-GABAPENTIN-001,,PENDING,REVIEW_REQUIRED,false,cee76d803f10df76fa3030da93c246284328b6096baf7ac1556ab6c8405ccae8
+KB-09,NEU-GAB-BIOAVAIL-001,1.0.0,09_neurological_medications.md,492,clinical_evidence_candidate,DRUG-GABAPENTIN-001,DRUG-GABAPENTIN-001,,PENDING,REVIEW_REQUIRED,false,362bb6b70569a48d724859a8feecabc9716c48e78ed8c4188bb1a72f2361211b
+KB-09,NEU-GAB-HALFLIFE-001,1.0.0,09_neurological_medications.md,513,clinical_evidence_candidate,DRUG-GABAPENTIN-001,DRUG-GABAPENTIN-001,,PENDING,REVIEW_REQUIRED,false,6f26f00d97cfca8591130de2c8ab75f73c85e90f1d5f71215ded68f2dc826bd3
+KB-09,NEU-GAB-RENAL-001,1.0.0,09_neurological_medications.md,544,clinical_evidence_candidate,DRUG-GABAPENTIN-001,DRUG-GABAPENTIN-001,,PENDING,REVIEW_REQUIRED,false,d234a950983f19cecbb8ed69ae11f1e06832291c819a6a9ead4cda2e3b0b74db
+KB-09,NEU-GAB-RENAL-VALIDATE-001,1.0.0,09_neurological_medications.md,581,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,c323dcddc1cb97c6a158e2cb7c501b86d2e2e22c875343707e8ad6ee57c7d1ba
+KB-09,NEU-GAB-FORMULATION-001,1.0.0,09_neurological_medications.md,628,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,294bcaef3773522a2a42f09bb5ca1d397effc51cbea7b3de23ba90c575e4f7bc
+KB-09,NEU-GAB-AKI-001,1.0.0,09_neurological_medications.md,654,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,4da05640c3d56055f80e5cff546d47005aeb3913e311b8d8bac77dbbda511819
+KB-09,NEU-GAB-CNS-001,1.0.0,09_neurological_medications.md,685,clinical_evidence_candidate,DRUG-GABAPENTIN-001,DRUG-GABAPENTIN-001,,PENDING,REVIEW_REQUIRED,false,a367052e111b501609d03d51d7c5fc9df1832bbf934d5943fc9fabe693c35d67
+KB-09,NEU-GAB-MYOCLONUS-001,1.0.0,09_neurological_medications.md,709,clinical_evidence_candidate,GABAPENTIN-MYOCLONUS-2023,GABAPENTIN-MYOCLONUS-2023,,PENDING,REVIEW_REQUIRED,false,7e0b4861a865c36d4fb47c6a31c6ee53af084f086b067d3996666539440217d6
+KB-09,NEU-GAB-NEURO-ASSESS-001,1.0.0,09_neurological_medications.md,734,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,322099a08d7b1720e77f74336b3257d006c365faec687d486dc9f29009ae015f
+KB-09,NEU-GAB-RESP-001,1.0.0,09_neurological_medications.md,763,clinical_evidence_candidate,DRUG-GABAPENTIN-001;FDA-GABAPENTINOID-RESP-2019,DRUG-GABAPENTIN-001;FDA-GABAPENTINOID-RESP-2019,,PENDING,REVIEW_REQUIRED,false,ba8240d99817a7ce2dfe35ef20fea856c84108c6876752341b25f0f6ca18b24f
+KB-09,NEU-GAB-WITHDRAWAL-001,1.0.0,09_neurological_medications.md,789,clinical_evidence_candidate,DRUG-GABAPENTIN-001,DRUG-GABAPENTIN-001,,PENDING,REVIEW_REQUIRED,false,13a85ffb58fee0cf8bc81937842a39e31eda93a44a0eea25981fbbd30ac07d19
+KB-09,NEU-GAB-HOLD-001,1.0.0,09_neurological_medications.md,813,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,8b3bc7dc0f5e266d03efbfae8e193e428a63ccf39006fe7be9fc5964036912b7
+KB-09,NEU-GAB-HD-001,1.0.0,09_neurological_medications.md,838,clinical_evidence_candidate,DRUG-GABAPENTIN-001,DRUG-GABAPENTIN-001,,PENDING,REVIEW_REQUIRED,false,1dd99ae16bafa926d4da88d28997463eec25d044b4b155dbed7753249a4eda1e
+KB-09,NEU-GAB-HD-DOSE-001,1.0.0,09_neurological_medications.md,866,clinical_evidence_candidate,DRUG-GABAPENTIN-001,DRUG-GABAPENTIN-001,,PENDING,REVIEW_REQUIRED,false,978f588b6269d62824f387ffac9f7fe562a10d8fdeec7b338d7a3c2ef7b179f0
+KB-09,NEU-GAB-HD-VALIDATE-001,1.0.0,09_neurological_medications.md,897,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,2a293fbaf10356e09fb709e436d15b9f2e6d07c541e23507b17c3ac70c1e0832
+KB-09,NEU-GAB-EXTRIP-001,1.0.0,09_neurological_medications.md,928,clinical_evidence_candidate,EXTRIP-GABAPENTINOID-2022,EXTRIP-GABAPENTINOID-2022,,PENDING,REVIEW_REQUIRED,false,2c7ad6af227fe8b4d722f4dfdb37648de9667a41810582cda40e68d689dcd7a3
+KB-09,NEU-GAB-EXTRIP-VALIDATE-001,1.0.0,09_neurological_medications.md,966,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,9e1702cfa2246e7f8a912d6d2e64142ef21fb1ce60883ef2c979558bb312e8c5
+KB-09,NEU-MOR-MOA-001,1.0.0,09_neurological_medications.md,996,clinical_evidence_candidate,DRUG-MORPHINE-001,DRUG-MORPHINE-001,,PENDING,REVIEW_REQUIRED,false,cd47820c4b23df669598f4d943d506062219f9b06691cd528da4a4bd0a85ac9a
+KB-09,NEU-MOR-FORMULATION-001,1.0.0,09_neurological_medications.md,1021,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,380679dc2865bc1d5fb2925c77b659ac5c4a6459154b45fad9f8c707435693dd
+KB-09,NEU-MOR-METAB-001,1.0.0,09_neurological_medications.md,1052,clinical_evidence_candidate,CKD-PAIN-PHARM-2019;DRUG-MORPHINE-001,CKD-PAIN-PHARM-2019;DRUG-MORPHINE-001,,PENDING,REVIEW_REQUIRED,false,d42438caf97c478061d0d4896a15498776fe5f9b05dbac2bfed786917a0f4c56
+KB-09,NEU-MOR-M3G-001,1.0.0,09_neurological_medications.md,1077,clinical_evidence_candidate,CKD-PAIN-PHARM-2019,CKD-PAIN-PHARM-2019,,PENDING,REVIEW_REQUIRED,false,1a6284345c6cd8a8c577fa6de0a328d5c80d38b887393aaa693fe96bfeed9d26
+KB-09,NEU-MOR-M6G-001,1.0.0,09_neurological_medications.md,1104,clinical_evidence_candidate,CKD-PAIN-PHARM-2019,CKD-PAIN-PHARM-2019,,PENDING,REVIEW_REQUIRED,false,46b3fb8a77461fb7a613295c618c2aea743de52016de42ef64b3863d742d5a83
+KB-09,NEU-MOR-RENAL-PK-001,1.0.0,09_neurological_medications.md,1128,clinical_evidence_candidate,DRUG-MORPHINE-001,DRUG-MORPHINE-001,,PENDING,REVIEW_REQUIRED,false,8d876ab33e56c17983658b7d677478b3d26e3021024686d89965916628f050ba
+KB-09,NEU-MOR-RENAL-001,1.0.0,09_neurological_medications.md,1155,clinical_evidence_candidate,DRUG-MORPHINE-001,DRUG-MORPHINE-001,,PENDING,REVIEW_REQUIRED,false,9bf9b0fd38fbaae4deef84e1c74e73e7e51baa897ce7ba683b20a196241a894f
+KB-09,NEU-MOR-RENAL-GAP-001,1.0.0,09_neurological_medications.md,1180,evidence_gap,DRUG-MORPHINE-001,DRUG-MORPHINE-001,,PENDING,NON_RAG_BY_TYPE,false,5ad7b4846832b9be38490675bafeee8d76f7a093d77e4dfbca53f523781d2b96
+KB-09,NEU-MOR-AKI-001,1.0.0,09_neurological_medications.md,1213,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,eae73c5bf3e563f5c2795c0c3d80ed12d1557b5d2f49e14151468485dbbced7a
+KB-09,NEU-MOR-NEURO-001,1.0.0,09_neurological_medications.md,1243,clinical_evidence_candidate,CKD-PAIN-PHARM-2019,CKD-PAIN-PHARM-2019,,PENDING,REVIEW_REQUIRED,false,b859fd1264af1b5b70a5d3b39c842dbedfbf1de42cb34a9d502fa9f5563104ae
+KB-09,NEU-MOR-NEURO-ASSESS-001,1.0.0,09_neurological_medications.md,1262,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,6d446951d2552eef9085eb1fce7b1428ff92f1d967ec0a403b53dce87717fa7b
+KB-09,NEU-MOR-RESP-001,1.0.0,09_neurological_medications.md,1293,clinical_evidence_candidate,DRUG-MORPHINE-001,DRUG-MORPHINE-001,,PENDING,REVIEW_REQUIRED,false,224c023a1a58915856e39988d2128c8be8d46733ab4c3d48e3630f6a0a0343bd
+KB-09,NEU-MOR-BP-001,1.0.0,09_neurological_medications.md,1319,clinical_evidence_candidate,DRUG-MORPHINE-001,DRUG-MORPHINE-001,,PENDING,REVIEW_REQUIRED,false,3b19fef3c92e26c9b97dcc363116ce71d415582d85ab9b1108cf61c8e807c23e
+KB-09,NEU-MOR-WITHDRAWAL-001,1.0.0,09_neurological_medications.md,1344,clinical_evidence_candidate,DRUG-MORPHINE-001,DRUG-MORPHINE-001,,PENDING,REVIEW_REQUIRED,false,b27572a2ae92c5c9a2e4e8019052cbf4eb3eb108ab5b67bde8fea2659a3ad858
+KB-09,NEU-MOR-HOLD-001,1.0.0,09_neurological_medications.md,1366,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,313b8b54fdcd448ff40c3dc2d1ebd9a6cc2cf81c839764ea4d4eed07f3dc0409
+KB-09,NEU-MOR-HD-001,1.0.0,09_neurological_medications.md,1399,clinical_evidence_candidate,CKD-PAIN-PHARM-2019,CKD-PAIN-PHARM-2019,,PENDING,REVIEW_REQUIRED,false,577ab555153adceac05ea82c2a513c915893a970ce79e5ee77d18b65395bfa42
+KB-09,NEU-MOR-HD-ASSESS-001,1.0.0,09_neurological_medications.md,1421,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,c38a7167332b02b099de8784c461f00ff087b1cf163f9045403a68a0aab19906
+KB-09,NEU-MOR-HD-GAP-001,1.0.0,09_neurological_medications.md,1448,evidence_gap,,,,PENDING,NON_RAG_BY_TYPE,false,21f623bd7c05953df3722d7f680698e3af8dd3edd821f8c184cced655a8c695a
+KB-09,NEU-DDI-OPIOID-001,1.0.0,09_neurological_medications.md,1474,clinical_evidence_candidate,DRUG-GABAPENTIN-001;FDA-GABAPENTINOID-RESP-2019,DRUG-GABAPENTIN-001;FDA-GABAPENTINOID-RESP-2019,,PENDING,REVIEW_REQUIRED,false,0c87ccf2561d1c9281ac48b6b79c5f367ce0faa5791a28df824d194facd2df82
+KB-09,NEU-DDI-PK-001,1.0.0,09_neurological_medications.md,1498,clinical_evidence_candidate,DRUG-GABAPENTIN-001,DRUG-GABAPENTIN-001,,PENDING,REVIEW_REQUIRED,false,184e898399ffa3c51a2d76f825e4f91935ecea81a2b7bc98e4c6f8f787dfe3ca
+KB-09,NEU-DDI-PD-001,1.0.0,09_neurological_medications.md,1521,clinical_evidence_candidate,FDA-GABAPENTINOID-RESP-2019,FDA-GABAPENTINOID-RESP-2019,,PENDING,REVIEW_REQUIRED,false,a0fdd82e5bbb66b970a4bc1c25e1d004ea4427eb8231399c8ce7265456b0b4eb
+KB-09,NEU-DDI-ASSESS-001,1.0.0,09_neurological_medications.md,1539,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,2fe449d17d43746341f982db5e5c189543299e7f15471400fb6783743cdf85b1
+KB-09,NEU-RESP-RISK-001,1.0.0,09_neurological_medications.md,1572,clinical_evidence_candidate,DRUG-MORPHINE-001;FDA-GABAPENTINOID-RESP-2019,DRUG-MORPHINE-001;FDA-GABAPENTINOID-RESP-2019,,PENDING,REVIEW_REQUIRED,false,29d88a968d3047d6a6fb630683ab0a333e2b87d885d98be7dc36d8c40974d143
+KB-09,NEU-RESP-ASSESS-001,1.0.0,09_neurological_medications.md,1593,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,bf9cc36d2738fd80930774aa0c42777ba4407682a8d752975e4a83e0696477bb
+KB-09,NEU-RESP-URGENT-001,1.0.0,09_neurological_medications.md,1626,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,fa2a954af6c0ad6ca657fb190c979b4343441bb6b7a16ca3ad8c0b5691b6c62b
+KB-09,NEU-MOR-REVERSAL-001,1.0.0,09_neurological_medications.md,1654,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,9d58e20659784457591a72d26f50724b24ce53006eba9d2f17e30e7e01ba68aa
+KB-09,NEU-TEMPORAL-001,1.0.0,09_neurological_medications.md,1685,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,5af0f4febb8d78d2ae3b8e0401db3a73735a9738a3b7fb1d972a2a9228120c3d
+KB-09,NEU-DOSE-ASSESS-001,1.0.0,09_neurological_medications.md,1717,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,efbeb44b1f058c5dd1598af40d2312865a3bcc77fb5c146eca52b76920faba33
+KB-09,NEU-MONITOR-001,1.0.0,09_neurological_medications.md,1744,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,c62e78d5a7fcc571fb5104cd85717a42b66c341cdebd21654f28c74c34c40b96
+KB-09,NEU-RECOVERY-001,1.0.0,09_neurological_medications.md,1776,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,584954be64c958d25671f48409b63c4805f258a7b0417e075ede8019c4b1594c
+KB-09,NEU-TDM-001,1.0.0,09_neurological_medications.md,1805,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,328f8bd610d4b66fe1630b4f60715a7175b27e18a1c76c804b9c31c54954a11e
+KB-09,NEU-RISK-001,1.0.0,09_neurological_medications.md,1836,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,4e5b6ff81c1c0ca2b8bf8c44e4c26c918264d66661582ce051ec0e7987b23df4
+KB-09,NEU-GRAPH-NODES-001,1.0.0,09_neurological_medications.md,1867,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,0396eb7d760cfb5a74cada6db0ad446cc0079dd16cc74baf18ef849dda59f93d
+KB-09,NEU-GRAPH-EDGES-001,1.0.0,09_neurological_medications.md,1898,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,1bc15e40cd2798fbcdb784877d843f4db153033891757f291e446581972a1936
+KB-09,NEU-RIGHTS-001,1.0.0,09_neurological_medications.md,1935,project_governance,,,,PENDING,NON_RAG_BY_TYPE,false,222bb7c1a72049ccfb67120b85e7c02c45d8fa8bc8c9a8490c7a670e771aa129
+KB-10,AC-SOURCE-001,1.0.0,10_anticoagulants.md,54,source_metadata,ASH-ANTICOAGULATION-2018;ASH-HIT-2018;CJASN-AKI-MEDICATION-2023;DRUG-ENOXAPARIN-001;FDA-RENAL-PK-2024;KDIGO-AKI-2012;KDIGO-CKD-2024;NIDDK-RENAL-DOSING-001;QH-ANTICOAGULATION-2026,,,PENDING,NON_RAG_BY_TYPE,false,8bfbe9810eef009dd326eb585959a46834d74b0f2eac23596c63f6b1b70080fc
+KB-10,AC-ENOX-CLASS-001,1.0.0,10_anticoagulants.md,264,clinical_evidence_candidate,DRUG-ENOXAPARIN-001,DRUG-ENOXAPARIN-001,,PENDING,REVIEW_REQUIRED,false,8ae3fb9ab414fec202bf582df0f533dd18953cd3958d6f6236656a5c3da6289e
+KB-10,AC-ENOX-MOA-001,1.0.0,10_anticoagulants.md,290,clinical_evidence_candidate,DRUG-ENOXAPARIN-001,DRUG-ENOXAPARIN-001,,PENDING,REVIEW_REQUIRED,false,46b3a9eb8e372735d60d9ab9691d93d05624a041b40ce0bc4a974775f671310f
+KB-10,AC-ENOX-PD-001,1.0.0,10_anticoagulants.md,321,clinical_evidence_candidate,DRUG-ENOXAPARIN-001,DRUG-ENOXAPARIN-001,,PENDING,REVIEW_REQUIRED,false,b9d174a2da7be7ba593aee06fe8348adf69be3452fbd70b2480de7cc140efa9a
+KB-10,AC-ENOX-INTERCHANGE-001,1.0.0,10_anticoagulants.md,349,clinical_evidence_candidate,DRUG-ENOXAPARIN-001,DRUG-ENOXAPARIN-001,,PENDING,REVIEW_REQUIRED,false,46df765156e4c0621f4b9a527dc5fc54f22707a2b70e289ee1e786e15ae3d88c
+KB-10,AC-ENOX-PRODUCT-001,1.0.0,10_anticoagulants.md,372,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,799c2941fc30ccd05e4fde06e75b6de09d46989c525559f072011bca58836565
+KB-10,AC-ENOX-PK-001,1.0.0,10_anticoagulants.md,407,clinical_evidence_candidate,DRUG-ENOXAPARIN-001,DRUG-ENOXAPARIN-001,,PENDING,REVIEW_REQUIRED,false,96d535d3dd2abf213a579a04529e3a610282e90fe41de360a792ced3f29bb303
+KB-10,AC-ENOX-HALFLIFE-001,1.0.0,10_anticoagulants.md,436,clinical_evidence_candidate,DRUG-ENOXAPARIN-001,DRUG-ENOXAPARIN-001,,PENDING,REVIEW_REQUIRED,false,cd0f0a1bd456f6de8c62b9aaebabde886346e96c28ba2cdb715edd37187dda46
+KB-10,AC-ENOX-RENAL-PK-001,1.0.0,10_anticoagulants.md,466,clinical_evidence_candidate,DRUG-ENOXAPARIN-001,DRUG-ENOXAPARIN-001,,PENDING,REVIEW_REQUIRED,false,d2f966e40d1ba07ef7c0b669429b1a6c6064ed211bc712ef6b2ed782afa56bf3
+KB-10,AC-ENOX-REPEAT-001,1.0.0,10_anticoagulants.md,500,clinical_evidence_candidate,DRUG-ENOXAPARIN-001,DRUG-ENOXAPARIN-001,,PENDING,REVIEW_REQUIRED,false,454d7fe09e4853599c7360aec0b174954a1361eec379c79e6bcf004680101d4e
+KB-10,AC-ENOX-AKI-001,1.0.0,10_anticoagulants.md,527,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,bf2fe785b1c89a5d3e165e63b768720adc2324ed9c28ea521ffc2c155206d089
+KB-10,AC-ENOX-ACCUM-DISTINCT-001,1.0.0,10_anticoagulants.md,558,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,0260f864fba714a8e72ec3ac2486e5c8b77180125d77cf537e11be32a4f7bc36
+KB-10,AC-ENOX-INDICATION-001,1.0.0,10_anticoagulants.md,586,clinical_evidence_candidate,DRUG-ENOXAPARIN-001,DRUG-ENOXAPARIN-001,,PENDING,REVIEW_REQUIRED,false,1b4b215dbf7aa5fb3fa6d5ea4a7c7aa080ff854d6145952ff337104c73320787
+KB-10,AC-ENOX-INTENSITY-001,1.0.0,10_anticoagulants.md,610,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,1b28047224ced10e7b35a07018d8d3f76cad332bab42efb991a3c208d97c5f1e
+KB-10,AC-ENOX-RENAL-001,1.0.0,10_anticoagulants.md,637,clinical_evidence_candidate,DRUG-ENOXAPARIN-001,DRUG-ENOXAPARIN-001,,PENDING,REVIEW_REQUIRED,false,c29aef16c7a151d278502b732a655b7887ece92c2bc1ca35771da3c59c64451c
+KB-10,AC-ENOX-DOSE-001,1.0.0,10_anticoagulants.md,666,clinical_evidence_candidate,DRUG-ENOXAPARIN-001,DRUG-ENOXAPARIN-001,,PENDING,REVIEW_REQUIRED,false,b15708d232302f839d52447000f28702d4ffd6b48d74a76f2e3da1b7b9ab92b5
+KB-10,AC-ENOX-RENAL-MODERATE-001,1.0.0,10_anticoagulants.md,708,clinical_evidence_candidate,DRUG-ENOXAPARIN-001,DRUG-ENOXAPARIN-001,,PENDING,REVIEW_REQUIRED,false,b03dfd10502b1ab1a7621d9cff5fc219e2ba91ec576073a902d532f6f734075d
+KB-10,AC-ENOX-ACS-001,1.0.0,10_anticoagulants.md,735,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,01204c1b3db141d4b0b020bb5474ef1922d8395f2efb0b1c29312552cb7f26c0
+KB-10,AC-ENOX-DOSE-VALIDATE-001,1.0.0,10_anticoagulants.md,765,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,8f79c5353dae7c2c43a4440a2e167175e404015836aa2f95f730e051b626729d
+KB-10,AC-ENOX-UNSTABLE-001,1.0.0,10_anticoagulants.md,804,clinical_evidence_candidate,QH-ANTICOAGULATION-2026,QH-ANTICOAGULATION-2026,,PENDING,REVIEW_REQUIRED,false,311fdbbbb02a34300164d487c1caf08d5c56a0c9cadabf374095551d0c0732b3
+KB-10,AC-ENOX-ALTERNATIVE-001,1.0.0,10_anticoagulants.md,835,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,109ec18b737b98b811a45f4962ec8daa16e943b60946adfb2e0c52eb50cf8e31
+KB-10,AC-ENOX-LOWWEIGHT-001,1.0.0,10_anticoagulants.md,873,clinical_evidence_candidate,DRUG-ENOXAPARIN-001,DRUG-ENOXAPARIN-001,,PENDING,REVIEW_REQUIRED,false,66862a6e05c2e93b8d22c9799c002fed5acdeb137534362e3e087b96bf525d2d
+KB-10,AC-ENOX-OBESITY-001,1.0.0,10_anticoagulants.md,903,clinical_evidence_candidate,DRUG-ENOXAPARIN-001,DRUG-ENOXAPARIN-001,,PENDING,REVIEW_REQUIRED,false,d5f55e922817867bb20a21a9c2cdcff84ff3c2a96867c833869fbaf5f2b26a81
+KB-10,AC-ENOX-WEIGHT-001,1.0.0,10_anticoagulants.md,928,clinical_evidence_candidate,ASH-ANTICOAGULATION-2018,ASH-ANTICOAGULATION-2018,,PENDING,REVIEW_REQUIRED,false,79e48e6e330a02d518f10e888e013e12d73e430f2ed86960a3a052e690de2b79
+KB-10,AC-ENOX-DOSE-CALC-001,1.0.0,10_anticoagulants.md,961,calculation_definition,,,,PENDING,NON_RAG_BY_TYPE,false,b82a8a02d8b8063af2c974301e3c5fd1de64a04dbc168d9575ebf53767cb4c21
+KB-10,AC-ENOX-ANTIXA-001,1.0.0,10_anticoagulants.md,999,clinical_evidence_candidate,DRUG-ENOXAPARIN-001,DRUG-ENOXAPARIN-001,,PENDING,REVIEW_REQUIRED,false,aa530c784d45d5c6dac26fef8d9d67cb0f9a33bb4fabd732ca0dd0872083a768
+KB-10,AC-ENOX-PT-APTT-001,1.0.0,10_anticoagulants.md,1021,clinical_evidence_candidate,DRUG-ENOXAPARIN-001,DRUG-ENOXAPARIN-001,,PENDING,REVIEW_REQUIRED,false,5957695efa7fffe494469ea722b4d35a1384c63795c91344281a0c8cf5d89f42
+KB-10,AC-ENOX-ANTIXA-PEAK-001,1.0.0,10_anticoagulants.md,1043,clinical_evidence_candidate,DRUG-ENOXAPARIN-001,DRUG-ENOXAPARIN-001,,PENDING,REVIEW_REQUIRED,false,f0a1e157ff27ce2995ca0984ffc1707f5b7ec40baf9b15a062cdb91c33aa6600
+KB-10,AC-ENOX-ANTIXA-LABEL-001,1.0.0,10_anticoagulants.md,1067,clinical_evidence_candidate,DRUG-ENOXAPARIN-001,DRUG-ENOXAPARIN-001,,PENDING,REVIEW_REQUIRED,false,51b2418a2cd4ed1a242964ef8a8fc04571fb006151aa72f0f3604f2eb3313528
+KB-10,AC-ENOX-ANTIXA-ASH-001,1.0.0,10_anticoagulants.md,1092,clinical_evidence_candidate,ASH-ANTICOAGULATION-2018,ASH-ANTICOAGULATION-2018,,PENDING,REVIEW_REQUIRED,false,c684635253455e3009395e84e0b400a6b70965f8bd4bef159f7265862076c9c5
+KB-10,AC-ENOX-ANTIXA-OBESITY-001,1.0.0,10_anticoagulants.md,1128,clinical_evidence_candidate,ASH-ANTICOAGULATION-2018,ASH-ANTICOAGULATION-2018,,PENDING,REVIEW_REQUIRED,false,0aeeb304f0b36780a288495995834e46fbcf0d3a282672d5e6ea06f6d4c0096d
+KB-10,AC-ENOX-ANTIXA-SCOPE-001,1.0.0,10_anticoagulants.md,1157,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,bb407b60bc76934a9ba2fa121a203d19afb152a6ef58d4dc63efab7e83c7f57f
+KB-10,AC-ENOX-ANTIXA-TARGET-001,1.0.0,10_anticoagulants.md,1186,evidence_gap,,,,PENDING,NON_RAG_BY_TYPE,false,c7f3a8bea3832db96b893bf202d2b491ceb79142e38d69950e5fe03f5cfeae12
+KB-10,AC-ENOX-ANTIXA-VALIDATE-001,1.0.0,10_anticoagulants.md,1219,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,458c3875e64f9f7cdaecc6b74dec285801a9f9e56ee9232263116f8187fc9109
+KB-10,AC-ENOX-ANTIXA-ASSAY-001,1.0.0,10_anticoagulants.md,1259,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,03a0c90804b5b7070ae66889cf8f8ccdd763cb2730d17120f7502bf9ae1c69cb
+KB-10,AC-ENOX-BLEED-001,1.0.0,10_anticoagulants.md,1290,clinical_evidence_candidate,DRUG-ENOXAPARIN-001,DRUG-ENOXAPARIN-001,,PENDING,REVIEW_REQUIRED,false,740b1f6b345f99e89a3f531a73bbe41a8adf85f4841c8be9b9693cd6f4092c4d
+KB-10,AC-ENOX-BLEED-ASSESS-001,1.0.0,10_anticoagulants.md,1315,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,c013695e7f5762146fd96ffad2312fb027fa7f9f875ba8c51857c49692745370
+KB-10,AC-ENOX-BLEED-URGENT-001,1.0.0,10_anticoagulants.md,1346,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,c10eb4e61d8db38cc2c0f7a3abdaca5f81452f29e7355946eb4d0e3a3af19e33
+KB-10,AC-ENOX-DDI-001,1.0.0,10_anticoagulants.md,1374,clinical_evidence_candidate,DRUG-ENOXAPARIN-001,DRUG-ENOXAPARIN-001,,PENDING,REVIEW_REQUIRED,false,a27168071b5857a31d360bf55b407b9e7879fd9a04f8dffb0e6f4875f8d8dbb5
+KB-10,AC-ENOX-DDI-ASSESS-001,1.0.0,10_anticoagulants.md,1407,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,9ff67df06064a348206289a8e5d11645b94793749e3c0fe649109ad75dc7eb44
+KB-10,AC-ENOX-NEURAXIAL-001,1.0.0,10_anticoagulants.md,1437,clinical_evidence_candidate,DRUG-ENOXAPARIN-001,DRUG-ENOXAPARIN-001,,PENDING,REVIEW_REQUIRED,false,8a956cd830fa530ca04981395ca92f7797852b417ad200617f7c3ebeea5f0f42
+KB-10,AC-ENOX-PROCEDURE-001,1.0.0,10_anticoagulants.md,1465,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,f8f5215b31147856fcf13d76434d9e928ff57aa9a35738d6f62a5444c3eff8e3
+KB-10,AC-ENOX-K-001,1.0.0,10_anticoagulants.md,1498,clinical_evidence_candidate,DRUG-ENOXAPARIN-001,DRUG-ENOXAPARIN-001,,PENDING,REVIEW_REQUIRED,false,2aad8204b40aa8f17fa6210d6c0fe030957a00808181900e79b9c3c083822aa1
+KB-10,AC-ENOX-CBC-001,1.0.0,10_anticoagulants.md,1528,clinical_evidence_candidate,DRUG-ENOXAPARIN-001,DRUG-ENOXAPARIN-001,,PENDING,REVIEW_REQUIRED,false,a8b494031ba679e073afcd7a48850e378f11495651bde3e487dd5d7173205a2b
+KB-10,AC-ENOX-PLT-001,1.0.0,10_anticoagulants.md,1555,clinical_evidence_candidate,DRUG-ENOXAPARIN-001,DRUG-ENOXAPARIN-001,,PENDING,REVIEW_REQUIRED,false,e44d6e0967af665f888b740ee62f5cd59b950a25a9a7dc65140b5666712e2ca9
+KB-10,AC-HIT-MOA-001,1.0.0,10_anticoagulants.md,1580,clinical_evidence_candidate,ASH-HIT-2018,ASH-HIT-2018,,PENDING,REVIEW_REQUIRED,false,529aa3c8ead797cbb48447d6bf757e7f54f8ad14613d3748547dd79d3fea99ca
+KB-10,AC-HIT-HISTORY-001,1.0.0,10_anticoagulants.md,1607,clinical_evidence_candidate,DRUG-ENOXAPARIN-001,DRUG-ENOXAPARIN-001,,PENDING,REVIEW_REQUIRED,false,f3a25da37528cb29e044a3c0b5a90db31f24ca504105f92ce80a7354b0c3cc17
+KB-10,AC-HIT-PLT-DECLINE-001,1.0.0,10_anticoagulants.md,1636,calculation_definition,,,,PENDING,NON_RAG_BY_TYPE,false,50562180c753d9140b631dbcc01b4ba3cfa3c3ba8c563649db22fc156d2677aa
+KB-10,AC-HIT-TIMING-001,1.0.0,10_anticoagulants.md,1670,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,49ca834e679bbe27777de162521dd1c23a4c1b04ceb1684a31a3fa60ba18f99c
+KB-10,AC-HIT-4TS-001,1.0.0,10_anticoagulants.md,1700,clinical_evidence_candidate,ASH-HIT-2018,ASH-HIT-2018,,PENDING,REVIEW_REQUIRED,false,bf1401be69fbf271d576b1b44718b7095c3f947735842a0b10c0b3c217647cb0
+KB-10,AC-HIT-4TS-VALIDATE-001,1.0.0,10_anticoagulants.md,1730,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,c95166b8e40cdf4795c70947307795a28b45125c4782dd3f498d5c40d5322899
+KB-10,AC-HIT-DIFFERENTIAL-001,1.0.0,10_anticoagulants.md,1762,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,d84f184da207fca7f4b2a30e7b3fa637d5b8f97fc1845b1ea3c9d21782939a99
+KB-10,AC-HIT-TEST-001,1.0.0,10_anticoagulants.md,1788,clinical_evidence_candidate,ASH-HIT-2018,ASH-HIT-2018,,PENDING,REVIEW_REQUIRED,false,7ec39cd88d8d6a3aca5b5293d00f069284c0847fbcc41f4ce785dc201ecf3ef9
+KB-10,AC-HIT-MANAGEMENT-001,1.0.0,10_anticoagulants.md,1819,clinical_evidence_candidate,ASH-HIT-2018,ASH-HIT-2018,,PENDING,REVIEW_REQUIRED,false,ddc5cc2dd47a47593f0c12f72173934bd5ec8e0029cef9c8d287401bf73d30f7
+KB-10,AC-HIT-ESCALATE-001,1.0.0,10_anticoagulants.md,1852,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,4a9270aa86ecc49299020e072d2c5d6ca33912696b6cfa128a4c521a1ed0f4a7
+KB-10,AC-HIT-MONITOR-GAP-001,1.0.0,10_anticoagulants.md,1882,evidence_gap,ASH-HIT-2018,ASH-HIT-2018,,PENDING,NON_RAG_BY_TYPE,false,f659065aff04579acb8456c62d585003fdcadbf25ea0d6d47105843bdba949ea
+KB-10,AC-ENOX-PROTAMINE-001,1.0.0,10_anticoagulants.md,1917,clinical_evidence_candidate,DRUG-ENOXAPARIN-001,DRUG-ENOXAPARIN-001,,PENDING,REVIEW_REQUIRED,false,8d8c51b1204d15e0c83d32d80aa38d43f7f590f63b4123a1a391d4d3bcb2de24
+KB-10,AC-ENOX-PROTAMINE-LIMIT-001,1.0.0,10_anticoagulants.md,1942,clinical_evidence_candidate,DRUG-ENOXAPARIN-001,DRUG-ENOXAPARIN-001,,PENDING,REVIEW_REQUIRED,false,c02f48e4a3ec157765907e01a0641ea3a88fa29a916c8100460e6063c8a8143e
+KB-10,AC-ENOX-PROTAMINE-TIME-001,1.0.0,10_anticoagulants.md,1967,clinical_evidence_candidate,DRUG-ENOXAPARIN-001,DRUG-ENOXAPARIN-001,,PENDING,REVIEW_REQUIRED,false,1212dc50d3c5bcdf2e56e32566dec416d85087a5957e882e07f3c61518e6b30d
+KB-10,AC-ENOX-PROTAMINE-ADR-001,1.0.0,10_anticoagulants.md,1998,clinical_evidence_candidate,DRUG-ENOXAPARIN-001,DRUG-ENOXAPARIN-001,,PENDING,REVIEW_REQUIRED,false,8f9931c68132c46b3cd2493f3d71fc72d46ef2907f7fd8c3af4e737fa01ccf8a
+KB-10,AC-ENOX-PROTAMINE-ASH-001,1.0.0,10_anticoagulants.md,2021,clinical_evidence_candidate,ASH-ANTICOAGULATION-2018,ASH-ANTICOAGULATION-2018,,PENDING,REVIEW_REQUIRED,false,158f9675841bab4dbd9e6e72cd14feeddb3e41ffe4ab5fbe76e75fdb50734fe4
+KB-10,AC-ENOX-PROTAMINE-VALIDATE-001,1.0.0,10_anticoagulants.md,2052,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,e5e863501302ab811c2b678c40937be07eefd768cb55f058c531eff14f2936c5
+KB-10,AC-ENOX-HD-PK-001,1.0.0,10_anticoagulants.md,2088,clinical_evidence_candidate,DRUG-ENOXAPARIN-001,DRUG-ENOXAPARIN-001,,PENDING,REVIEW_REQUIRED,false,902c3c564093dcdad0f9523c4e6abb0175021e498cee92e0b4b95b51c2f81997
+KB-10,AC-ENOX-HD-INDICATION-001,1.0.0,10_anticoagulants.md,2116,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,2979505849d28995a03eb6ff7b8641f3c454cf33759dd829b7a7b99c3657cc4c
+KB-10,AC-ENOX-HD-REMOVE-001,1.0.0,10_anticoagulants.md,2140,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,862a994d66e108f3a40140cabd369f4044492fed20a4477fdd98a5d71a4adeab
+KB-10,AC-ENOX-KRT-VALIDATE-001,1.0.0,10_anticoagulants.md,2162,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,1e858b8df754991f2923a36430816852147a4a839c28c02bcc7ae5e0560564b7
+KB-10,AC-ENOX-HD-GAP-001,1.0.0,10_anticoagulants.md,2194,evidence_gap,,,,PENDING,NON_RAG_BY_TYPE,false,687792907f861a287ea4498c23496f47d2699c73f187f15abaa58509602cf718
+KB-10,AC-TEMPORAL-001,1.0.0,10_anticoagulants.md,2226,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,7627be3d9dca973c8d7bb123966f578bff74b3837048e54df57acb32fc5eae9a
+KB-10,AC-MONITOR-001,1.0.0,10_anticoagulants.md,2257,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,3dfb4f98b4835a222b9160902d2b09b973c1e36726c42cec7ac74721976496de
+KB-10,AC-RECOVERY-001,1.0.0,10_anticoagulants.md,2291,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,00f24febdfe19f894cb423ed3395931f2b22c15c4e03c95bc3258051ea120c93
+KB-10,AC-RISK-BALANCE-001,1.0.0,10_anticoagulants.md,2326,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,ed316ea7e8fcad2ce60c0823b6e871226409b5f978e28af8a485cb4c0bd0ec36
+KB-10,AC-RISK-001,1.0.0,10_anticoagulants.md,2353,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,97ea9c9879e7d077ec3a1c96405c67934db8e782ab01637e02f5e988aae960c5
+KB-10,AC-GRAPH-NODES-001,1.0.0,10_anticoagulants.md,2388,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,ba7e7f9c19a849031cfabe4fefea3fcc1ae636be4d1cb77d0acbdb3567d067db
+KB-10,AC-GRAPH-EDGES-001,1.0.0,10_anticoagulants.md,2419,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,7da95633a133b9bf5300071739a5b41a10a4d5e1121fcfa636fa3eff6a052ad1
+KB-10,AC-RIGHTS-001,1.0.0,10_anticoagulants.md,2459,project_governance,,,,PENDING,NON_RAG_BY_TYPE,false,4b011cd09a5582665d7978369b70aeaba4704dc9ad6c72ec06a8fed92beca76b
+KB-11,ADD-SOURCE-IBU-001,1.0.0,11_additional_medications.md,65,source_metadata,DRUG-IBUPROFEN-001,DRUG-IBUPROFEN-001,,PENDING,NON_RAG_BY_TYPE,false,9879c6336e195ce6aef6a2966b5f07295a9a37d32c945b9d7f059d47b511ece8
+KB-11,ADD-SOURCE-FUR-001,1.0.0,11_additional_medications.md,118,source_metadata,DRUG-FUROSEMIDE-001,DRUG-FUROSEMIDE-001,,PENDING,NON_RAG_BY_TYPE,false,1f220a21a9ce897be6f3c46dcb0175dd1720cab397f6128f00a7573f31d8cce7
+KB-11,ADD-SOURCE-SPI-001,1.0.0,11_additional_medications.md,172,source_metadata,DRUG-SPIRONOLACTONE-001,DRUG-SPIRONOLACTONE-001,,PENDING,NON_RAG_BY_TYPE,false,196434e82eafe4fa5d8cbca6dbdeec35c19b260719d14552d1f44a0b2a2e0fd0
+KB-11,ADD-SOURCE-MTZ-001,1.0.0,11_additional_medications.md,224,source_metadata,DRUG-METRONIDAZOLE-001,DRUG-METRONIDAZOLE-001,,PENDING,NON_RAG_BY_TYPE,false,bf364cb1352f3e0796f957945d14eb5cf42f524f48cbe3396a867b1d4419a1ce
+KB-11,ADD-SOURCE-AML-001,1.0.0,11_additional_medications.md,284,source_metadata,DRUG-AMLODIPINE-001,DRUG-AMLODIPINE-001,,PENDING,NON_RAG_BY_TYPE,false,ffa907448da0ae24454ef8b246639c7ca5a57cd83e9656c8a543c6ccf00c0134
+KB-11,ADD-SOURCE-NE-001,1.0.0,11_additional_medications.md,333,source_metadata,DRUG-NOREPINEPHRINE-001,DRUG-NOREPINEPHRINE-001,,PENDING,NON_RAG_BY_TYPE,false,8dd32ff3dfac109d47b79318de21a396c6cd8a0842fc98cf0dc0b380ca44760d
+KB-11,ADD-SOURCE-KDIGO-001,1.0.0,11_additional_medications.md,393,source_metadata,KDIGO-AKI-2012,KDIGO-AKI-2012,,PENDING,NON_RAG_BY_TYPE,false,d8ece748e6066aa282a71539f9a8ac909a1a3e9d7297e00c5eb083193f19baa6
+KB-11,ADD-SOURCE-SSC-001,1.0.0,11_additional_medications.md,436,source_metadata,SSC-SEPSIS-2026,SSC-SEPSIS-2026,,PENDING,NON_RAG_BY_TYPE,false,3129869b906c62ba024049a582bfdfcf621300e17057dc7d94e0dee298c3cc79
+KB-11,ADD-SOURCE-SHARED-001,1.0.0,11_additional_medications.md,491,source_metadata,CJASN-AKI-MEDICATION-2023;FDA-RENAL-PK-2024;KDIGO-CKD-2024;NIDDK-RENAL-DOSING-001,CJASN-AKI-MEDICATION-2023;FDA-RENAL-PK-2024;KDIGO-CKD-2024;NIDDK-RENAL-DOSING-001,,PENDING,NON_RAG_BY_TYPE,false,90f9d265a2866d8cc86d262b5313dd4dbc4fe33587448f8669f795d1ff079c86
+KB-11,ADD-IBU-CLASS-001,1.0.0,11_additional_medications.md,530,clinical_evidence_candidate,DRUG-IBUPROFEN-001,DRUG-IBUPROFEN-001,,PENDING,REVIEW_REQUIRED,false,b1189b87e61b9c08d05d9685c8aec2442e46b0c7157a9f8be18934a2defa5576
+KB-11,ADD-IBU-RENAL-001,1.0.0,11_additional_medications.md,555,clinical_evidence_candidate,DRUG-IBUPROFEN-001,DRUG-IBUPROFEN-001,,PENDING,REVIEW_REQUIRED,false,48479c0f2d8894c660ab74ad003717a413415cf0b58bd8d8f724de4a01288a69
+KB-11,ADD-IBU-RISK-001,1.0.0,11_additional_medications.md,579,clinical_evidence_candidate,DRUG-IBUPROFEN-001,DRUG-IBUPROFEN-001,,PENDING,REVIEW_REQUIRED,false,ba7d810c626ecdee4ba08aa9a2c59bf904bc70229ec738ac43045ec85b212c86
+KB-11,ADD-IBU-DOSE-001,1.0.0,11_additional_medications.md,603,clinical_evidence_candidate,DRUG-IBUPROFEN-001,DRUG-IBUPROFEN-001,,PENDING,REVIEW_REQUIRED,false,7178a6a79391728a812d45803bce3cbdbcf5a352c77508c6634a6d0e94d87394
+KB-11,ADD-IBU-DOSE-VALIDATE-001,1.0.0,11_additional_medications.md,626,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,2f731f70560f1ddb72ac7c06ddf1a88e429baaaa813c92ae96038d0d759ebbea
+KB-11,ADD-IBU-TRIPLE-001,1.0.0,11_additional_medications.md,654,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,4bb61fa54c3cd54055702dca5e6ed91dcb0d1ff48f6202426fe37f9ff13f8b63
+KB-11,ADD-IBU-INJURY-001,1.0.0,11_additional_medications.md,692,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,d0638451f4b2aff0aec225f00cfcda7a0d80248a9b47ae32c62e8b1ec0357044
+KB-11,ADD-IBU-FLUID-001,1.0.0,11_additional_medications.md,720,clinical_evidence_candidate,DRUG-IBUPROFEN-001,DRUG-IBUPROFEN-001,,PENDING,REVIEW_REQUIRED,false,4c92c4d927a59829d0feb7ff2947f7d69ea6d9752b230f035fb8ca7e1d39c339
+KB-11,ADD-IBU-DUPLICATE-001,1.0.0,11_additional_medications.md,747,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,2cefbcb9aa0afe517a8b7f9707dec7a3b3d236f5f0a10143828d189532d7b46c
+KB-11,ADD-IBU-BLEED-001,1.0.0,11_additional_medications.md,774,clinical_evidence_candidate,DRUG-IBUPROFEN-001,DRUG-IBUPROFEN-001,,PENDING,REVIEW_REQUIRED,false,464565333b920d791b0afb989c8a8a0447dada188e1af9f09b344e97cef12424
+KB-11,ADD-IBU-MONITOR-001,1.0.0,11_additional_medications.md,801,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,26faa261e89699dcbfa90e3bc0d62cc18b2dfcd3e5ab6426e96870bf39dab2b3
+KB-11,ADD-FUR-CLASS-001,1.0.0,11_additional_medications.md,833,clinical_evidence_candidate,DRUG-FUROSEMIDE-001;KDIGO-AKI-2012,DRUG-FUROSEMIDE-001;KDIGO-AKI-2012,,PENDING,REVIEW_REQUIRED,false,09d8d38f2ab0afa05794a27744edfd5d1ee2f7cfb7b3d98dee5d9a64ae47c115
+KB-11,ADD-FUR-AKI-PREVENT-001,1.0.0,11_additional_medications.md,859,clinical_evidence_candidate,KDIGO-AKI-2012,KDIGO-AKI-2012,,PENDING,REVIEW_REQUIRED,false,9b3d291bfbf2ed653629ea637b60f1ea05ce00664f711d061abc0d91b5d31d7d
+KB-11,ADD-FUR-AKI-TREAT-001,1.0.0,11_additional_medications.md,880,clinical_evidence_candidate,KDIGO-AKI-2012,KDIGO-AKI-2012,,PENDING,REVIEW_REQUIRED,false,c07cde2f827f25a00f54cac7877f76154a5423d64e6cbd8d4e831fc615a4c75c
+KB-11,ADD-FUR-VOLUME-001,1.0.0,11_additional_medications.md,904,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,6e087b86a7aa9bf89ca1326733f286d2594a2e74c7a2b491766f3b986cb71fab
+KB-11,ADD-FUR-DEPLETION-001,1.0.0,11_additional_medications.md,934,clinical_evidence_candidate,DRUG-FUROSEMIDE-001,DRUG-FUROSEMIDE-001,,PENDING,REVIEW_REQUIRED,false,6c456ad58fddd7f2e8eb2f685767c953933402a62913bbd1cc65cde5dfa06b96
+KB-11,ADD-FUR-DOSE-001,1.0.0,11_additional_medications.md,956,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,63007b8d08e5e9107bd5173a55cc3f068a1adf5af04fc921e6662a751ab909c3
+KB-11,ADD-FUR-ANURIA-001,1.0.0,11_additional_medications.md,991,clinical_evidence_candidate,DRUG-FUROSEMIDE-001,DRUG-FUROSEMIDE-001,,PENDING,REVIEW_REQUIRED,false,534852a147b9710b742b19d8c08c845399f66c1cbe9721e5c7c9e863d6e6554f
+KB-11,ADD-FUR-UO-001,1.0.0,11_additional_medications.md,1008,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,f041006ce4774374162b67fe44a28e90f56cc77ea5e10213d101cdc0620fb4d1
+KB-11,ADD-FUR-RECOVERY-001,1.0.0,11_additional_medications.md,1032,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,a2c4d5c3c770433f5293c9031194e8f4d255bae742b0aacdb8fd0f4e7fa7054e
+KB-11,ADD-FUR-ELECTROLYTE-001,1.0.0,11_additional_medications.md,1058,clinical_evidence_candidate,DRUG-FUROSEMIDE-001,DRUG-FUROSEMIDE-001,,PENDING,REVIEW_REQUIRED,false,1723db1718f0b23f828e9f6d2695f58fb6f7bb56581a68288cbe0bce72ffd121
+KB-11,ADD-FUR-ELECTROLYTE-VALIDATE-001,1.0.0,11_additional_medications.md,1088,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,c8db6158aba325391a23abb480f9c7e1216bbe9eb664c9a2ec668cf0f932df53
+KB-11,ADD-FUR-OTO-001,1.0.0,11_additional_medications.md,1114,clinical_evidence_candidate,DRUG-FUROSEMIDE-001,DRUG-FUROSEMIDE-001,,PENDING,REVIEW_REQUIRED,false,ff4ae7f2809554f60f16453f894e85f76a0ce2ba5218434c527c83d282db05a6
+KB-11,ADD-FUR-AG-001,1.0.0,11_additional_medications.md,1135,clinical_evidence_candidate,DRUG-FUROSEMIDE-001,DRUG-FUROSEMIDE-001,,PENDING,REVIEW_REQUIRED,false,ac331bbfbfcc0ad647c12959efb19689b7c6f2cd2d3898ff97f91cb52958821f
+KB-11,ADD-FUR-ADMIN-001,1.0.0,11_additional_medications.md,1159,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,81a6be143eb132bacab6fc5445b041c5979c3631b7605bcfd4d043c1ee40b71b
+KB-11,ADD-FUR-RAAS-001,1.0.0,11_additional_medications.md,1187,clinical_evidence_candidate,DRUG-FUROSEMIDE-001,DRUG-FUROSEMIDE-001,,PENDING,REVIEW_REQUIRED,false,43b19faeec8697c0a9d423b3aa386a8e870a643a1a927ff613426486641bb78b
+KB-11,ADD-FUR-RESISTANCE-001,1.0.0,11_additional_medications.md,1206,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,ed22eb91c03e4cf46393de1680b8bff4c97236e524501c15a888475b438e5f7e
+KB-11,ADD-FUR-MONITOR-001,1.0.0,11_additional_medications.md,1235,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,efe4099e24e1e7dd2ed4706d341c6d76b4cdd5d952a7da0c9052cfeb4a8c1abd
+KB-11,ADD-SPI-CLASS-001,1.0.0,11_additional_medications.md,1260,clinical_evidence_candidate,DRUG-SPIRONOLACTONE-001,DRUG-SPIRONOLACTONE-001,,PENDING,REVIEW_REQUIRED,false,d55f895ecb73f1fb46faeed7b5153eb4bfe5d4650b2ae3883e93c03b50c6976c
+KB-11,ADD-SPI-K-MOA-001,1.0.0,11_additional_medications.md,1288,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,76ea596e52f81a01921d66cac1fdd0509fb4bdee33d4416a0ac5f7fc3229c092
+KB-11,ADD-SPI-HF-DOSE-001,1.0.0,11_additional_medications.md,1310,clinical_evidence_candidate,DRUG-SPIRONOLACTONE-001,DRUG-SPIRONOLACTONE-001,,PENDING,REVIEW_REQUIRED,false,1f1751fc409eac74c444264f669bb2200ba08fe56bd1cd7b777eec6a63c5fc22
+KB-11,ADD-SPI-DOSE-VALIDATE-001,1.0.0,11_additional_medications.md,1341,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,e15ef950101a6de641f8c7a08d302bfbfc79a39693c67edd19a28a38d08ca0f0
+KB-11,ADD-SPI-K-RISK-001,1.0.0,11_additional_medications.md,1373,clinical_evidence_candidate,DRUG-SPIRONOLACTONE-001,DRUG-SPIRONOLACTONE-001,,PENDING,REVIEW_REQUIRED,false,e6b899a434032b6fb9bc74039c45e1479d5593b8f71056e20d363d583bed17c7
+KB-11,ADD-SPI-CONTRA-001,1.0.0,11_additional_medications.md,1398,clinical_evidence_candidate,DRUG-SPIRONOLACTONE-001,DRUG-SPIRONOLACTONE-001,,PENDING,REVIEW_REQUIRED,false,2bc868edd653e7361bb34ed6ff0f45e0fb47e036b3bbc412153a8dee023253b3
+KB-11,ADD-SPI-K-MONITOR-001,1.0.0,11_additional_medications.md,1420,clinical_evidence_candidate,DRUG-SPIRONOLACTONE-001,DRUG-SPIRONOLACTONE-001,,PENDING,REVIEW_REQUIRED,false,3e1e3ade6d61ed6e9bc9a252dfbb2bcdeb0765ed7c40980b1383e7173fe2123d
+KB-11,ADD-SPI-K-VALIDATE-001,1.0.0,11_additional_medications.md,1445,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,326b35c26bab6d236232dbb66e63d75a5b421791c55a45a6e1e1004ecbba7fac
+KB-11,ADD-SPI-K-URGENT-001,1.0.0,11_additional_medications.md,1474,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,5e95f173294db08ca36d439fe9ba6419df3fb327c0197a6ddca71f00b9e5b381
+KB-11,ADD-SPI-RAAS-001,1.0.0,11_additional_medications.md,1501,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,71fb2ee37f052f7d5fcb03e9e7c96b59e2ab74472ffb83969acddfdbef5b2eaa
+KB-11,ADD-SPI-FUR-001,1.0.0,11_additional_medications.md,1526,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,4031f3c2c15865e1264b994c5be0f5e65f932f4ff55c5e85f15825bf779c8474
+KB-11,ADD-SPI-HEMO-001,1.0.0,11_additional_medications.md,1553,clinical_evidence_candidate,DRUG-SPIRONOLACTONE-001,DRUG-SPIRONOLACTONE-001,,PENDING,REVIEW_REQUIRED,false,87512b42ef043f2db0c49610452419708f5df94724cb311f29d7d2434528eafa
+KB-11,ADD-SPI-METABOLITE-001,1.0.0,11_additional_medications.md,1576,clinical_evidence_candidate,DRUG-SPIRONOLACTONE-001,DRUG-SPIRONOLACTONE-001,,PENDING,REVIEW_REQUIRED,false,8a43fc1c44caa4c4584b051835befae787295a9b28535ed810261d3693342e18
+KB-11,ADD-SPI-RESIDUAL-001,1.0.0,11_additional_medications.md,1604,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,1d6e653681ce415e34e9b60dfae0a4e878da6776befe7ed5e291e400ef724181
+KB-11,ADD-SPI-MONITOR-001,1.0.0,11_additional_medications.md,1625,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,4feee6604e84e6a90706eb088d03093950c809df7030cdb90cd60e932dfdb177
+KB-11,ADD-MTZ-CLASS-001,1.0.0,11_additional_medications.md,1657,clinical_evidence_candidate,DRUG-METRONIDAZOLE-001,DRUG-METRONIDAZOLE-001,,PENDING,REVIEW_REQUIRED,false,15dbee9ef1555b6ae87bd2b9f9256d6b046f3452d196bc9f49861cf6c37b6afc
+KB-11,ADD-MTZ-PK-001,1.0.0,11_additional_medications.md,1686,clinical_evidence_candidate,DRUG-METRONIDAZOLE-001,DRUG-METRONIDAZOLE-001,,PENDING,REVIEW_REQUIRED,false,07f22fd2577a711f363e7522bb128f5026ef8c59e685aecbd0ae76888b383b9b
+KB-11,ADD-MTZ-RENAL-PK-001,1.0.0,11_additional_medications.md,1712,clinical_evidence_candidate,DRUG-METRONIDAZOLE-001,DRUG-METRONIDAZOLE-001,,PENDING,REVIEW_REQUIRED,false,4e02335399fef873e367024fa8a5ffc75e2b0748eadb164d77edd71a5d2fc3fa
+KB-11,ADD-MTZ-METABOLITE-001,1.0.0,11_additional_medications.md,1740,clinical_evidence_candidate,DRUG-METRONIDAZOLE-001,DRUG-METRONIDAZOLE-001,,PENDING,REVIEW_REQUIRED,false,ea166a27bb3461590aef59419411e80efede575fdffff063a0211f91d7eb718a
+KB-11,ADD-MTZ-METABOLITE-VALIDATE-001,1.0.0,11_additional_medications.md,1770,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,cf4429bd0dfe7b92a03009380cdffbfe4825803fb3c9b7c1800b979838c5e5ab
+KB-11,ADD-MTZ-RENAL-DOSE-001,1.0.0,11_additional_medications.md,1795,clinical_evidence_candidate,DRUG-METRONIDAZOLE-001,DRUG-METRONIDAZOLE-001,,PENDING,REVIEW_REQUIRED,false,9bf12b9de7f3bca352037c0f56a9f39eed212fe8122e0e4f383509ca183aaa54
+KB-11,ADD-MTZ-AKI-001,1.0.0,11_additional_medications.md,1820,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,7f8f8c95471ba58b0db077ff628160bb4b14ec31ef8a67b916b3d7ad897c2c60
+KB-11,ADD-MTZ-HEPATIC-001,1.0.0,11_additional_medications.md,1845,clinical_evidence_candidate,DRUG-METRONIDAZOLE-001,DRUG-METRONIDAZOLE-001,,PENDING,REVIEW_REQUIRED,false,03eb4675609304c4aa5cdef75d3131a785cbe0bc2aaeb9c5db427835dc1f1d05
+KB-11,ADD-MTZ-HEPATIC-VALIDATE-001,1.0.0,11_additional_medications.md,1869,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,e52e4f63a944090171e4128578a26d15d19019b6d24b15479131c8e7099b7aff
+KB-11,ADD-MTZ-NEURO-001,1.0.0,11_additional_medications.md,1892,clinical_evidence_candidate,DRUG-METRONIDAZOLE-001,DRUG-METRONIDAZOLE-001,,PENDING,REVIEW_REQUIRED,false,3072b1555146e0521f8243a82254284e6a5a10e4f6bb1b64278ac602ee050afb
+KB-11,ADD-MTZ-NEURO-DIFF-001,1.0.0,11_additional_medications.md,1915,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,949f0c0dc01db2e1b0cf3813c434a1b1b0e1d47d7a07f0805d2dfffcb8dd468a
+KB-11,ADD-MTZ-NEURO-URGENT-001,1.0.0,11_additional_medications.md,1947,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,1fcc5d3c50c42322255369e0bf35fef8c29b24599df9a57b0914942d73326188
+KB-11,ADD-MTZ-CUMULATIVE-001,1.0.0,11_additional_medications.md,1971,calculation_definition,,,,PENDING,NON_RAG_BY_TYPE,false,263301ea19ee2e338c001309f34ef913ed848504bca575bfc6aed8ba1ab971d7
+KB-11,ADD-MTZ-NEURO-GAP-001,1.0.0,11_additional_medications.md,1997,evidence_gap,,,,PENDING,NON_RAG_BY_TYPE,false,2df6ff05a12876b38b9d99cf247e1b88585524ae581d3c9eaa4cc9e1e70f9554
+KB-11,ADD-MTZ-HD-001,1.0.0,11_additional_medications.md,2025,clinical_evidence_candidate,DRUG-METRONIDAZOLE-001,DRUG-METRONIDAZOLE-001,,PENDING,REVIEW_REQUIRED,false,d25f5edb280c03caa895f5a4ec35b58444bc7dfaf4442013bb68937e9c07fec3
+KB-11,ADD-MTZ-PD-001,1.0.0,11_additional_medications.md,2051,clinical_evidence_candidate,DRUG-METRONIDAZOLE-001,DRUG-METRONIDAZOLE-001,,PENDING,REVIEW_REQUIRED,false,96562e5c75b5a03fe8efc715f3ae592ac2ffa0464997d022aa5095e883f8e3db
+KB-11,ADD-MTZ-KRT-001,1.0.0,11_additional_medications.md,2077,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,477f84d133becee44397470bd8ceefd70de1541ec8c8fbe0c3476ec45ca63b16
+KB-11,ADD-MTZ-INFECTION-001,1.0.0,11_additional_medications.md,2106,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,b3c44a8aae9e451b46fc21b15f1dde9d00a8a0de7d1e915add641ce56407cb0a
+KB-11,ADD-MTZ-DDI-001,1.0.0,11_additional_medications.md,2136,clinical_evidence_candidate,DRUG-METRONIDAZOLE-001,DRUG-METRONIDAZOLE-001,,PENDING,REVIEW_REQUIRED,false,c1823a98f128bbb48aa9a2a21e309447f1bc71ebf1c0866bf7bbe1d4d9afc99a
+KB-11,ADD-MTZ-MONITOR-001,1.0.0,11_additional_medications.md,2165,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,9909057d0c71df59110ab42966ca76778b9e69653a8eaa6a0ed0859db5b9af77
+KB-11,ADD-AML-CLASS-001,1.0.0,11_additional_medications.md,2195,clinical_evidence_candidate,DRUG-AMLODIPINE-001,DRUG-AMLODIPINE-001,,PENDING,REVIEW_REQUIRED,false,72470d55441357f516f391d337c84c2fbed58d8df66a19b05a20452330b24c25
+KB-11,ADD-AML-RENAL-001,1.0.0,11_additional_medications.md,2220,clinical_evidence_candidate,DRUG-AMLODIPINE-001,DRUG-AMLODIPINE-001,,PENDING,REVIEW_REQUIRED,false,9a6cb18e38bfaf08b7f9dd43fb944625de3ce8807605db653b1782bc35d325a3
+KB-11,ADD-AML-DOSE-001,1.0.0,11_additional_medications.md,2243,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,ced04e8b535d6e13f70fe014b53ff80cc575dd2f51e84b1331e1b6632b15cb59
+KB-11,ADD-AML-HALFLIFE-001,1.0.0,11_additional_medications.md,2268,clinical_evidence_candidate,DRUG-AMLODIPINE-001,DRUG-AMLODIPINE-001,,PENDING,REVIEW_REQUIRED,false,de0d04f84d060da63229d74f41caa740d72a48ff74538ae35678f4adb5dd3c75
+KB-11,ADD-AML-RESIDUAL-001,1.0.0,11_additional_medications.md,2290,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,97d1f933c9b0eacbf3eeb707a5cba8a568de76ddb85a63c264e07f623bf3b640
+KB-11,ADD-AML-HEPATIC-001,1.0.0,11_additional_medications.md,2311,clinical_evidence_candidate,DRUG-AMLODIPINE-001,DRUG-AMLODIPINE-001,,PENDING,REVIEW_REQUIRED,false,573a3cc6cc7af436dcd97f5aec9294fef5c87ff62ca05d434af4d52b3d129b1e
+KB-11,ADD-AML-HYPOTENSION-001,1.0.0,11_additional_medications.md,2333,clinical_evidence_candidate,DRUG-AMLODIPINE-001,DRUG-AMLODIPINE-001,,PENDING,REVIEW_REQUIRED,false,e05270a254da8ee385dbe1892702c8d14c971fa2be946eddb550cc12f933e5d9
+KB-11,ADD-AML-HEMO-001,1.0.0,11_additional_medications.md,2357,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,4b4d19f67c3e277846daee6d30a463b300e2fad7f4cbd4db84b06759db0b2226
+KB-11,ADD-AML-EDEMA-001,1.0.0,11_additional_medications.md,2381,clinical_evidence_candidate,DRUG-AMLODIPINE-001,DRUG-AMLODIPINE-001,,PENDING,REVIEW_REQUIRED,false,f6d7cc6e11afc44c10029a2e457655c7554e1dbbb3cb454c452f94f227846346
+KB-11,ADD-AML-EDEMA-VALIDATE-001,1.0.0,11_additional_medications.md,2403,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,da66aa896d97c1722b7e8f4c8b171e94542acc371b9aa9b018e4d706e07feafa
+KB-11,ADD-AML-NE-001,1.0.0,11_additional_medications.md,2427,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,f3abbfc3ea876a7c56a18aee7bb8bc17cd5bdc90c048aae197163418f6e5ba43
+KB-11,ADD-AML-MONITOR-001,1.0.0,11_additional_medications.md,2456,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,6ec550543ea5ba816e02902fa91ed1276ea94cd52c625695aec1b2cca6d03ee0
+KB-11,ADD-NE-CLASS-001,1.0.0,11_additional_medications.md,2484,clinical_evidence_candidate,DRUG-NOREPINEPHRINE-001,DRUG-NOREPINEPHRINE-001,,PENDING,REVIEW_REQUIRED,false,59f28c5a7889f57c613c6ba2c38bfe76a696bb8a9d21c7c78601c2e64f7f1454
+KB-11,ADD-NE-INDICATION-001,1.0.0,11_additional_medications.md,2510,clinical_evidence_candidate,DRUG-NOREPINEPHRINE-001,DRUG-NOREPINEPHRINE-001,,PENDING,REVIEW_REQUIRED,false,3c9718d187474f1eb9e9b7ad057a6bb4e1d638a97919c8ba27d1e893d9f06d5a
+KB-11,ADD-NE-SSC-FIRST-001,1.0.0,11_additional_medications.md,2529,clinical_evidence_candidate,SSC-SEPSIS-2026,SSC-SEPSIS-2026,,PENDING,REVIEW_REQUIRED,false,e43522308d7b22201b1b6fe22e4a3dc71e178f8e351ffbd5780f44f24c2ec095
+KB-11,ADD-NE-MAP-001,1.0.0,11_additional_medications.md,2555,clinical_evidence_candidate,SSC-SEPSIS-2026,SSC-SEPSIS-2026,,PENDING,REVIEW_REQUIRED,false,59920736abf93cd8e2ff51816ef106f75a0d97cb761604e3691a8c4140260dc9
+KB-11,ADD-NE-MAP-OLDER-001,1.0.0,11_additional_medications.md,2580,clinical_evidence_candidate,SSC-SEPSIS-2026,SSC-SEPSIS-2026,,PENDING,REVIEW_REQUIRED,false,16984e7772b3eaddf16936cf970f36a0817dab314a998173c76d4fe09bc07dae
+KB-11,ADD-NE-MAP-VALIDATE-001,1.0.0,11_additional_medications.md,2606,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,cff198f90022f0365d6088abd2afbcda6f8617f2ef9915cfef8c27c65e72ffcb
+KB-11,ADD-NE-MAP-CALC-001,1.0.0,11_additional_medications.md,2637,calculation_definition,,,,PENDING,NON_RAG_BY_TYPE,false,ba28cd82a1be86e2a43981b80de515dcae367143342f00d723570ffaba2fb64c
+KB-11,ADD-NE-HYPOVOLEMIA-001,1.0.0,11_additional_medications.md,2668,clinical_evidence_candidate,DRUG-NOREPINEPHRINE-001,DRUG-NOREPINEPHRINE-001,,PENDING,REVIEW_REQUIRED,false,6574ff6fe7960d18c4a6706c292ac7b9b6033bef192c6891f000515793d23bac
+KB-11,ADD-NE-RENAL-PERFUSION-001,1.0.0,11_additional_medications.md,2693,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,efb751c7a1c1e83860db3f45ef2f33fa8f58fda62f3bbd82c3711bdc67452f48
+KB-11,ADD-NE-DOSE-001,1.0.0,11_additional_medications.md,2721,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,3b0126b9faaba201f9ce75176300c747b6f25d48554deb013ffa62588d0029c6
+KB-11,ADD-NE-UNIT-001,1.0.0,11_additional_medications.md,2750,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,af1b47e2560104ece0306546ff9e7d5bc6668570f39505dcf92a7106ff4997a6
+KB-11,ADD-NE-RATE-CALC-001,1.0.0,11_additional_medications.md,2780,calculation_definition,,,,PENDING,NON_RAG_BY_TYPE,false,a0bc9f0cd0b829fb419c35fefa287e999126d1c994eacbe9a95ce4f91e523fb4
+KB-11,ADD-NE-FLUID-001,1.0.0,11_additional_medications.md,2815,clinical_evidence_candidate,SSC-SEPSIS-2026,SSC-SEPSIS-2026,,PENDING,REVIEW_REQUIRED,false,1958c2f45d97071360549a994ce9d0494b027a6cebd3e9948f07191031ab8adf
+KB-11,ADD-NE-FLUID-DYNAMIC-001,1.0.0,11_additional_medications.md,2842,clinical_evidence_candidate,SSC-SEPSIS-2026,SSC-SEPSIS-2026,,PENDING,REVIEW_REQUIRED,false,e7a6632170d4f9f7b1b1ff1addc4b307406a7f5b89930f42dff37ac743f1b125
+KB-11,ADD-NE-FLUID-VALIDATE-001,1.0.0,11_additional_medications.md,2867,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,d1da65713323233086275949d5832e2654258ef15c21414a185efce0de87367e
+KB-11,ADD-NE-ESCALATION-001,1.0.0,11_additional_medications.md,2896,clinical_evidence_candidate,SSC-SEPSIS-2026,SSC-SEPSIS-2026,,PENDING,REVIEW_REQUIRED,false,9a5630f7ace16d800c0d34a1936a575cac6eae8b8caa4edab679c34145b3df20
+KB-11,ADD-NE-ESCALATION-VALIDATE-001,1.0.0,11_additional_medications.md,2922,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,3230f89365fb75ffcf9942b270253464c142a21217ce23b2f9769d7427619cf6
+KB-11,ADD-NE-ISCHEMIA-001,1.0.0,11_additional_medications.md,2952,clinical_evidence_candidate,DRUG-NOREPINEPHRINE-001,DRUG-NOREPINEPHRINE-001,,PENDING,REVIEW_REQUIRED,false,c7a84ede68a89484aeb4011aa93f9c3017ae4571ee9dfcd0c51af71cff3bc50f
+KB-11,ADD-NE-EXTRAVASATION-001,1.0.0,11_additional_medications.md,2974,clinical_evidence_candidate,DRUG-NOREPINEPHRINE-001,DRUG-NOREPINEPHRINE-001,,PENDING,REVIEW_REQUIRED,false,e93a3fdc73531af46873d4f065cf140a3dcc1f160bbee406bd21cc07808cc2e9
+KB-11,ADD-NE-ACCESS-001,1.0.0,11_additional_medications.md,2995,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,7612b84c24a07f23ecce725d6268d68f0ad8eb7a10f553a669aef9905cc2a2f1
+KB-11,ADD-NE-ARRHYTHMIA-001,1.0.0,11_additional_medications.md,3026,clinical_evidence_candidate,DRUG-NOREPINEPHRINE-001,DRUG-NOREPINEPHRINE-001,,PENDING,REVIEW_REQUIRED,false,aab9a10d9ef657e0f746c0fd149a980a7b60a3f235ee77a3713eca5c51fc3a6e
+KB-11,ADD-NE-WITHDRAWAL-001,1.0.0,11_additional_medications.md,3046,clinical_evidence_candidate,DRUG-NOREPINEPHRINE-001,DRUG-NOREPINEPHRINE-001,,PENDING,REVIEW_REQUIRED,false,40bea6f1f9969371193aabe3925c099a2c3c1d4b60ec45c9dcad972d5766f107
+KB-11,ADD-NE-MONITOR-001,1.0.0,11_additional_medications.md,3067,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,d736d8df330aedd64bf7f3de58ec8b8a4e90a3afa8393eb17b5f974b9d3f56f5
+KB-11,ADD-CROSS-RENAL-001,1.0.0,11_additional_medications.md,3102,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,3e8cfbd832a82a3d905c91457db94fe459ac639ef2831518e46b827ca0f72d2d
+KB-11,ADD-CROSS-K-001,1.0.0,11_additional_medications.md,3129,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,46497b78588282a91ca467f1ebf591e9754da7fff20b9a0f2fc29b14bb9268c4
+KB-11,ADD-CROSS-NEURO-001,1.0.0,11_additional_medications.md,3154,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,a43b27c8b3e36160a66268cc9736b94360a4767613266b42216d69a69727bcd4
+KB-11,ADD-CROSS-OTO-001,1.0.0,11_additional_medications.md,3185,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,0367721e6c93bba772c7865fc8d10fbf12bb3cf0961485a6cbd5dbdccec13bc6
+KB-11,ADD-CROSS-BLEED-001,1.0.0,11_additional_medications.md,3213,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,da6208065953af79a81ae09805b7518f43bcb9d4587124fa9de17e80d60ea560
+KB-11,ADD-CROSS-CONFOUNDING-001,1.0.0,11_additional_medications.md,3236,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,ff83c3fc3c42aad17af031a3fc3d7c3b28e62c2184cb67a4538875b6102a8991
+KB-11,ADD-TEMPORAL-001,1.0.0,11_additional_medications.md,3266,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,c47193b2ff6521a5f5606ad8c600e724b25fe5c9accc59f1f44baea7fb60213c
+KB-11,ADD-FLUID-CALC-001,1.0.0,11_additional_medications.md,3293,calculation_definition,,,,PENDING,NON_RAG_BY_TYPE,false,b94070d06825fbb0480265bb507b09fd2a1eaa0337819705511a70477dbbe96a
+KB-11,ADD-HEMO-TRAJECTORY-001,1.0.0,11_additional_medications.md,3321,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,e0e64a18c6c0d165e8f15649ac7f2eddf15c0fd921ad30a9539b61edd31965f8
+KB-11,ADD-MONITOR-TRIGGER-001,1.0.0,11_additional_medications.md,3348,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,6d9b4addeae6e0c84e534d57eb48e2e576895c0f9cb7a03b271e3fe81278a7f7
+KB-11,ADD-RECOVERY-001,1.0.0,11_additional_medications.md,3380,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,83d3b25f96fabc04c1323f2433970f23320b06512b05059f3d8bc55f08b0a00f
+KB-11,ADD-RISK-001,1.0.0,11_additional_medications.md,3408,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,90431ee60b2643fdc0b40b1624335a2eabc14dd3cc59ecf4b975f301ab6eec1d
+KB-11,ADD-GRAPH-NODES-001,1.0.0,11_additional_medications.md,3438,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,2e3772a237029d873361375126d0affdeb8893db65c85b9aaaa87b1eefccbdd8
+KB-11,ADD-GRAPH-PHARM-001,1.0.0,11_additional_medications.md,3467,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,4dbfe469bb38f0c2a14bcf7018f82ffd64ed95aefbea81b4e105874a12611477
+KB-11,ADD-GRAPH-CLINICAL-001,1.0.0,11_additional_medications.md,3495,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,b3b4deeb00506356e325a5ed1f982c5a2764a9ca384acb85ea1746d3daf3f4fa
+KB-11,ADD-GRAPH-CONTEXT-001,1.0.0,11_additional_medications.md,3524,project_rule,,,,PENDING,NON_RAG_BY_TYPE,false,846bd65e9aa5c4819005cf5d239183815ba442476e8d5bbb757168b406b73afb
+KB-11,ADD-GAP-DOSE-001,1.0.0,11_additional_medications.md,3557,evidence_gap,,,,PENDING,NON_RAG_BY_TYPE,false,96e4d7b68eb15335c37e894c71507a95dc6cc721e3610ec76670d0ac5f1a0c14
+KB-11,ADD-GAP-CLINICAL-001,1.0.0,11_additional_medications.md,3585,evidence_gap,,,,PENDING,NON_RAG_BY_TYPE,false,ffc68881b2ac6b928e46415a23b33fd4207f716cd20f51341008b6fe268a5398
+KB-11,ADD-RIGHTS-001,1.0.0,11_additional_medications.md,3615,project_governance,,,,PENDING,NON_RAG_BY_TYPE,false,ab042acafb77b87cdade55cd06b7471bf814d6627bfbfafdd02c2bd297c8be35
