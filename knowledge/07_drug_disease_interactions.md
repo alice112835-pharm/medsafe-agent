@@ -6,8 +6,8 @@
 
 - Module ID: KB-07
 - Document ID: MEDSAFE-DRUG-DISEASE-001
-- Document version: 1.0.0
-- Source verification date: 2026-12-06
+- Document version: 1.0.1
+- Source verification date: 2026-12-07
 - Population: Adult hospitalized patients
 - Clinical setting: Acute and critical care
 - Scope: Drug-disease and multidrug safety
@@ -274,7 +274,52 @@ registered for these modules.
 All proposed source identifiers require
 registry and permission review before
 active retrieval.
+### Updated source verification
 
+Verification date:
+2026-12-07
+
+Metformin prescribing information:
+
+- Packager: Golden State Medical Supply, Inc.
+- Manufacturer: ScieGen Pharmaceuticals Inc.
+- Repackaged label: true
+- Prescribing information revision: 2026-06
+- Official label identity: VERIFIED
+
+Lisinopril prescribing information:
+
+- Packager: REMEDYREPACK INC.
+- Repackaged label: true
+- Prescribing information revision: 2025-04
+- DailyMed update date: 2026-11-11
+- Official label identity: VERIFIED
+
+BMJ triple therapy study:
+
+- Abstract and PDF results: VERIFIED
+- DOI: 10.1136/bmj.e8525
+
+UKKA Hyperkalemia:
+
+- Online update: July 2026
+- Version identity: VERIFIED
+- Individual recommendation review: PENDING
+
+Surviving Sepsis Campaign 2026:
+
+- Final guideline identity: VERIFIED
+- MAP recommendation review: COMPLETED
+- Full guideline review: PENDING
+
+NICE NG148:
+
+- External reference only
+- Retrieval permission: PENDING
+- Retrieval eligible: false
+
+Exact SPL versions and proposed source
+identifiers require registry reconciliation.
 ---
 
 ## 2. Evidence Classification
@@ -462,6 +507,37 @@ contribution of each drug is uncertain.
 
 Do not assign a numerical combined
 risk without a validated model.
+### Mechanism-specific multidrug assessment
+
+Project implementation rules:
+
+Distinguish medication risks involving:
+
+- Altered renal hemodynamics.
+- Direct tubular injury.
+- Drug accumulation.
+- Electrolyte abnormalities.
+- Systemic hypotension.
+- Other verified mechanisms.
+
+A renally eliminated medication
+is not necessarily nephrotoxic.
+
+A medication associated with AKI
+is not necessarily the primary cause
+of the current kidney injury.
+
+Do not count every renal safety concern
+as an independent nephrotoxic exposure.
+
+Do not assume that combined risks
+are additive or multiplicative.
+
+Consider actual exposure duration,
+temporal overlap and patient susceptibility.
+
+Do not generate a numerical risk score
+without a validated prediction model.
 
 ---
 
@@ -739,7 +815,39 @@ Conceptual exposure states:
 
 Do not report confirmed administration
 when only prescriptions are available.
+### Temporal exposure verification
 
+Project implementation rules:
+
+Distinguish:
+
+- Active prescription.
+- Actual medication administration.
+- Historical medication exposure.
+- Recently discontinued medication.
+- Uncertain medication exposure.
+
+Confirm clinically relevant overlap
+between the three medication classes.
+
+Do not infer simultaneous exposure
+solely from a historical medication list.
+
+Do not exclude residual drug effects
+solely because a prescription was stopped.
+
+Consider drug-specific duration of action
+when supported by available evidence.
+
+Do not require a confirmed AKI diagnosis
+before identifying a potential interaction.
+
+Do not convert observational rate ratios
+into individualized risk probabilities
+or graph edge weights.
+
+Use only information available
+at the assessment cutoff.
 ---
 
 ## 19. Incomplete Triple Combination
@@ -877,7 +985,35 @@ It is not an AKI diagnostic criterion.
 
 It must not replace KDIGO
 acute kidney injury assessment.
+### Acute versus chronic interpretation
 
+Source:
+KDIGO-CKD-2024, Practice Point 3.6.4.
+
+Project implementation rules:
+
+The 30 percent creatinine threshold
+belongs to the specified CKD medication
+initiation or dose escalation context.
+
+Do not interpret a smaller increase
+as evidence that AKI is absent.
+
+Do not use this threshold to override
+KDIGO 2012 AKI criteria.
+
+Assess acute kidney injury independently
+from chronic RAS inhibitor management.
+
+Do not assume that a hemodynamic
+creatinine increase is necessarily benign.
+
+Evaluate blood pressure, potassium,
+volume status and concurrent medications.
+
+Do not automatically discontinue
+or continue therapy based on one
+creatinine threshold alone.
 ---
 
 ## 24. RAS Inhibitors During Acute Illness
@@ -1036,7 +1172,37 @@ treatment requirements.
 
 Do not apply identical eligibility
 thresholds to every MRA.
+### Steroidal and nonsteroidal MRA distinction
 
+Reference:
+KDIGO-CKD-2024, Section 3.8.
+
+Practice Point 3.8.5 addresses steroidal
+MRA use and associated renal and
+potassium safety concerns.
+
+Project implementation rules:
+
+Distinguish steroidal MRAs from
+nonsteroidal MRAs.
+
+Do not apply finerenone eligibility
+criteria to spironolactone.
+
+Do not classify every ACE inhibitor
+and MRA combination as prohibited
+dual RAS blockade.
+
+Evaluate the clinical indication,
+potassium trajectory and kidney function.
+
+Distinguish an appropriate combination
+requiring monitoring from a combination
+with currently unacceptable risk.
+
+Use drug-specific prescribing information
+when evaluating contraindications
+and treatment eligibility.
 ---
 
 ## 30. Diuretics in AKI
@@ -1140,7 +1306,47 @@ to the same metabolic abnormalities.
 
 Do not establish causality from
 medication exposure alone.
+### Updated label safety considerations
 
+Source:
+DRUG-METFORMIN-001
+
+Label revision:
+2026-06
+
+Relevant sections:
+
+- Boxed Warning
+- 5.1
+- 7
+
+Additional safety considerations:
+
+- Mitochondrial disorders, including
+  MELAS and MIDD.
+- Carbonic anhydrase inhibitor exposure.
+- Drugs that reduce metformin clearance.
+- Excessive alcohol exposure.
+- Hepatic impairment.
+
+Distinguish mechanisms involving
+drug accumulation from mechanisms
+involving impaired lactate metabolism
+or increased acidosis risk.
+
+Project implementation rules:
+
+Do not infer a mitochondrial disorder
+from elevated lactate alone.
+
+Do not classify all interacting drugs
+as directly nephrotoxic.
+
+Request urgent professional assessment
+when MALA is clinically suspected.
+
+Do not delay escalation solely because
+a metformin concentration is unavailable.
 ---
 
 ## 34. Metformin Renal Thresholds
@@ -1163,8 +1369,13 @@ Relevant U.S. labeling thresholds:
 eGFR below 30:
 Contraindicated.
 
-eGFR from 30 to below 45:
-Initiation is not recommended.
+The referenced U.S. label describes
+the eGFR range of 30 to 45
+mL/min/1.73 m2 as a range in which
+treatment initiation is not recommended.
+
+Do not silently resolve an ambiguous
+boundary into an automated prescribing rule.
 
 Existing treatment with eGFR
 falling below 45:
@@ -1363,7 +1574,37 @@ blood pH or lactate result.
 
 Suspected MALA requires urgent
 professional assessment.
+### Differential assessment safeguards
 
+Project implementation rules:
+
+Evaluate metformin exposure together
+with available acid-base information.
+
+Distinguish:
+
+- Isolated hyperlactatemia.
+- Metabolic acidosis.
+- Suspected metformin-associated
+  lactic acidosis.
+- Alternative or concurrent causes.
+
+Consider sepsis, shock, hypoxemia,
+hepatic dysfunction and ketoacidosis
+when clinically relevant.
+
+Do not diagnose MALA from an isolated
+lactate measurement.
+
+Do not require every characteristic
+described in the label before
+escalating a serious suspected event.
+
+Do not fabricate pH, bicarbonate,
+ketone or metformin concentrations.
+
+Do not autonomously prescribe
+dialysis or emergency treatment.
 ---
 
 ## 41. Metformin Contraindications
@@ -1547,7 +1788,23 @@ overall medication risk categories.
 Values below 5.5 mmol/L do not
 exclude a clinically important
 rising potassium trajectory.
+### Guideline version verification
 
+UKKA July 2026 version identity:
+VERIFIED
+
+Individual severity threshold verification:
+PENDING
+
+Retain the existing numerical categories
+as provisional reference information
+until the corresponding recommendation
+text has been directly verified.
+
+Do not represent these thresholds as
+fully reverified 2026 recommendations.
+
+Retrieval eligible: false
 ---
 
 ## 48. Hyperkalemia and ECG Assessment
@@ -1576,7 +1833,30 @@ dangerous hyperkalemia.
 
 The 2026 recommendation wording
 requires separate verification.
+### Urgent assessment safeguards
 
+Project implementation rules:
+
+Evaluate potassium concentration,
+rate of change, ECG findings and
+clinical stability together.
+
+A normal ECG does not establish safety.
+
+Do not delay urgent professional review
+while waiting for every supporting test.
+
+Consider specimen hemolysis and
+pseudohyperkalemia when appropriate.
+
+Do not assume an abnormal result
+is spurious without supporting evidence.
+
+Do not confuse potassium severity
+with overall medication risk severity.
+
+Do not generate autonomous emergency
+medication administration orders.
 ---
 
 ## 49. Hyperkalemia Escalation
@@ -1911,7 +2191,40 @@ thresholds for renal hypoperfusion.
 
 Do not automatically assign
 vasopressor treatment or dosage.
+### Recommendation strength and applicability
 
+Source:
+SSC-SEPSIS-2026
+
+Adult septic shock initial MAP target:
+65 mmHg.
+
+Recommendation strength: Strong
+Certainty of evidence: Moderate
+
+Age 65 years or older with septic shock:
+Initial MAP range of 60-65 mmHg.
+
+Recommendation strength: Conditional
+Certainty of evidence: Low
+
+Project implementation rules:
+
+Do not use MAP targets as universal
+AKI diagnostic thresholds.
+
+Do not infer adequate renal perfusion
+from MAP alone.
+
+Evaluate the duration and trajectory
+of hemodynamic abnormalities.
+
+Distinguish measured blood pressure
+from the effects of ongoing
+vasopressor support.
+
+Do not infer that vasopressor exposure
+itself establishes drug-induced AKI.
 ---
 
 ## 62. Sepsis and Antimicrobial Necessity
@@ -1943,6 +2256,31 @@ nonessential calculations.
 
 Request appropriate clinical
 and pharmacy review.
+### Time-sensitive treatment safeguards
+
+Project implementation rules:
+
+Recognize the urgency of appropriate
+antimicrobial treatment in sepsis
+and septic shock.
+
+Do not delay essential treatment
+solely because renal dosing
+requires further assessment.
+
+Distinguish initial antimicrobial
+exposure from maintenance dosing.
+
+Evaluate the risks of both toxicity
+and inadequate antimicrobial exposure.
+
+Do not recommend automatic withdrawal
+of an essential antimicrobial solely
+because it has nephrotoxic potential.
+
+Request timely professional review
+of treatment necessity, alternatives,
+dosing and monitoring.
 
 ---
 
@@ -2182,6 +2520,43 @@ requires continued fluid administration.
 
 Do not generate an individualized
 fluid resuscitation prescription.
+### Dynamic fluid assessment safeguards
+
+Source:
+SSC-SEPSIS-2026
+
+Project implementation rules:
+
+Distinguish:
+
+- Cumulative fluid balance.
+- Intravascular volume.
+- Effective circulating volume.
+- Fluid responsiveness.
+- Tissue congestion.
+- Organ perfusion.
+
+These concepts are not interchangeable.
+
+Do not infer adequate intravascular
+volume from positive fluid balance.
+
+Do not infer hypovolemia solely
+from negative fluid balance.
+
+Consider dynamic assessment findings
+when available.
+
+Do not fabricate fluid responsiveness
+measurements.
+
+Do not interpret declining creatinine
+as definitive recovery when substantial
+fluid accumulation may be present.
+
+Do not recommend fluid administration
+solely because oliguria or elevated
+lactate is observed.
 
 ---
 
@@ -2326,6 +2701,39 @@ critical illness.
 
 Do not invent a universal
 monitoring schedule.
+### Event-triggered reassessment
+
+Project implementation rules:
+
+Reassess medication safety when
+clinically relevant new information
+becomes available.
+
+Potential reassessment triggers:
+
+- Worsening or recovering kidney function.
+- Significant potassium changes.
+- New hemodynamic instability.
+- Changes in fluid status.
+- Medication initiation or interruption.
+- Dose or interval modification.
+- New therapeutic drug monitoring results.
+- Kidney replacement therapy changes.
+- New symptoms suggesting toxicity.
+
+Distinguish observation time from
+result availability time.
+
+Do not use future observations.
+
+Do not assume that missing follow-up
+information indicates clinical stability.
+
+Reassess treatment benefit and risk
+before recommending medication resumption.
+
+Do not automatically restore the
+pre-AKI medication regimen.
 
 ---
 
@@ -2580,6 +2988,33 @@ Evidence relationships:
 
 Do not represent an inferred
 relationship as an observed fact.
+### Graph relationship semantics
+
+Project implementation rules:
+
+Distinguish:
+
+- General pharmacological relationship.
+- Patient-specific observed relationship.
+- Potential risk relationship.
+- Suspected causal relationship.
+- Confirmed causal relationship.
+
+Do not convert a general knowledge edge
+into a confirmed patient-specific event.
+
+Record supporting observations,
+evidence provenance and temporal context.
+
+Do not assign learned edge weights
+unless a graph model has actually
+been trained and evaluated.
+
+The current prototype generates
+structured relationship representations.
+
+It does not execute a trained
+graph neural network.
 
 ---
 
@@ -2956,6 +3391,60 @@ module mappings.
 
 Confirm clinical accuracy and
 retrieval eligibility before indexing.
+### Updated evidence review status
+
+Metformin label identity:
+VERIFIED
+
+Lisinopril label identity:
+VERIFIED
+
+BMJ observational result verification:
+COMPLETED
+
+KDIGO CKD recommendation review:
+PARTIAL
+
+UKKA 2026 version identity:
+VERIFIED
+
+UKKA individual recommendation review:
+PENDING
+
+SSC 2026 MAP recommendation review:
+COMPLETED
+
+Full knowledge-unit review:
+PENDING
+
+Public repository permission review:
+PENDING
+
+AI retrieval permission review:
+PENDING
+
+Retrieval eligible: false
+
+Separate clinical evidence from:
+
+- Project implementation rules.
+- Graph schemas and relationship definitions.
+- Mathematical calculations.
+- Synthetic clinical examples.
+- Output schemas.
+- Benchmark governance.
+
+Exclude unapproved third-party content
+from the active retrieval corpus.
+
+Apply equivalent implementation rules
+across all experimental groups.
+
+Do not index benchmark patient records,
+ground truth or previous results.
+
+Only individually approved evidence
+units may enter the retrieval corpus.
 
 ---
 
