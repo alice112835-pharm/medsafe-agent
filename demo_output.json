@@ -1,0 +1,29 @@
+{
+  "analysis": {
+    "patient_id": "P003",
+    "cutoff_hour": 48,
+    "latest_lab_hour": 48,
+    "scr_mg_dl": 1.0,
+    "rise_from_lowest_prior_48h": 0.4,
+    "baseline_ratio": 1.6667,
+    "partial_creatinine_stage_signal": 1,
+    "urine_interval_means": [
+      {
+        "start_hour": 0,
+        "end_hour": 24,
+        "mean_ml_kg_h": 0.8814
+      },
+      {
+        "start_hour": 24,
+        "end_hour": 48,
+        "mean_ml_kg_h": 0.6811
+      }
+    ],
+    "limitations": "Partial creatinine signal only; no urine staging, RRT or absolute stage-3 criterion; absence of signal does not exclude AKI. No dose recommendations."
+  },
+  "retrieval_gate": {
+    "approved_sources": 0,
+    "approved_knowledge_units": 0,
+    "ingestion": "BLOCKED_PROTOTYPE"
+  }
+}
