@@ -1,0 +1,9 @@
+patient_id,drug_present,drug_total,clinical_present,clinical_partial,clinical_total,candidate_evidence_rows,local_source_mention_rows,verified_evidence_rows,retrieval_ready_rows,total_rows,usage
+P001,2,2,5,2,7,9,6,0,0,9,EVALUATION_ONLY_NEVER_INDEX
+P002,2,2,7,0,7,9,6,0,0,9,EVALUATION_ONLY_NEVER_INDEX
+P003,3,3,9,0,9,12,6,0,0,12,EVALUATION_ONLY_NEVER_INDEX
+P004,1,1,5,0,5,6,2,0,0,6,EVALUATION_ONLY_NEVER_INDEX
+P005,2,2,5,2,7,9,6,0,0,9,EVALUATION_ONLY_NEVER_INDEX
+P006,2,2,7,0,7,9,8,0,0,9,EVALUATION_ONLY_NEVER_INDEX
+P007,4,4,8,3,11,15,9,0,0,15,EVALUATION_ONLY_NEVER_INDEX
+P008,2,2,6,1,7,9,8,0,0,9,EVALUATION_ONLY_NEVER_INDEX
