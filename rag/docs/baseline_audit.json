@@ -1,0 +1,26 @@
+{
+  "registry_version": "1.1.0",
+  "source_count": 47,
+  "knowledge_count": 672,
+  "module_count": 11,
+  "source_gate_pass": 0,
+  "approved_chunks": 0,
+  "blocked_chunks": 672,
+  "status": "BLOCKED_EMPTY_ALLOWLIST",
+  "corpus_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "registry_sha256": "3aa2dca06ab23c6bd08e4883bd7200f0619f882ffb105458bba489bc193a4b2e",
+  "audit_sha256": {
+    "source_review": "f28e5968d6f294dac4e6e4d728138daa1767dc6b8b4937df88659e174a208bbd",
+    "knowledge_id_review": "e5f51980d84bc12a4347479cf254073bc43142dfc2e0015563a0b6079f517ed9"
+  },
+  "reason_counts": {
+    "CLAIM_MAPPING_PENDING": 672,
+    "UNRESOLVED_OR_OMITTED_SOURCE": 198,
+    "KNOWLEDGE_ELIGIBILITY_FALSE": 672,
+    "NO_EXPLICIT_SOURCE_MAPPING": 672,
+    "KNOWLEDGE_DISPOSITION_NOT_APPROVED": 672,
+    "CLAIM_SIGNOFF_MISSING_OR_STALE": 672,
+    "NON_EVIDENCE_TYPE": 475,
+    "LEAKAGE_MARKER": 11
+  }
+}
